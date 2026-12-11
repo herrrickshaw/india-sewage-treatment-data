@@ -175,14 +175,17 @@ How far to trust it:
 
 ## Newer state data (2025–26)
 
-For 12 states, the latest monthly progress report that the state filed in National Green Tribunal case O.A. 673/2018, as published by the [National Mission for Clean Ganga](https://nmcg.nic.in/ngtprogressreport.aspx), lists existing sewage treatment plants. These are state government returns, compiled by the pollution board or the department concerned.
+For 15 states and union territories, the latest monthly progress report that the state filed in National Green Tribunal case O.A. 673/2018, as published by the [National Mission for Clean Ganga](https://nmcg.nic.in/ngtprogressreport.aspx), lists existing sewage treatment plants. These are state government returns, compiled by the pollution board or the department concerned. Delhi, Uttar Pradesh and West Bengal filed scanned reports, read here with OCR.
 
 | State | Report month | Capacity listed 2025–26 (MLD) | Utilised (MLD) | CPCB 2021 installed (MLD) | CPCB 2021 operational (MLD) | Gap to report's own total |
 |---|---|--:|--:|--:|--:|--:|
 | [Gujarat](https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/38_Gujarat%20-%20MPR%20June%202026.pdf) | Jun 2026 | 6,270 | 4,564 | 3,378 | 3,358 | matches |
+| [Uttar Pradesh](https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/58_Uttar%20Pradesh%20-%20MPR%20January%202026.pdf) | Jan 2026 | 4,778 | 3,526 | 3,374 | 3,224 | matches |
+| [Delhi](https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/14_Delhi%20-%20MPR%20June%202026.pdf) | Jun 2026 | 3,702 | 3,385 | 2,896 | 2,715 | matches |
 | [Punjab](https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/32_Punjab%20-%20MPR%20June%202026.pdf) | Jun 2026 | 2,425 | — | 1,781 | 1,601 | matches |
 | [Tamil Nadu](https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/43_Tamil%20Nadu%20-%20MPR%20June%202026.pdf) | Jun 2026 | 2,361 | 1,340 | 1,492 | 1,492 | -0.5% |
 | [Haryana](https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/3_Haryana%20-%20MPR%20December%202025.pdf) | Dec 2025 | 2,357 | 1,738 | 1,880 | 1,880 | -0.1% |
+| [West Bengal](https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/West%20Bengal%20-%20MPR%20March%20-%20May%202026.pdf) | May 2026 | 2,079 | 1,516 | 897 | 337 | matches |
 | [Telangana](https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/47_Telangana%20-%20MPR%20Februay%202026.pdf) | Feb 2026 | 2,023 | 1,395 | 901 | 842 | matches |
 | [Madhya Pradesh](https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/22_Madhya%20Pradesh%20-%20MPR%20June%202026.pdf) | Jun 2026 | 1,652 | 1,103 | 1,839 | 684 | matches |
 | [Rajasthan](https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/28_Rajasthan%20-%20MPR%20January%202026.pdf) | Jan 2026 | 1,543 | 1,150 | 1,086 | 783 | matches |
@@ -200,29 +203,32 @@ For 12 states, the latest monthly progress report that the state filed in Nation
 | Ahmedabad | Gujarat | 1,388 |
 | Ludhiana (district) | Punjab | 793 |
 | Vadodara | Gujarat | 683 |
+| Lucknow | Uttar Pradesh | 630 |
+| Ghaziabad | Uttar Pradesh | 560 |
+| Kanpur Nagar | Uttar Pradesh | 554 |
 | Jaipur | Rajasthan | 516 |
 | Indore | Madhya Pradesh | 432 |
+| Varanasi | Uttar Pradesh | 422 |
 | Gurugram | Haryana | 415 |
+| Noida | Uttar Pradesh | 411 |
 | Rajkot | Gujarat | 354 |
 | Jalandhar (district) | Punjab | 344 |
-| Faridabad | Haryana | 300 |
-| Amritsar (district) | Punjab | 235 |
-| Visakhapatnam (GVMC) | Andhra Pradesh | 235 |
-| Gwalior | Madhya Pradesh | 222 |
-| Bhopal | Madhya Pradesh | 205 |
-| Gandhinagar | Gujarat | 193 |
+| Prayagraj | Uttar Pradesh | 340 |
 
 ### How to read it
 
 - States define "existing" differently, and some include plants under trial or not working. Compare with the 2021 columns as a guide, not as measured growth.
 - Gujarat's report counts 73 plants (3,485 MLD) plus 148 recently completed plants under trial or operation (2,785 MLD).
 - Haryana rows are town totals (99 rows covering 205 plants). Punjab town totals are by district and have no utilisation figures.
+- West Bengal's 2,079 MLD includes the East Kolkata Wetlands (910 MLD, natural treatment) and a 95 MLD primary treatment entry. It also counts five plants under trial run, and the report's own summary counts 58 operational plants against 59 table rows.
+- Delhi publishes capacity in MGD, converted here at 4.546 MLD per MGD.
+- Delhi, Uttar Pradesh and West Bengal come from scanned pages. Capacity and utilisation figures were checked against the page images and add up to each report's printed totals; plant names may carry small spelling errors.
 - Small gaps: Andhra Pradesh, Himachal Pradesh and Tamil Nadu have a few rows that did not extract cleanly.
-- Town totals are provided for Andhra Pradesh, Gujarat, Haryana, Madhya Pradesh, Punjab and Rajasthan. Other states are plant-level only.
+- Town totals are provided for Andhra Pradesh, Gujarat, Haryana, Madhya Pradesh, Punjab, Rajasthan and Uttar Pradesh. Other states are plant-level only.
 
 ### States still on 2021 data
 
-- **Latest report is scanned images, not extracted:** Delhi, Uttar Pradesh, Uttarakhand, West Bengal, Chhattisgarh, Mizoram.
+- **Latest report is scanned images, not extracted:** Uttarakhand, Chhattisgarh, Mizoram.
 - **Report has text, but no plant table was extracted reliably:** Karnataka, Kerala, Jammu & Kashmir, Jharkhand, Odisha, Puducherry, Tripura.
 - **Not checked:** Chandigarh, Dadra & Nagar Haveli and Daman & Diu. Maharashtra has its own section above.
 
@@ -235,8 +241,8 @@ For 12 states, the latest monthly progress report that the state filed in Nation
 
 | File | Contents |
 |---|---|
-| `data/stp_plants_state_reports_2025_26.csv` | 12 states: plant rows (town totals for Haryana) from 2025–26 state reports, with page and source |
-| `data/stp_capacity_by_town_state_reports_2025_26.csv` | Town or district totals for six of those states |
+| `data/stp_plants_state_reports_2025_26.csv` | 15 states: plant rows (town totals for Haryana) from 2025–26 state reports, with page and source |
+| `data/stp_capacity_by_town_state_reports_2025_26.csv` | Town or district totals for seven of those states |
 | `data/state_stp_totals_state_reports_vs_cpcb2021.csv` | State totals, check against each report, and 2021 comparison |
 | `data/stp_capacity_by_city_cpcb2021.csv` | All states: capacity by city or district and status |
 | `data/stp_plants_by_state_cpcb2021.csv` | All states: plant-wise rows with report page |
