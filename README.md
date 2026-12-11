@@ -1,0 +1,119 @@
+# Government sewage projects in India: capacity in MLD
+
+State-wise sewage generation and treatment capacity from Press Information Bureau (PIB) releases, the main government funding routes, and a snapshot of open Maharashtra tenders. Compiled 11 December 2026. MLD = million litres per day.
+
+This is an independent compilation, not an official publication.
+
+## Headline
+
+Urban India generated **72,368 MLD** of sewage against **31,841 MLD** of installed treatment capacity (44%) and **26,869 MLD** operational (37%). These are Central Pollution Control Board figures from March 2021, the latest state-wise generation table found ([PIB, 12 Dec 2022](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1882807)).
+
+Maharashtra: 9,107 MLD generated, 6,890 MLD installed, 6,366 MLD operational.
+
+## Ten largest sewage-generating states (CPCB, March 2021)
+
+| State / UT | Generated | Installed | Operational | Operational ÷ generated |
+|---|--:|--:|--:|--:|
+| Maharashtra | 9,107 | 6,890 | 6,366 | 70% |
+| Uttar Pradesh | 8,263 | 3,374 | 3,224 | 39% |
+| Tamil Nadu | 6,421 | 1,492 | 1,492 | 23% |
+| West Bengal | 5,457 | 897 | 337 | 6% |
+| Gujarat | 5,013 | 3,378 | 3,358 | 67% |
+| Karnataka | 4,458 | 2,712 | 1,922 | 43% |
+| Kerala | 4,256 | 120 | 114 | 3% |
+| Madhya Pradesh | 3,646 | 1,839 | 684 | 19% |
+| Delhi | 3,330 | 2,896 | 2,715 | 82% |
+| Rajasthan | 3,185 | 1,086 | 783 | 25% |
+
+## AMRUT sewage treatment capacity by state (as of March 2025)
+
+Eight largest under AMRUT 2.0. Source: [PIB, 27 Mar 2025](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2115832).
+
+| State / UT | AMRUT developed | AMRUT in progress | AMRUT 2.0 approved |
+|---|--:|--:|--:|
+| Maharashtra | 530 | 304 | 1,198 |
+| Gujarat | 1,582 | – | 1,187 |
+| Telangana | 18 | – | 1,132 |
+| Madhya Pradesh | 571 | 392 | 1,085 |
+| Andhra Pradesh | 40 | 165 | 422 |
+| Chhattisgarh | 263 | – | 322 |
+| Bihar | – | – | 298 |
+| Rajasthan | 267 | 28 | 240 |
+
+## Ganga main-stem states (December 2023)
+
+Source: [PIB, 14 Dec 2023](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1986271). Generation is based on the 2011 census. Gap figures are as published, including its footnoted zeros.
+
+| State | Generated | Capacity created | Under construction | Under tendering | Gap |
+|---|--:|--:|--:|--:|--:|
+| Uttarakhand | 554 | 428 | 119 | 70 | 0 |
+| Uttar Pradesh | 5,500 | 4,074 | 850 | 836 | 0 |
+| Bihar | 1,100 | 224 | 392 | 119 | 364 |
+| Jharkhand | 452 | 124 | 89 | 246 | 0 |
+| West Bengal | 4,158 | 1,648 | 554 | 695 | 1,261 |
+
+## National programme figures
+
+| As of | Scheme | Measure | MLD | Source |
+|---|---|---|--:|---|
+| 2021-03 | CPCB | Urban sewage generation | 72,368 | [PIB](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1882807) |
+| 2021-03 | CPCB | Installed treatment capacity | 31,841 | [PIB](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1882807) |
+| 2021-03 | CPCB | Operational treatment capacity | 26,869 | [PIB](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1882807) |
+| 2025-03 | AMRUT | STP capacity developed | 4,447.11 | [PIB](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2115832) |
+| 2025-03 | AMRUT 2.0 | STP capacity approved (new / augmentation) | 6,739.92 | [PIB](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2115832) |
+| 2025-11 | AMRUT | New / augmented capacity created | 4,622 | [PIB](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2191618) |
+| 2025-12 | Namami Gange | STP capacity commissioned | 3,976 | [PIB](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2212771) |
+| 2026-02 | AMRUT | Capacity approved | 6,299 | [PIB](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223878) |
+| 2026-02 | AMRUT | Capacity created | 4,843 | [PIB](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223878) |
+| 2026-02 | AMRUT 2.0 | Capacity approved (new / augmentation) | 6,649 | [PIB](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223878) |
+| 2026-04 | Namami Gange | Sewerage capacity taken up | 6,610 | [PIB](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2248377) |
+| 2026-04 | Namami Gange | Capacity completed and operational | 4,050 | [PIB](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2248377) |
+| FY2025-26 | Namami Gange | Capacity added during the year | 538.03 | [PIB](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2254266) |
+| 2026-09 | SBM-Urban 2.0 | STP capacity approved for small cities | 4,900 | [PIB](https://www.pib.gov.in/FeaturesDeatils.aspx?id=160245&NoteId=160245&ModuleId=2&reg=48&lang=1) |
+
+Releases use different dates and definitions, so do not add rows together. For example, AMRUT created capacity appears as 4,447, 4,622 and 4,843 MLD in releases from different dates.
+
+## How the work is funded
+
+| Route | What it does |
+|---|---|
+| [AMRUT 2.0](https://prsindia.org/policy/report-summaries/review-of-sewerage-and-septage-coverage-in-cities-under-amrut-amrut-2-0) | Central assistance for city sewerage and septage; runs to March 2027 |
+| [SBM-Urban 2.0](https://www.pib.gov.in/FeaturesDeatils.aspx?id=160245&NoteId=160245&ModuleId=2&reg=48&lang=1) | Used-water treatment in small cities |
+| [Namami Gange](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2248377) | Sewerage and treatment in the Ganga basin; the same release covers the National River Conservation Plan for other rivers |
+| [Urban Challenge Fund](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227986) | Central assistance for city projects, including sewerage, alongside market finance |
+| [UIDF](https://nhb.org.in/urban-infrastructure-development-fund-uidf/) (National Housing Bank) | Loans for tier 2 and tier 3 cities |
+| [HUDCO](https://www.businessworld.in/article/maharashtra-cabinet-clears-rs-2000-cr-hudco-loan-for-key-urban-irrigation-projects-570845) | Government lender; Maharashtra borrowing includes sewage plants |
+| [Nagarotthan Maha-Abhiyan](https://pas.org.in/Portal/document/PIP%20Application/Financing%20&%20Monitoring%20UWSS%20Maharashtra%20Final.pdf) | Maharashtra grant and loan scheme for smaller towns |
+
+## Open Maharashtra tenders (snapshot, 11 December 2026)
+
+29 tenders. The five largest construction or upgrade items:
+
+| Work | Buyer | Value | Closes |
+|---|---|--:|---|
+| [Indrayani river: 58 MLD STPs, ~60 km sewer network and interception, 43 pumping stations, O&M](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58938601/1ffc27c0171f10e7e63ece71f3157b3d) | Pune Metropolitan Regional Development Authority (PMRDA) | not shown | 2026-12-31 |
+| [Development of city's sewerage system](https://tenders.infralens.in/sewerage-tenders/maharashtra) | Pimpri Chinchwad Municipal Corporation | ₹78.58 crore | 2026-12-24 |
+| [Renovate 85 MLD STP at Kamothe + 2 years O&M](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58938279/d9845a4e3b642a4637b6e51035274552) | Panvel Municipal Corporation | ₹35.17 crore | 2026-12-28 |
+| [STP and allied works, Deolali](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58628733/e5cb33697455f3c1663adb44117afe95) | Military Engineer Services | ₹6.58 crore | 2026-12-24 |
+| [Sewage treatment plant (GeM bid, quantity 3)](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58886751/0999420f30904ee31a2608f86e96234e) | National Health Mission | ₹5.27 crore | 2026-12-29 |
+
+Taken from third-party tender listing sites, not the official portal, so it is incomplete and will go stale quickly. Funding sources are mostly unknown or inferred; see the `funding_evidence` column. Confirm everything on [mahatenders.gov.in](https://mahatenders.gov.in/nicgep/app).
+
+## Data files
+
+| File | Contents |
+|---|---|
+| `data/state_sewage_generation_vs_capacity_cpcb2021.csv` | All states and UTs: generated, installed, proposed, operational |
+| `data/state_amrut_stp_capacity_mar2025.csv` | AMRUT and AMRUT 2.0 treatment and reuse capacity by state |
+| `data/ganga_main_stem_states_dec2023.csv` | Five Ganga states: created, in progress, gap |
+| `data/national_figures.csv` | Dated national totals with source links |
+| `data/namami_gange_additions_fy2025_26.csv` | Locations and capacity added in FY 2025-26, as named in [PIB, 21 Apr 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2254266) |
+| `data/maharashtra_open_sewerage_tenders_2026-12-11.csv` | Tender snapshot |
+
+## Notes
+
+- State tables were extracted from the PIB pages by script and their columns checked against the published totals.
+- State names are normalised (for example, Orissa to Odisha). A blank cell means no figure was published.
+- The location list for FY 2025-26 was transcribed from the release text and is not a complete breakdown of the 538.03 MLD total.
+- Source material belongs to its publishers. Check the linked original before relying on a number.
+- In the Ganga table CSV, the Bihar "created under NMCG" figure is larger than the Bihar total; both are as published.
