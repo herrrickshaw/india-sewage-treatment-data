@@ -1,0 +1,1629 @@
+state_ut,city_or_district,plant_or_location,status,capacity_mld,utilisation_mld,status_as_printed,report_page
+Andhra Pradesh,Visakhapatnam,"Mudasarlova, Hanumantuwaka",operational,13.0,6.5,Operational,64
+Andhra Pradesh,Visakhapatnam,"Appughar, Santhi Asramam",operational,25.0,23.0,Operational,64
+Andhra Pradesh,Visakhapatnam,Laxmi talkies Gnanapuram PS,operational,38.0,23.4,Operational,64
+Andhra Pradesh,Visakhapatnam,Anakapalle (Storm Water Drainage Treatment Plant ),operational,15.0,5.0,Operational,64
+Andhra Pradesh,Visakhapatnam,"Narava, Viman nagar PH",operational,54.0,19.6,Operational,64
+Andhra Pradesh,Visakhapatnam,Madinabagh Adiesent at Steel plant,operational,2.0,0.4,Operational,64
+Andhra Pradesh,Visakhapatnam,"Yathapalem APIIC Area ,Gajuwaka Gangavaram",operational,2.5,,Operational,64
+Andhra Pradesh,Visakhapatnam,"Srinagar,Gajuwaka Area of Zone-V",operational,0.5,0.2,Operational,65
+Andhra Pradesh,Visakhapatnam,Mantripalem Near Lankelapalem,operational,1.0,0.35,Operational,65
+Andhra Pradesh,Visakhapatnam,Rathi Cheruvu Pendurthi,operational,2.0,1.0,Operational,65
+Andhra Pradesh,Visakhapatnam,"Kommadi, Madhurawada",operational,4.0,2.8,Operational,65
+Andhra Pradesh,Visakhapatnam,Bakkannapalem Madhurawada,operational,1.0,0.6,Operational,65
+Andhra Pradesh,Visakhapatnam,Marikavalasa Madhurawada Zone-I Area,operational,2.0,1.5,Operational,65
+Andhra Pradesh,Visakhapatnam,VAMBAY Colony,operational,3.0,2.0,Operational,65
+Andhra Pradesh,Visakhapatnam,"YSR Nagar, Madhurawada Zone-I Area",operational,2.0,1.3,Operational,65
+Andhra Pradesh,Visakhapatnam,Boyapalem Paradesipalem Madhurawada,operational,1.0,0.7,Operational,66
+Andhra Pradesh,Visakhapatnam,"Karnavanipalem Gajuwaka, APIIC Colony, Ward No.51",non-operational,5.0,,No Operational,66
+Andhra Pradesh,Visakhapatnam,"Aganampudi Gajuwaka Area, Nr.Duvvada, Ward No.57",non-operational,6.0,,No Operational,66
+Andhra Pradesh,East Godavari,Hukumpet,operational,30.0,30.0,Operational,66
+Andhra Pradesh,Krishna,Ajith Singh Nagar,operational,40.0,39.52,Operational,66
+Andhra Pradesh,Krishna,Ajith Singh Nagar,operational,20.0,20.0,Operational,66
+Andhra Pradesh,Krishna,Ramalingeswar Nagar,operational,20.0,19.74,Operational,66
+Andhra Pradesh,Krishna,Ramalingeswar Nagar,operational,10.0,9.8,Operational,66
+Andhra Pradesh,Krishna,Autonagar Nagar (Old),operational,10.0,9.7,Operational,66
+Andhra Pradesh,Krishna,Jakkampudi,operational,20.0,13.5,Operational,66
+Andhra Pradesh,Krishna,Autonagar Nagar (New),operational,10.0,9.8,Operational,67
+Andhra Pradesh,Guntur,"Tadepalli Municipality (STP - 0.2 MLD), Mahanadu Road No. 19 Tadepalli,",operational,0.2,0.2,Operational,67
+Andhra Pradesh,Guntur,"Tadepalli Municipality (STP - 0.2 MLD), Mahanadu Road No. 07 Tadepalli, Guntur District",operational,0.2,0.2,Operational,67
+Andhra Pradesh,Guntur,"Narasaraopet Municipality (STP - 15.55 MLD), Near Compost Yard, Narasaraopet (V&M), Guntur District.",operational,15.55,8.5,Operational,67
+Andhra Pradesh,Nellore,Janardhanreddy Colony,operational,5.0,3.0,Operational,67
+Andhra Pradesh,Kurnool,Tungabhadra Pump House STP Kurnool Municipal Corporation,operational,0.8,0.8,Operational,67
+Andhra Pradesh,Kurnool,Sankal Bagh STP Kurnool Municipal Corporation,operational,0.8,0.8,Operational,67
+Andhra Pradesh,Kurnool,Jammichettu STP Kurnool Municipal Corporation,operational,0.8,0.8,Operational,67
+Andhra Pradesh,Chittoor,"Municipal corporation, Tirupati",operational,50.0,36.0,Operational,68
+Andhra Pradesh,Kurnool,"Sri Bramaramba Maliikarjuna varla Devastanam,",operational,6.0,4.7,Operational,68
+Andhra Pradesh,Kadapa,Nanepalli,operational,20.0,4.0,Operational,68
+Andhra Pradesh,Kadapa,Pulivendula,operational,6.5,2.0,Operational,68
+Andhra Pradesh,Ananthapur,"CP Colony, Tadipatri",operational,8.0,6.5,Operational,68
+Andhra Pradesh,Ananthapur,"Yellanur, Tadipatri",operational,3.5,1.5,Operational,69
+Andhra Pradesh,Ananthapur,"Sai Nagar, Puttaparthi",non-operational,0.5,,No Operational,69
+Andhra Pradesh,Ananthapur,"Gokulam, Puttaparthi",non-operational,0.5,,Under Rehabilitation,69
+Andhra Pradesh,Ananthapur,"Prasanth Gram, Puttaparthi",non-operational,0.5,,Under Rehabilitation,69
+Andhra Pradesh,Srikakulam,Srikakulam,under construction,10.0,,Under construction,69
+Andhra Pradesh,Vizianagaram,Vizianagaram,under construction,5.0,,Under construction,69
+Andhra Pradesh,Visakhapatnam,Visakhapatnam,under construction,54.0,,Under construction,69
+Andhra Pradesh,Bhimavaram,Bhimavaram,under construction,5.0,,Under construction,69
+Andhra Pradesh,Tanuku,Tanuku,under construction,5.0,,Under construction,69
+Andhra Pradesh,Eluru,Eluru,under construction,5.0,,Under construction,69
+Andhra Pradesh,Vijayawada,"Jakkampudi, Vijayawada",under construction,20.0,,Under construction,69
+Andhra Pradesh,Guntur,Gorantla,under construction,10.0,,Under construction,69
+Andhra Pradesh,Guntur,Reddypalem,under construction,20.0,,Under construction,69
+Andhra Pradesh,Guntur,Etukuru Road,under construction,28.0,,Under construction,69
+Andhra Pradesh,Guntur,Suddapalli Donka,under construction,42.0,,Under construction,69
+Andhra Pradesh,Guntur,"Montigetu Donka, Near Railway Track",under construction,27.0,,Under construction,69
+Andhra Pradesh,Guntur,Tenali,under construction,2.0,,Under construction,70
+Andhra Pradesh,Guntur,Tenali,under construction,10.0,,Under construction,70
+Andhra Pradesh,Guntur,Chilakaluripet,under construction,5.0,,Under construction,70
+Andhra Pradesh,Guntur,"Near Keerthi Estate, Ashramam Road, Tadepalli",under construction,0.2,,Under construction,70
+Andhra Pradesh,Prakasam,Ongole,under construction,15.0,,Under construction,70
+Andhra Pradesh,Nellore,Allipuram,under construction,55.0,,Under construction,70
+Andhra Pradesh,Nellore,Drivers Colony,under construction,11.0,,Under construction,70
+Andhra Pradesh,Nellore,Pottepalem,under construction,20.0,,Under construction,70
+Andhra Pradesh,Nellore,Kavali,under construction,15.0,,Under construction,70
+Andhra Pradesh,Chittoor,Srikalahasthi,under construction,7.0,,Under construction,70
+Andhra Pradesh,Madanapalle,Madanapalle,under construction,5.0,,Under construction,70
+Andhra Pradesh,Annamayya Bhawan,"Near Annamayya Bhawan, Back side in Tirupati town",under construction,1.0,,Under construction,70
+Andhra Pradesh,Kadapa,Kadapa Municipal Corpn.,proposed,20.0,,Proposed,70
+Bihar,Patna,Pahari,under construction,60.0,,Under construction Physical Progress- 53.00% (60 MLD),71
+Bihar,Patna,Beur,under construction,43.0,,Under construction Physical Progress- 99.00% (43 MLD),71
+Bihar,Patna,Karmalichak,trial or commissioning,37.0,,Physical Progress- 100% Trial started (37 MLD),71
+Bihar,Patna,Saidpur,under construction,60.0,,Under construction Physical Progress- 93.00% (60 MLD),71
+Bihar,Patna,Digha,proposed,100.0,,"Survey work is completed, for sewerage network, design under progress. (100 MLD)",71
+Bihar,Patna,Kankarbagh,proposed,50.0,,Design and drawing under progress. (50 MLD),71
+Bihar,Patna,Danapur,proposed,25.0,,The decision to re- tender shall be taken up in coming BUIDCo Board meeting. (25 MLD),71
+Bihar,Patna,Maner,proposed,6.5,,Agreement executed with successful bidder. (6.5 MLD),71
+Bihar,Patna,Fatuha,proposed,7.0,,The decision to re- tender shall be taken in up in coming BUIDCo Board meeting. (7 MLD),72
+Bihar,Patna,Barh,under construction,11.0,,Physical Progress- 37.00% (11 MLD),72
+Bihar,Patna,Bakhtiyarpu r,proposed,10.0,,Agreement executed with successful bidder. (10 MLD),72
+Bihar,Patna,Phulwarisha ri ff,proposed,13.0,,The decision to re- tender shall be taken up in coming BUIDCo Board meeting. (13 MLD),72
+Bihar,Lakhisarai,Mokama,proposed,8.0,,DPR is under preparation by NEERI (8 MLD),72
+Bihar,Vaishali,Hajipur,proposed,22.0,,Two Bids received. Financial bid is opened and under decision with respect to legal opinion received and sent to BUIDCo for necessary action. (22 MLD),72
+Bihar,Saran,Chhapra,under construction,32.0,,Physical Progress- 5.00% (32 MLD),72
+Bihar,Vaishali,Sonepur,under construction,3.5,,Physical Progress- 15.00% (3.5 MLD),72
+Bihar,Begusarai,Begusarai,proposed,17.0,,"Survey work is completed, Physical Progress- 5.00%. (17 MLD)",72
+Bihar,Buxar,Buxar,not stated,16.0,,Observations of NMCG and World Bank have been received the same are being complied by BUIDCo. (16 MLD),73
+Bihar,Munger,Munger,proposed,30.0,,Agreement executed with successful bidder. (30 MLD),73
+Bihar,Bhagalpur,Sultanganj,under construction,10.0,,Physical Progress- 26.00% (10 MLD),73
+Bihar,Bhagalpur,Bhagalpur,proposed,45.0,,Proposal of BUIDCo for hiring of new consultant for DPR correction has been approved by SPMG and same submitted to NMCG vide BGCMS letter no- 165 dated: 08.04.2020. (45 MLD),73
+Bihar,Bhagalpur,Naugachia,under construction,9.0,,Physical Progress- 15.00% (9 MLD),73
+Bihar,Khagaria,Khagaria,proposed,4.5,,Three Bids received. Bid Evaluation under progress. (4.5 MLD),73
+Bihar,Lakhisarai,Barahiya,proposed,6.0,,Three Bids received. Bid Evaluation under progress. (6 MLD),73
+Bihar,Bhagalpur,Kahalgaon,proposed,6.0,,Three Bids received. Bid Evaluation under progress. (6 MLD),73
+Chandigarh,Chandigarh,Diggian Mohali,operational,136.2,102.15,Operational,74
+Chandigarh,Chandigarh,Raipur Khurd,operational,5.67,5.67,Operational,74
+Chandigarh,Chandigarh,Raipur Kalan,operational,22.7,22.7,Operational,74
+Chandigarh,Chandigarh,3 BDR Phase I,non-operational,22.7,0.0,Non-Operational,74
+Chandigarh,Chandigarh,3 BDR Phase II,operational,49.94,31.78,Operational,74
+Chandigarh,Chandigarh,Dhanas,operational,34.05,34.05,Operational,74
+Chandigarh,Chandigarh,Maloya,operational,22.7,11.35,Operational,74
+Chhattisgarh,Bilaspur,Chilhati,operational,17.0,2.5,Operational,75
+Chhattisgarh,Bilaspur,Domuhani,operational,54.0,1.5,Operational,75
+Chhattisgarh,Kawardha,Near Mini Mata Chowk,operational,2.1,1.65,Operational,75
+Dadra & Nagar Haveli and Daman & Diu,Silvassa,Silvassa,operational,13.0,1.2,Operational,76
+Dadra & Nagar Haveli and Daman & Diu,Daman,Daman,operational,4.21,1.1,Operational,76
+Dadra & Nagar Haveli and Daman & Diu,Diu,Diu,operational,7.0,4.5,Operational,76
+Goa,Vasco,Katem Baina Mormugo,operational,20.0,8.0,Operational,77
+Goa,Navelim,Shirvodem Navelim,operational,20.0,14.0,Operational,77
+Goa,Bambolim,Goa Medical College Bambolim,operational,1.35,0.7,Operational,77
+Goa,Durbhat,Durbhat Ponda,operational,1.0,0.4,Operational,77
+Goa,Sanquelim,Sanquelim,operational,0.8,0.8,Operational,77
+Goa,Sancaole,Sancaole Cortalim,operational,1.0,1.0,Operational,77
+Goa,Ponda,Vrudavan Society Ponda,operational,0.1,0.08,Operational,77
+Goa,Porvorim,DTE Porvorim,operational,0.08,0.05,Operational,77
+Goa,Santa Cruz,Santa Cruz Bardez,operational,0.025,0.017,Operational,77
+Goa,Quela,Quela Ponda,under construction,15.0,0.0,Under Construction,77
+Goa,Colva,Colva,under construction,7.5,0.0,Under Construction,77
+Goa,Undir,Undir Eandora Ponda,proposed,15.0,0.0,Proposed,77
+Goa,Curti,Curti Ponda,proposed,8.0,0.0,Proposed,77
+Goa,Porvorim,Porvorim,proposed,15.0,0.0,Proposed,77
+Gujarat,Ahmedabad,Pirana 2009,operational,60.0,60.0,Operational,78
+Gujarat,Ahmedabad,Old Pirana 2004,operational,106.0,106.0,Operational,78
+Gujarat,Ahmedabad,Pirana 2009,operational,180.0,180.0,Operational,78
+Gujarat,Ahmedabad,Vasna 2004,operational,126.0,126.0,Operational,78
+Gujarat,Ahmedabad,Vasna 2009,operational,35.0,35.0,Operational,78
+Gujarat,Ahmedabad,Vasna 2011,operational,240.0,235.0,Operational,78
+Gujarat,Ahmedabad,Vinzol 2011,operational,70.0,70.0,Operational,78
+Gujarat,Ahmedabad,Vasna 2018,operational,48.0,48.0,Operational,78
+Gujarat,Ahmedabad,Jalvihar Vadaj 2019,operational,60.0,55.0,Operational,78
+Gujarat,Ahmedabad,Vinzol 2020,operational,35.0,22.0,Operational,78
+Gujarat,Ahmedabad,Shahpur ShankarBhuvan 2020,operational,25.0,17.0,Operational,78
+Gujarat,Ahmedabad,Lambha,operational,5.0,2.0,Operational,78
+Gujarat,Ahmedabad,Arvind Mill,operational,8.0,8.0,Operational,78
+Gujarat,Ahmedabad,Naroda AUDA,operational,7.0,7.0,Operational,78
+Gujarat,Ahmedabad,Rasala,operational,1.0,1.0,Operational,78
+Gujarat,Ahmedabad,Vastrapur Lake,operational,0.5,0.5,Operational,78
+Gujarat,Ahmedabad,V S Hospital,operational,1.0,1.0,Operational,78
+Gujarat,Ahmedabad,Nikol,operational,0.5,0.5,Operational,78
+Gujarat,Surat,Singanpore (2003/2014),operational,155.0,147.58,Operational,78
+Gujarat,Surat,Karanj (1999/2015),operational,140.0,136.59,Operational,79
+Gujarat,Surat,Bhatar (1999/2014/2017),operational,162.0,165.25,Operational,79
+Gujarat,Surat,Anjana (1995/2007/2019),operational,122.0,88.51,Operational,79
+Gujarat,Surat,Bamroli (2008/2019),operational,100.0,77.9,Operational,79
+Gujarat,Surat,Bhesan (1995/2009),operational,100.0,113.08,Operational,79
+Gujarat,Surat,Khajod (2011),operational,25.0,21.36,Operational,79
+Gujarat,Surat,Asarama (2011),operational,15.0,19.23,Operational,79
+Gujarat,Surat,Dindoli (2012/2020),operational,167.0,33.39,Operational,79
+Gujarat,Surat,Variav-Kosad (2012/2017),operational,134.0,119.64,Operational,79
+Gujarat,Surat,Gavier (2016),operational,53.0,5.37,Operational,80
+Gujarat,Vadodara,Tarsali,operational,52.0,52.0,Operational,80
+Gujarat,Vadodara,Gajarawadi,operational,66.0,66.0,Operational,80
+Gujarat,Vadodara,Kapurai,operational,43.0,43.0,Operational,80
+Gujarat,Vadodara,Rajivnagar,operational,78.0,26.0,Operational,80
+Gujarat,Vadodara,Sayaji garden,operational,8.5,7.0,Operational,80
+Gujarat,Vadodara,Channi,operational,21.0,21.0,Operational,80
+Gujarat,Vadodara,Atladara (old),operational,43.0,43.0,Operational,80
+Gujarat,Vadodara,Atladara (new),operational,43.0,43.0,Operational,80
+Gujarat,Gandhinagar,Jaspur 2007,operational,76.0,41.0,Operational,80
+Gujarat,Gandhinagar,Sargasan 2012-13,operational,10.0,3.0,Operational,80
+Gujarat,Gandhinagar,Basan 2011-12,operational,2.0,1.0,Operational,80
+Gujarat,Rajkot,Nr Raiya village,operational,51.0,35.0,Operational,80
+Gujarat,Rajkot,Raiyadhar 2017,operational,56.0,15.0,Operational,81
+Gujarat,Rajkot,Nr Madhapar 2018,operational,44.5,15.0,Operational,81
+Gujarat,Rajkot,Nr Kothariya Village 2017,operational,15.0,5.0,Operational,81
+Gujarat,Rajkot,Gavaridad 2018,operational,70.0,30.0,Operational,81
+Gujarat,Rajkot,Madhapar 2019,operational,80.0,20.0,Operational,81
+Gujarat,Bhavnagar,"Nari road, Kumbharwada 31.10.2018",operational,30.0,24.0,Operational,81
+Gujarat,Bhavnagar,Behind Excel industries 9.3.2018,operational,45.0,40.0,Operational,81
+Gujarat,Jamnagar,Navagam Ghed 31.08.2016,operational,70.0,65.0,Operational,81
+Gujarat,Gandhidham,Gandhidham,operational,18.0,18.0,Operational,81
+Gujarat,Anjar,Anjar,operational,12.0,4.0,Operational,81
+Gujarat,Patan,Patan,operational,25.0,13.0,Operational,81
+Gujarat,Nadiad,Nadiad,operational,51.26,20.0,Operational,81
+Gujarat,Siddhpur,Siddhpur,operational,5.62,5.0,Operational,81
+Gujarat,Vallabh Vidhyanagar,Vallabh Vidhyanagar,operational,15.0,12.0,Operational,81
+Gujarat,Sanand,Sanand,non-operational,20.5,0.0,Non Operational,81
+Gujarat,Himmatnagar,Himmatnagar,operational,17.51,6.0,Operational,81
+Gujarat,Petlad,Petlad,operational,10.37,8.0,Operational,81
+Gujarat,Dholka,Dholka,operational,13.6,8.0,Operational,81
+Gujarat,Savarkundla,Savarkundla,operational,13.9,5.0,Operational,81
+Gujarat,Gadhda,Gadhda,operational,6.5,2.0,Operational,82
+Gujarat,Kathlal,Kathlal,operational,3.8,2.59,Operational,82
+Gujarat,Mahudha,Mahudha,operational,2.1,1.76,Operational,82
+Gujarat,Bayad,Bayad,operational,4.0,2.06,Operational,82
+Gujarat,Patadi,Patadi,operational,2.8,1.33,Operational,82
+Gujarat,Sojitra,Sojitra,operational,2.3,2.0,Operational,82
+Gujarat,Dwarka,Dwarka,operational,7.5,2.28,Operational,82
+Gujarat,Godhra,Godhra,operational,27.6,4.0,Operational,82
+Gujarat,Bhuj,Bhuj,operational,23.7,19.0,Operational,82
+Gujarat,Bhachau,Bhachau,operational,10.0,4.0,Operational,82
+Haryana,Sonepat,Rathdana Road Sonepat,operational,30.0,20.0,Operational,83
+Haryana,Sonepat,Kakrai Road Sonepat,operational,25.0,10.0,Operational,83
+Haryana,Sonepat,Rajeev Gandhi Education City Phase I,operational,7.5,0.3,Operational,83
+Haryana,Sonepat,Kharkhoda,operational,4.5,2.5,Operational,83
+Haryana,Sonepat,Ganaur STP,operational,7.0,6.29,Operational,83
+Haryana,Sonepat,Gohana,operational,3.0,1.8,Operational,83
+Haryana,Sonepat,Gohana,operational,8.3,6.0,Operational,83
+Haryana,Panipat,Sewah Road Panipat,operational,35.0,35.0,Operational,83
+Haryana,Panipat,Sewah Road Panipat,operational,25.0,19.37,Operational,83
+Haryana,Panipat,Jattal Road Panipat,operational,10.0,5.0,Operational,83
+Haryana,Panipat,Jattal Road Panipat,operational,20.0,12.0,Operational,83
+Haryana,Panipat,Samalkha,operational,5.0,2.82,Operational,83
+Haryana,Panipat,Sector 19 Panipat,operational,30.0,6.0,Operational,83
+Haryana,Panipat,Sector 6 Panipat,operational,0.8,0.5,Operational,83
+Haryana,Karnal,R.K. Puram,operational,8.0,2.0,Operational,83
+Haryana,Karnal,Karnal,operational,40.0,40.0,Operational,83
+Haryana,Karnal,Karnal,operational,8.0,8.0,Operational,83
+Haryana,Karnal,Gogari Road Karnla,operational,10.0,4.5,Operational,83
+Haryana,Karnal,Gharaunda,operational,7.0,4.5,Operational,84
+Haryana,Karnal,Inderi,operational,1.5,1.5,Operational,84
+Haryana,Karnal,Asandh,operational,5.0,3.0,Operational,84
+Haryana,Karnal,Nilokheri,operational,6.0,3.5,Operational,84
+Haryana,Karnal,Nissing,operational,4.0,1.5,Operational,84
+Haryana,Karnal,Taraori,operational,5.5,3.0,Operational,84
+Haryana,Kurukshetra,Thanesar,operational,25.0,17.0,Operational,84
+Haryana,Kurukshetra,Pheowa,operational,8.0,1.57,Operational,84
+Haryana,Kurukshetra,Ladwa Road Shahbad,operational,11.5,4.64,Operational,84
+Haryana,Kurukshetra,Ladwa,operational,7.0,3.5,Operational,84
+Haryana,Kurukshetra,Urban Estate,operational,15.0,12.5,Operational,84
+Haryana,Ambala,Naya Gaon Phase I,operational,3.5,1.25,Operational,84
+Haryana,Ambala,Naya Gaon Phase II,operational,3.5,1.25,Operational,84
+Haryana,Ambala,Urban Estate Amabala City,operational,2.0,2.0,Operational,84
+Haryana,Ambala,Baldev Nagar Phase I,operational,5.0,1.85,Operational,84
+Haryana,Ambala,Baldev Nagar Phase II,operational,3.25,2.5,Operational,84
+Haryana,Ambala,Moti Nagar Phase I,operational,5.0,1.3,Operational,84
+Haryana,Ambala,Moti Nagar Phase II,operational,5.0,1.75,Operational,84
+Haryana,Ambala,Modal Town,operational,6.0,2.2,Operational,84
+Haryana,Ambala,Nasirpur Ambala City,operational,3.25,3.25,Operational,84
+Haryana,Ambala,Sadopur,operational,0.25,1.01,Operational,84
+Haryana,Ambala,Devi Nagar,operational,3.25,1.5,Operational,85
+Haryana,Ambala,Naraingarh Ambala,operational,3.0,1.2,Operational,85
+Haryana,Ambala,Barara,operational,4.0,2.65,Operational,85
+Haryana,Punchkula,Punchkula HUDA,operational,18.0,18.0,Operational,85
+Haryana,Punchkula,Punchkula HUDA,operational,39.0,39.0,Operational,85
+Haryana,Punchkula,Sector 28 Punchkula,operational,15.0,8.0,Operational,85
+Haryana,Punchkula,Kalka,operational,4.5,3.3,Operational,85
+Haryana,Punchkula,Kalka,operational,0.25,0.1,Operational,85
+Haryana,Punchkula,Nalagarh Road Manakpur,operational,5.0,0.35,Operational,85
+Haryana,Punchkula,Chandimandir Punchkula,operational,9.0,6.0,Operational,85
+Haryana,Jhajjar,"Kosli Road, Jhajjar",operational,5.5,4.5,Operational,85
+Haryana,Jhajjar,"Sampla Road, Jhajjar",operational,5.0,3.7,Operational,85
+Haryana,Jhajjar,"Beri, Jhajjar",operational,2.0,0.5,Operational,85
+Haryana,Bahadurgarh,Linepar Bahadurgarh,operational,18.0,7.5,Operational,85
+Haryana,Bahadurgarh,"Najafgarh Road, Bahadurgarh",operational,36.0,12.6,Operational,85
+Haryana,Bahadurgarh,"Beri Road Jhajjar, Bahadurgarh",operational,10.0,6.0,Operational,85
+Haryana,Kaithal,Manas Road Kaithal,operational,10.0,6.8,Operational,85
+Haryana,Kaithal,Manas Road Kaithal,operational,10.0,7.0,Operational,86
+Haryana,Kaithal,Jind Road Kaithal,operational,10.0,1.75,Operational,86
+Haryana,Kaithal,HUDA Kaithal,operational,7.5,7.5,Operational,86
+Haryana,Kaithal,Pundri,operational,3.5,2.1,Operational,86
+Haryana,Kaithal,Kalayat,operational,5.0,1.66,Operational,86
+Haryana,Kaithal,Cheeka,operational,10.0,6.0,Operational,86
+Haryana,Rohtak,"PGIMMS, Rohtak",operational,19.5,10.0,Operational,86
+Haryana,Rohtak,"Sonaria, Rohtak",operational,40.0,27.0,Operational,86
+Haryana,Rohtak,"Kalanour, Rohtak",operational,3.5,1.0,Operational,86
+Haryana,Rohtak,"Meham, Bharan Road, Rohtak",operational,5.0,3.6,Operational,86
+Haryana,Rohtak,"Singhpura, Rohtak",operational,10.0,5.5,Operational,86
+Haryana,Rohtak,"Singhpura, Rohtak",operational,14.0,7.5,Operational,86
+Haryana,Rohtak,"Rohtak, Kanheli Road",operational,10.0,6.0,Operational,86
+Haryana,Rohtak,"Sampla Town, Rohtak",operational,4.0,3.0,Operational,86
+Haryana,Gurgaon,"Sohna, Gurgaon",operational,6.0,3.5,Operational,86
+Haryana,Gurgaon,"Dhanwapur, Gurgaon",operational,68.0,68.0,Operational,86
+Haryana,Gurgaon,"Dhanwapur, Gurgaon",operational,100.0,100.0,Operational,86
+Haryana,Gurgaon,"Dhanwapur, Gurgaon",operational,50.0,50.0,Operational,86
+Haryana,Gurgaon,"Punhana,",operational,4.5,2.5,Operational,86
+Haryana,Gurgaon,"Nuh, Mewat",operational,3.6,1.5,Operational,87
+Haryana,Gurgaon,"Tauru, Mewat",operational,4.5,1.0,Operational,87
+Haryana,Gurgaon,"FirozpurZhirka, Mewat",operational,5.0,1.6,Operational,87
+Haryana,Gurgaon,Pataudi,operational,4.5,3.0,Operational,87
+Haryana,Gurgaon,Behrampur,operational,50.0,45.0,Operational,87
+Haryana,Gurgaon,Behrampur,operational,120.0,110.0,Operational,87
+Haryana,Gurgaon,Farrukhnagar,operational,3.0,2.8,Operational,87
+Haryana,Gurgaon,Hally Mandi,operational,5.5,1.85,Operational,87
+Haryana,Faridabad,Badshahpur,operational,45.0,10.0,Operational,87
+Haryana,Ballabhgarh,Pratapgarh,operational,50.0,50.0,Operational,87
+Haryana,Ballabhgarh,Munjheri,operational,45.0,45.0,Operational,87
+Haryana,Palwal,Hasanpur,operational,3.0,1.2,Operational,87
+Haryana,Palwal,Hathin,operational,4.5,2.9,Operational,87
+Haryana,Palwal,Hodal,operational,9.0,4.35,Operational,87
+Haryana,Palwal,Palwal,operational,9.0,8.0,Operational,87
+Haryana,Jind,Jind,operational,15.0,15.0,Operational,87
+Haryana,Jind,HUDA,operational,10.0,10.0,Operational,87
+Haryana,Jind,Patiala Road Narwana,operational,3.5,2.0,Operational,87
+Haryana,Jind,Narwana,operational,3.75,3.0,Operational,87
+Haryana,Jind,Dablain Road Narwana,operational,2.0,0.75,Operational,87
+Haryana,Jind,Uchana,operational,2.0,1.25,Operational,87
+Haryana,Jind,Uchana,operational,1.5,1.0,Operational,87
+Haryana,Jind,Jind,operational,5.0,5.0,Operational,88
+Haryana,Jind,Julana,operational,4.0,2.6,Operational,88
+Haryana,Jind,Safidon,operational,9.0,4.5,Operational,88
+Haryana,Jind,Jind,operational,7.0,4.0,Operational,88
+Haryana,Bhiwani,Dhana Road Bhiwani,operational,10.0,6.11,Operational,88
+Haryana,Bhiwani,Bhiwani,operational,10.0,7.1,Operational,88
+Haryana,Bhiwani,Bhiwani Phase I,operational,15.0,10.5,Operational,88
+Haryana,Bhiwani,Bhiwani Phase II,operational,15.0,12.5,Operational,88
+Haryana,Bhiwani,"Huda, Bhiwani",operational,10.0,10.0,Operational,88
+Haryana,Bhiwani,Jhajjar / Delhi Road Charkhi Dadri Bhiwani,operational,5.0,1.5,Operational,88
+Haryana,Bhiwani,Chiriya Road Charkhi Dadri Bhiwani,operational,5.0,4.25,Operational,88
+Haryana,Bhiwani,Bawani Khera,operational,4.5,1.25,Operational,88
+Haryana,Bhiwani,Loharu Bhiwani,operational,3.5,2.16,Operational,88
+Haryana,Bhiwani,"Tosham, Bhiwani",operational,3.0,2.0,Operational,88
+Haryana,Bhiwani,Siwani,operational,4.0,2.25,Operational,88
+Haryana,Mohindergarh,Dulana Road Mohindergargh,operational,6.5,1.37,Operational,88
+Haryana,Mohindergarh,Ateli Mandi Mohindergarh,operational,2.0,1.9,Operational,88
+Haryana,Mohindergarh,Kanina Mohindergarh,operational,3.0,0.6,Operational,88
+Haryana,Mohindergarh,Rewari Road Narnaul,operational,7.5,4.0,Operational,88
+Haryana,Rewari,Kharkhara Dharuhera,operational,9.5,3.0,Operational,89
+Haryana,Rewari,Bawal,operational,3.0,1.75,Operational,89
+Haryana,Rewari,Rewari,operational,6.5,5.0,Operational,89
+Haryana,Rewari,Rewari,operational,8.0,4.5,Operational,89
+Haryana,Rewari,Rewari,operational,16.0,12.0,Operational,89
+Haryana,Rewari,Kosli Rewari,operational,3.0,2.0,Operational,89
+Haryana,Rewari,Rewari HUDA,operational,5.0,3.0,Operational,89
+Haryana,Hisar,Hisar,operational,6.5,1.0,Operational,89
+Haryana,Hisar,Dhani Kusal Bhiwani Road Hansi,operational,5.0,4.0,Operational,89
+Haryana,Hisar,Lalpura Jind Road Hansi,operational,7.5,6.0,Operational,89
+Haryana,Hisar,Dhani Gram Barwala,operational,6.0,2.5,Operational,89
+Haryana,Hisar,Azad Nagar Rajgarh Road Hisar,operational,15.0,6.0,Operational,89
+Haryana,Hisar,Rishi Nagar Hisar,operational,40.0,15.0,Operational,89
+Haryana,Hisar,Namauda Hisar,operational,4.0,2.0,Operational,89
+Haryana,Hisar,Ukiana Hisar,operational,6.5,4.0,Operational,89
+Haryana,Hisar,Dabara Tosham Road Hisar,operational,15.0,14.5,Operational,89
+Haryana,Hisar,Kaimiri Road Hisar,operational,4.0,2.0,Operational,89
+Haryana,Sirsa,Shamsabad Patti Kalania Road Sirsa,operational,15.0,9.15,Operational,89
+Haryana,Sirsa,Nattar Vill Sirsa,operational,5.0,4.5,Operational,89
+Haryana,Sirsa,Nattar Vill2 Sirsa,operational,5.0,5.0,Operational,90
+Haryana,Sirsa,Ellenabad Sirsa,operational,7.5,6.0,Operational,90
+Haryana,Sirsa,Daddu Road Sirsa,operational,9.5,4.5,Operational,90
+Haryana,Sirsa,Rania Sirsa,operational,6.0,4.0,Operational,90
+Haryana,Sirsa,Dabawali Sirsa,operational,16.5,4.5,Operational,90
+Haryana,Sirsa,Kelnia District Sirsa,operational,20.0,9.0,Operational,90
+Haryana,Fattehabad,Bhodia Khera Fattehabad,operational,10.0,7.5,Operational,90
+Haryana,Fattehabad,Amani Tohana Fattehabad,operational,10.0,8.0,Operational,90
+Haryana,Fattehabad,Ratia Fattehabad,operational,6.5,4.0,Operational,90
+Haryana,Fattehabad,Majra Fattehabad,operational,10.0,1.0,Operational,90
+Haryana,Fattehabad,Kharati Khera,operational,5.0,3.0,Operational,90
+Haryana,Fattehabad,Jhakai Mandi Fattehabad,operational,3.0,1.0,Operational,90
+Haryana,Yamuna Nagar,Radaur Road Yamuna Nagar,operational,25.0,25.0,Operational,90
+Haryana,Yamuna Nagar,Radaur Road Yamuna Nagar,operational,20.0,20.0,Operational,90
+Haryana,Yamuna Nagar,Badi Majra Yamuna Nagar,operational,10.0,10.0,Operational,90
+Haryana,Yamuna Nagar,Chhachhrauli Yamuna Nagar,operational,3.0,3.0,Operational,90
+Haryana,Yamuna Nagar,Parwalo Yamuna Nagar,operational,24.0,15.0,Operational,90
+Haryana,Yamuna Nagar,Radaur Yamuna Nagar,operational,3.5,3.5,Operational,90
+Himachal Pradesh,Bilaspur,STP Ghumarawin,operational,1.2,0.84,Operational,91
+Himachal Pradesh,Bilaspur,STP Naina Devi ji,operational,1.35,0.75,Operational,91
+Himachal Pradesh,Bilaspur,Khaliar,operational,0.47,,Operational,91
+Himachal Pradesh,Chamba,STP Chamba Barga,operational,1.501,0.85,Operational,91
+Himachal Pradesh,Chamba,STP Chamba Bhagot,operational,0.89,0.75,Operational,91
+Himachal Pradesh,Chamba,STP Shitla Bridge,operational,0.2,0.12,Operational,91
+Himachal Pradesh,Hamirpur,Distt.Hamirpur,operational,1.35,1.05,Operational,91
+Himachal Pradesh,Hamirpur,Distt.Hamirpur,operational,3.13,0.78,Operational,91
+Himachal Pradesh,Hamirpur,Distt.Hamirpur,operational,0.68,0.44,Operational,91
+Himachal Pradesh,Hamirpur,STP Nadaun,operational,1.69,0.1,Operational,91
+Himachal Pradesh,Hamirpur,STP Sujanpur Zone I,operational,1.5,0.52,Operational,91
+Himachal Pradesh,Hamirpur,NIIT hamirpur,operational,0.27,0.27,Operational,91
+Himachal Pradesh,Hamirpur,STP Sujanpur Zone II,operational,1.75,0.1,Operational,91
+Himachal Pradesh,Kullu,"STP Bhootnath,Kullu",operational,2.5,1.5,Operational,91
+Himachal Pradesh,Kullu,STP Manali,operational,1.82,1.82,Operational,91
+Himachal Pradesh,Kullu,STP Badah,operational,0.38,0.12,Operational,91
+Himachal Pradesh,Kullu,STP Lanka Baker,operational,2.57,1.7,Operational,91
+Himachal Pradesh,Kullu,STP Mela Ground (Bhunter),operational,0.99,0.68,Operational,91
+Himachal Pradesh,Kullu,STP Sharabai,operational,0.46,0.25,Operational,92
+Himachal Pradesh,Kullu,STP Jard,operational,0.87,0.19,Operational,92
+Himachal Pradesh,Shimla,"Malyana,",operational,4.44,4.44,Operational,92
+Himachal Pradesh,Shimla,"STP Lalpani, Shimla",operational,10.0,10.0,Operational,92
+Himachal Pradesh,Shimla,"STP Dhalli,Shimla",operational,0.76,0.76,Operational,92
+Himachal Pradesh,Shimla,"Rampur,(khopri)",operational,1.0,0.48,Operational,92
+Himachal Pradesh,Shimla,STP Rampur (Choohabag),operational,0.5,0.26,Operational,92
+Himachal Pradesh,Shimla,STP Rohroo,operational,1.745,1.0,Operational,92
+Himachal Pradesh,Shimla,STP Jubbal,operational,0.65,0.3,Operational,92
+Himachal Pradesh,Shimla,"North Disposal,",operational,5.8,,Operational,92
+Himachal Pradesh,Shimla,Snowdon,operational,1.35,,Operational,92
+Himachal Pradesh,Shimla,Summer Hill,operational,3.93,,Operational,92
+Himachal Pradesh,Shimla,Narkanda,operational,0.45,,Operational,92
+Himachal Pradesh,Shimla,STP Jhakri,operational,1.0,0.28,Operational,92
+Himachal Pradesh,Shimla,STP Theog,operational,1.15,,Operational,92
+Himachal Pradesh,Shimla,STP Kotkhai Zone I,operational,0.305,0.305,Operational,92
+Himachal Pradesh,Shimla,STP Kotkhai Zone II,operational,0.16,0.16,Operational,92
+Himachal Pradesh,Shimla,STP at Saraswati Nagar,operational,0.65,0.65,Operational,93
+Himachal Pradesh,Mandi,STP Raghunath ka Pahar,operational,3.83,0.47,Operational,93
+Himachal Pradesh,Mandi,STP Sunder Nagar,operational,3.55,2.9,Operational,93
+Himachal Pradesh,Mandi,"STP Neri Khadd, Joginder Nagar",operational,1.735,1.21,Operational,93
+Himachal Pradesh,Mandi,STP Sarkaghat Zone B,operational,0.7,0.15,Operational,93
+Himachal Pradesh,Kangra,STP Dharamsala,operational,5.15,3.0,Operational,93
+Himachal Pradesh,Kangra,STP Tanda Medical College Dharamsala,operational,1.4,0.9,Operational,93
+Himachal Pradesh,Kangra,STP Jwalmukhi,operational,2.83,0.7,Operational,93
+Himachal Pradesh,Kangra,STP Palampur,operational,0.351,0.3,Operational,93
+Himachal Pradesh,Kangra,STP Kangra Zone I,operational,1.68,1.05,Operational,93
+Himachal Pradesh,Kangra,STP Kangra Zone II,operational,1.46,0.38,Operational,93
+Himachal Pradesh,Kangra,STP Kangra Zone III(old kangra),operational,0.63,0.44,Operational,93
+Himachal Pradesh,Kangra,STP Nagrota,operational,1.34,1.0,Operational,93
+Himachal Pradesh,Kangra,STP Dehra,operational,1.38,1.38,Operational,93
+Himachal Pradesh,Kinnaur,STP Rekong-Peo,operational,1.0,0.3,Operational,93
+Himachal Pradesh,Kinnaur,STP Paonta Sahib Zone I,operational,0.44,0.33,Operational,93
+Himachal Pradesh,Sirmour,STP Paonta Sahib Zone II,operational,1.0,0.2,Operational,93
+Himachal Pradesh,Solan,STP Solan Zone B,operational,2.9,0.56,Operational,94
+Himachal Pradesh,Solan,STP Arki,operational,0.7,0.27,Operational,94
+Himachal Pradesh,Solan,Nalagarh,operational,3.62,3.62,Operational,94
+Himachal Pradesh,Solan,Parwanoo,operational,0.07,0.07,Operational,94
+Himachal Pradesh,Solan,STP Kunihar Arki,operational,0.9,0.31,Operational,94
+Himachal Pradesh,Una,Una Zone-D,operational,0.65,0.24,Operational,94
+Himachal Pradesh,Una,Una Zone-B,operational,2.53,0.128,Operational,94
+Himachal Pradesh,Solan,STP for Baddi Town at Kenduwal,under construction,5.5,,Under Construction,94
+Himachal Pradesh,Mandi,STP at Rewalsar,under construction,0.35,,Under,94
+Himachal Pradesh,Bilaspur,STP at Talai,under construction,1.0,,Under,94
+Himachal Pradesh,Shimla,STP at Sunni,under construction,0.65,,Under,94
+Himachal Pradesh,Chamba,"STP at Dalhousie,",under construction,2.15,,Under Construction,94
+Himachal Pradesh,Una,STP Gagret,under construction,3.14,,Under,94
+Himachal Pradesh,Una,STP at Chintpurni (Zone-1),under construction,0.57,,Under Construction,94
+Himachal Pradesh,Una,STP at Chintpurni,under construction,2.01,,Under,94
+Himachal Pradesh,Una,STP at Chintpurni,under construction,2.49,,Under,94
+Himachal Pradesh,Una,STP Mehatpur Town (Zone ABC),under construction,0.77,,Under Construction,95
+Himachal Pradesh,Una,STP NIT,under construction,0.6,,Under,95
+Himachal Pradesh,Una,STP at Santoshgarh,under construction,1.65,,Under,95
+Himachal Pradesh,Paonta Sahib,(Badripur- Kishanpura at,under construction,1.72,,Under Construction,95
+Himachal Pradesh,Shimla,19.05.2020,not stated,1.75,,,95
+Himachal Pradesh,Shimla,5.06.2020,not stated,9.35,,,95
+Himachal Pradesh,Shimla,19.03.2020,not stated,0.74,,,95
+Himachal Pradesh,Shimla,MLD,under construction,2.0,,Construction,95
+Himachal Pradesh,Kullu,area Kullu,under construction,0.06,,Construction,95
+Himachal Pradesh,Solan,"STP at Parwanoo,",proposed,1.0,,Planning,96
+Himachal Pradesh,Solan,"Village-Tipra,",proposed,1.0,,Planning,96
+Himachal Pradesh,Mandi,STP at sarkaghat Zone-C,proposed,1.67,,Planning,96
+Himachal Pradesh,Chamba,"STP at Dalhousie,",proposed,1.01,,Planning,96
+Himachal Pradesh,Paonta Sahib,"STP at Trilokpur, Kala Amb",proposed,1.0,,Planning,96
+Himachal Pradesh,Solan,"# STP at Solan, District- Solan H.P.",not stated,3.9,,(completed) + 01 MLD,96
+Himachal Pradesh,Kangra,"Div. Nurpur, Tehsil",proposed,3.13,,Planning,96
+Himachal Pradesh,Mandi,Mandi,not stated,6.28,,,96
+Jammu & Kashmir,Jammu,Bhagwati Nagar,operational,30.0,13.0,Operational,97
+Jammu & Kashmir,Jammu,Bhagwati Nagar,trial or commissioning,27.0,0.0,Under Testing & Commissioning,97
+Jammu & Kashmir,Jammu,Bhagwati Nagar,trial or commissioning,10.0,0.0,Under refurbushment Testing & Commissioning,97
+Jammu & Kashmir,Jammu,Bhagwati Nagar,trial or commissioning,0.164,0.0,Under Testing & Commissioning,97
+Jammu & Kashmir,Jammu,Belicharana,under construction,4.0,0.0,Under Construction,97
+Jammu & Kashmir,Nagrota,Jagti,operational,4.0,2.0,Operational,97
+Jammu & Kashmir,Patnatop,Patnatop,non-operational,1.2,0.0,Non Operational,97
+Jammu & Kashmir,Udhampur,Baryal,non-operational,8.0,0.0,Non Operational,97
+Jammu & Kashmir,Udhampur,Omara,non-operational,4.0,0.0,Non Operational,97
+Jammu & Kashmir,Udhampur,Pittan,non-operational,1.6,32.92315,Non Operational,97
+Jammu & Kashmir,Reasi Katra,Bhawan LoA,operational,3.2,2.08,Operational,97
+Jammu & Kashmir,Srinagar,Hazratbal,operational,7.5,7.0,Operational,97
+Jammu & Kashmir,Srinagar,Habak,operational,3.2,3.0,Operational,97
+Jammu & Kashmir,Srinagar,Nishat Laam,operational,4.5,4.2,Operational,97
+Jammu & Kashmir,Srinagar,Barinambal New,operational,16.1,12.0,Operational,97
+Jammu & Kashmir,Srinagar,Barinambal Old,operational,17.1,,Operational,97
+Jammu & Kashmir,Srinagar,Nallah Amir Khan,operational,5.4,4.0,Operational,97
+Jammu & Kashmir,Srinagar,B.B. Cantt,non-operational,5.0,0.0,Non Operational,98
+Jammu & Kashmir,Srinagar,Pahalgam,operational,2.0,1.0,Operational,98
+Jammu & Kashmir,Srinagar,Noorbagh Palpora,under construction,60.0,0.0,Under Construction,98
+Jammu & Kashmir,Srinagar,Gulmarg,proposed,2.5,0.0,Proposed,98
+Jammu & Kashmir,Srinagar,Mehndi Kadal,non-operational,4.0,0.0,Non Operational,98
+Jammu & Kashmir,Srinagar,Uranhal Batingo,operational,0.062,0.0,Operational,98
+Jammu & Kashmir,Srinagar,Alochi Bagh,operational,0.164,0.0,Operational,98
+Jammu & Kashmir,Srinagar,Achen,under construction,0.13,0.0,Under Construction,98
+Jammu & Kashmir,Srinagar,Sonamarg,proposed,1.0,0.0,Proposed,98
+Jharkhand,Ranchi,,operational,10.0,10.0,Operational,99
+Jharkhand,Ranchi,,under construction,37.0,0.0,Under Construction,99
+Jharkhand,Ranchi,,proposed,269.0,0.0,Proposed,99
+Jharkhand,Sahibganj,,operational,12.0,5.0,Operational,99
+Jharkhand,Rajmahal,,under construction,3.5,0.0,Under Construction,99
+Jharkhand,Adityapur,,under construction,36.0,0.0,Under Construction,99
+Jharkhand,Dhanbad,,proposed,144.0,0.0,Proposed,99
+Jharkhand,Phusro,,proposed,15.0,0.0,Proposed,99
+Jharkhand,Ramgarh,,proposed,40.0,0.0,Proposed,99
+Jharkhand,Mango,,proposed,43.0,0.0,Proposed,99
+Jharkhand,Jamshedpur,,proposed,20.0,0.0,Proposed,99
+Jharkhand,Jugsalai,,proposed,9.0,0.0,Proposed,99
+Karnataka,Anekal,"Anekal Town Municipal Council, Anekal Town, Kasaba Hobli, Anekal Taluk, Bangalore Urban District",non-operational,3.1,,Non Operational,100
+Karnataka,Anekal,"Anekal Town Municipal Council, Anekal Town, Kasaba Hobli, Anekal Taluk, Bangalore Urban District",non-operational,3.3,,Non Operational,100
+Karnataka,Bengaluru,"Bangalore Urban, Dasarahalli",operational,20.0,8.218,Operating,100
+Karnataka,Bengaluru,"Bangalore Urban, Dasarahalli",operational,20.0,7.778,Operating,100
+Karnataka,Bengaluru,"Bangalore Urban, Dasarahalli",operational,5.0,3.145,Operating,100
+Karnataka,Doddaballapura,"CMC, Doddaballapura",operational,12.0,5.0,Operating,100
+Karnataka,Kollegal,"CMC, Kollegala, Charnarajanagara District",operational,3.34,3.34,Operating,100
+Karnataka,Chamarajanagar,"CMC, Charnarajanagar",operational,9.0,6.0,Operating,100
+Karnataka,Gundlupet,"TMC, Gundlupet( (2 no) 2.1 MLD & 1.5 MLD)",operational,3.6,3.0,Operating,100
+Karnataka,Chikkamagaluru,CMC Chikkarnagalur,non-operational,20.0,0.0,No,100
+Karnataka,Birur,"TMC Birur, Chikkarnagalur District",non-operational,2.5,2.5,Not Operating,100
+Karnataka,Haveri,"The Commissioner, City Municipal Council, Haveri District",under construction,4.71,,Under Construction,100
+Karnataka,Ranebennur,"The Commissioner, City Municipal Council, Ranebeunur, Haveri District",operational,15.0,4.0,Operating,100
+Karnataka,Byadgi,"The Chief Officer, Town Municipal Council, Byadgi , Haveri District",under construction,5.0,,Under Construction,100
+Karnataka,Chikkaballapura,"CMC - Chikkaballapura, Chikkaballapura (T) &(D)",operational,10.0,5.0,Operating,100
+Karnataka,Chintamani,"CMC- Chintharnani, Chintharnani (T), Chikkaballaoura (D)",operational,2.0,2.0,Operating,101
+Karnataka,Shidlaghatta,"CMC - Shidlaghatta, Shidlaghatta (T), Chikkaballapura (D)",non-operational,3.1,0.0,Not Operating,101
+Karnataka,Chitradurga,Chitradurga,operational,20.0,3.0,Operating,101
+Karnataka,Raichur,"Eklaspur City Municipal Council, Raichur District",operational,20.0,10.0,Operating,101
+Karnataka,Hosur,Hosur,operational,8.0,5.0,Operating,101
+Karnataka,Hutti,"Hutti Notified Area, Hutti, Lingasugur-Tq. Raichur District. 2x1.25",operational,2.5,0.0,Operating,101
+Karnataka,Dharwad,"Dharwad (2 STPs 01-40MLD, 01-20MLD)",operational,60.0,60.0,Operating,101
+Karnataka,Gadag,"CMC,GADAG",non-operational,10.8,,No,101
+Karnataka,Lakshmeshwar,"TMC, LAXMESHW ARA, Gadag District",non-operational,5.5,,No,101
+Karnataka,Nargund,"TMC, NARAGUND, Gadag District",non-operational,4.18,,No,101
+Karnataka,Hassan,CMC Hassan,operational,10.0,10.0,Operating,101
+Karnataka,Belur,"TMC Belur, Hassan District",operational,2.7,2.7,Operating,101
+Karnataka,Arsikere,"TMC Arsikere, Hassan District",operational,3.5,3.5,Operating,101
+Karnataka,Channarayapatna,"TMC Channarayapatna, Hassan District",operational,4.5,4.5,Operating,101
+Karnataka,Holenarasipura,"TMC Holenarasipura, Hassan District",operational,3.0,3.0,Operating,102
+Karnataka,Kalaburagi,Kalaburagi,operational,40.0,30.0,Operating,102
+Karnataka,Kalaburagi,Kalaburagi,operational,25.0,10.0,Operating,102
+Karnataka,Jewargi,"TMC Jewargi, Kalaburagi District",non-operational,3.25,0.0,No,102
+Karnataka,Karwar,CMCKarwar,operational,1.5,1.5,Operating,102
+Karnataka,Bhatkal,"TMC Bhatkal, Karwar District",operational,1.5,1.5,Operating,102
+Karnataka,Koppal,City Municipal Conuncil (CM C) Koppal,under construction,9.0,,Under Construction,102
+Karnataka,Gangavathi,"City Municipal Conuocil (C M C ) Gangavathi, Koppa! District",non-operational,9.0,,Non Operational,102
+Karnataka,Mandya,CMC Mandya (2 Nos. of STP of 9.6 MLD & 8.9 MLD),operational,18.5,11.2,Operating,102
+Karnataka,Maddur,"TMC Maddur, Mandya District",operational,3.5,2.8,Operating,102
+Karnataka,Malavalli,"TMC Malavalli, Mandya District",operational,5.69,3.6,Operating,102
+Karnataka,Srirangapatna,"TMC Srirangapatna, Mandya District",operational,3.59,2.69,Operating,102
+Karnataka,Nagamangala,"TMC Nagamangala, Mandya District",operational,3.0,1.6,Operating,102
+Karnataka,Mangaluru,City CorporationMangalore 1 STP PANCHADY,operational,8.75,8.75,Operating,102
+Karnataka,Mangaluru,"2 STP Surthkal, Dakshina Kannada (Man galore)",operational,16.5,16.5,Operating,103
+Karnataka,Mangaluru,"3. STP Jappinamogaru,Dakshina Kannada (Mangalore)",operational,20.0,20.0,Operating,103
+Karnataka,Mangaluru,"4. STP Kavoor, Dakshina Kannada (Man galore)",operational,43.5,43.5,Operating,103
+Karnataka,Sullia,"Town Panchayat(TP)- Sullia,Dakshina Kannada (Mangalore)",operational,0.5,400.0,Operating,103
+Karnataka,Nanjangud,"Nanjangud, CMC, Mysore District",operational,7.0,1.365,Operating,103
+Karnataka,Hunsur,"Hunsur, CMC, Mysore District",operational,3.9,3.9,Operating,103
+Karnataka,T. Narasipura,"T.Narasipura, TMC, Mysore District",operational,5.5,3.8,Operating,103
+Karnataka,Bannur,"Bannur, TMC, Mysore District",operational,3.31,2.36,Operating,103
+Karnataka,K.R. Nagar,"K.R.Nagar, TMC",operational,1.45,3.8,Operating,103
+Karnataka,K.R. Nagar,"K.R.Nagar, TMC",non-operational,1.45,3.8,Non Operational,103
+Karnataka,Mysuru,"Kesare, Mysore District",non-operational,30.0,15.0,Non Operational,103
+Karnataka,Mysuru,"Rayankere, Mysore District",non-operational,60.0,39.0,Non Operational,103
+Karnataka,Mysuru,"Vidyaranyanpuram, Mysore District",non-operational,67.65,51.0,Non Operational,103
+Karnataka,Ramanagara,CMC-Ramanagara,operational,7.56,6.0,Operating,103
+Karnataka,Kanakapura,"CMC-Kanakapura, Ramanaaar District",operational,6.29,3.8,Operating,103
+Karnataka,Magadi,"TMC-Magadi, Ramanaaar District",operational,3.7,2.9,Operating,103
+Karnataka,Shivamogga,"City Corporation,Shivamogga Sy.No.27 Thevarachatnally, Shi vamogga Tq & Dist.",operational,35.58,13.0,Operating,104
+Karnataka,Shivamogga,"City Corporation,Shivarnogga Gandhi Park,Shivamogga City,Shivamogga Taluk & Dist.",non-operational,0.05,13.0,No,104
+Karnataka,Shivamogga,"City Corporation, Shivamogga, Sy.No.33/PIPurle village, Shivamogga Tq & Dist.",non-operational,5.13,13.0,No,104
+Karnataka,Shikaripura,"Town Municipal Council,Shikaripura,Sy.No.37, Ambargoppa Benharak Grarna,Kuprihalli Gramtana,Shivamogga Dist.",non-operational,5.0,,No,104
+Karnataka,Sagar,"City Municipal Council Sagar, Sy.46,Kasaba Hobli, Shiruvala Village,SagarTq, Shivamogga District",non-operational,9.0,,No,104
+Karnataka,Bhadravati,"City Municipal Council, Bhadravathi Jatpat Nagara,Bhadravathi,Shivamo gga Dist.",operational,5.83,3.0,Operating,104
+Karnataka,Bhadravati,"City Municipal Council,Bhadravtahi, Tarikere Road, Bhadravathi, Shivarnogga Dist.",operational,7.2,3.0,Operating,104
+Karnataka,Bhadravati,"City Municipal Council, Bhadravathi, Sy.13, Ward No.22, Ujjinipura, Bhadravathi, Shivamogga",non-operational,1.0,3.0,NO,104
+Karnataka,Vijayapura,"CMC, Vijayapura",operational,31.0,21.7,Operating,104
+Karnataka,Yadgir,"CMC, Yadgir",operational,11.0,,Operating,104
+Karnataka,Shahapur,"CMC, Shhaapur",operational,9.0,,Operating,105
+Karnataka,Shorapur,"CMC, Shorapur",operational,1.1,,Operating,105
+Karnataka,Gurumitkal,"TMC, Gurumitkal",operational,0.3,,Operating,105
+Karnataka,Davanagere,"Davangere CC, Kundvada village",operational,14.8,10.0,Operating,105
+Karnataka,Davanagere,"Doddabhudihal Village, Davanagere District",operational,20.0,16.0,Operating,105
+Karnataka,Davanagere,"Doddabhudihal Village, Davanagere District",operational,20.0,16.0,Operating,105
+Karnataka,Davanagere,"Avaragere Village, Davanagere District",operational,5.0,3.0,Operating,105
+Karnataka,Harihar,"Harihara CMC, Davanagere District",under construction,18.0,6.8,Under Construction,105
+Karnataka,Tumakuru,City Corporation Tumkur,operational,25.0,20.0,Operating,105
+Karnataka,Tiptur,"City Municipal Council Tiptur, Tumkur District",operational,12.0,6.0,Operating,105
+Karnataka,Turuvekere,"Town Panchayath Turuvekere, Turnkur District",not stated,1.97,0.0,,105
+Karnataka,Badami,"TMC, Badami, Bagalkot District",not stated,4.3,0.0,,105
+Karnataka,Mudhol,"CMC, Mudhol, Bagalkot District",not stated,9.06,0.0,,105
+Karnataka,Ilkal,"CMC, Ilkal, Bagalkot District",not stated,8.0,0.0,,105
+Karnataka,Jamakhandi,"CMC, Jarnakhandi, Bagalkot District",not stated,7.6,0.0,,105
+Karnataka,Bagalkot,"CMC, Bagalkot (BTDA), Bagalkot District",not stated,7.5,0.0,,105
+Karnataka,Bagalkot,"CMC, Bagalkot, Bagalkot District",not stated,8.0,6.0,,105
+Karnataka,Hunagund,"TMC, Hunagund,Bagalkot District",not stated,3.5,2.8,,106
+Karnataka,Ballari,Ballari,operational,30.0,20.0,Operating,106
+Karnataka,Ballari,Ballari,operational,15.0,7.5,Operating,106
+Karnataka,Huvina Hadagali,Huvinahadagali/Ba!alri Ballari District,operational,4.27,2.3,Operating,106
+Karnataka,Bidar,Bidar,non-operational,17.26,,No,106
+Karnataka,Humnabad,"Humnabad Tq, Bidar District",non-operational,6.0,,No,106
+Karnataka,Chikkodi,"TMC Chikkodi, Chikkodi District",operational,5.8,2.1448,Operating,106
+Karnataka,Sadalaga,"TMC Sadalaga, Chikkodi District",operational,3.72,1.1424,Operating,106
+Karnataka,Gokak,"CMC Gokak, Chikkodi District",operational,8.7,2.5312,Operating,106
+Karnataka,Udupi,CMC Udupi,operational,12.0,5.5,Operating,106
+Karnataka,Kundapura,"TMC Kundapura, Uduoi District",non-operational,3.1,0.0,No,106
+Karnataka,Karkala,"TMC Karkala, Udupi District",non-operational,3.0,0.0,No,106
+Karnataka,Kaup,"TMC Kaup, Uduoi District",non-operational,0.3,0.0,No,106
+Karnataka,Bengaluru,"Bangalore urban, Rajacanal",operational,40.0,36.0,Operating,106
+Karnataka,Bengaluru,"Bangalore urban, Rajacanal",operational,40.0,40.0,Operating,106
+Karnataka,Bengaluru,"Bangalore Urban, Jakkur",operational,15.0,15.0,Operating,106
+Karnataka,Bengaluru,"Bangalore Urban,K & C Valley",operational,218.0,183.0,Operating,107
+Karnataka,Bengaluru,"Bangalore Urban,K & C Vallev",operational,30.0,30.0,Operating,107
+Karnataka,Bengaluru,"Bangalore Urben, Horamavu",operational,20.0,20.0,Operating,107
+Karnataka,Bengaluru,"Bangalore Urban, Sarakki",operational,5.0,4.0,Operating,107
+Karnataka,Bengaluru,"Bangalore Urban, Bellandur Amanikere",operational,90.0,90.0,Operating,107
+Karnataka,Bengaluru,"Bangalore Urban, Lalbagh",operational,1.5,,Operating,107
+Karnataka,Bengaluru,"Bangalore Urban, Cubbon Park",operational,4.0,,Operating,107
+Karnataka,Bengaluru,"Bangalore Urban, Hebbal",operational,60.0,35.0,Operating,107
+Karnataka,Bengaluru,"Bangalore Urban, Yelhanka",operational,10.0,8.0,Operating,107
+Karnataka,Bengaluru,"Bangalore Urban, Yelemelle chellappa chetty",operational,15.0,13.0,Operating,107
+Karnataka,Bengaluru,"Bangalore Urban, Chikkabanavara",operational,5.0,3.5,Operating,107
+Karnataka,Bengaluru,"Bangalore Urban, Mailsandra",operational,75.0,75.0,Operating,107
+Karnataka,Bengaluru,"Bangalore Urban, V Vallev",operational,180.0,70.0,Operating,107
+Karnataka,Bengaluru,"Bangalore Urban ,VValley (TIP)",operational,10.0,10.0,Operating,107
+Karnataka,Bengaluru,"Bangalore Urban, Kemparnbudhi",operational,1.0,1.0,Operating,107
+Karnataka,Bengaluru,"Bangalore Urban, Mallathahalli",operational,5.0,5.0,Operating,107
+Karnataka,Bengaluru,"Bangalore Urban, Kadugodi",operational,6.0,4.0,Operating,107
+Karnataka,Bengaluru,"Bangalore Urban, Halasuru",operational,2.0,1.8,Operating,108
+Karnataka,Bengaluru,"Bangalore Urban, Nagasandra",operational,20.0,10.814,Operating,108
+Karnataka,Bengaluru,"Bangalore Urban, Nagasandra",operational,20.0,8.484,Operating,108
+Karnataka,Bengaluru,"Bangalore Urban, K R Purarn",operational,20.0,20.0,Operating,108
+Karnataka,Bengaluru,"Bangalore Urban, Doddabele",operational,40.0,30.0,Operating,108
+Karnataka,Bengaluru,"Bangalore Urban, Kadabeesanahalli",operational,50.0,42.0,Operating,108
+Karnataka,Bengaluru,"Bangalore Urban, K & C Valley",operational,60.0,60.0,Operating,108
+Karnataka,Bengaluru,"Bangalore Urban, Kengeri",operational,60.0,40.0,Operating,108
+Karnataka,Bengaluru,"Bangalore Urban, Doddabele",operational,20.0,20.0,Operating,108
+Karnataka,Bengaluru,"Bangalore Urban, Hulimavu",operational,10.0,4.5,Operating,108
+Karnataka,Bengaluru,"Bangalore Urban, Agaram",operational,35.0,15.0,Operating,108
+Karnataka,Bengaluru,"Bangalore Urban, K&C Valley",under construction,150.0,,Under Construction,108
+Karnataka,Bengaluru,"Bangalore Urban, Chikkabegur",under construction,5.0,,Under Construction,108
+Karnataka,Bengaluru,"Bangalore Urban, K.R. Puram",under construction,20.0,,Under Construction,108
+Karnataka,Bengaluru,"Bangalore Urban, Hebbal",under construction,100.0,,Under Construction,108
+Karnataka,Bengaluru,"Bangalore Urban, V. Valley",under construction,150.0,,Under Construction,108
+Karnataka,Basavana Bagewadi,"Town Municipal Council, Basavana Bagewadi Bagewadi Taluk, Vijayapura District.",operational,4.02,2.4,Operating,109
+Karnataka,Muddebihal,"Town Municipal Council, Muddebihal Town, Mudnal Tank, Muddebihal Taluk,",under construction,5.24,,Under Construction,109
+Karnataka,Talikote,"Town Municipa] Council, Tlikote Town, Muddebihal Taluk,",operational,4.24,2.5,Operating,109
+Karnataka,Indi,"Town Municipal Council, Indi Town, Indi Taluk, Vijayapura",operational,4.24,2.5,Operating,109
+Kerala,Thiruvananthapuram,Thiruvananthapuram,operational,107.0,44.0,Operational,110
+Kerala,Pathanamthitta,Pathanamth,not stated,5.0,3.5,,110
+Kerala,Alappuzha,Alappuzha,not stated,0.18,0.18,,110
+Kerala,Kottayam,Kottayam,not stated,0.09,0.09,,110
+Kerala,Ernakulam,Ernakulam,operational,4.5,3.5,Operational,110
+Kerala,Thrissur,Thrissur,operational,3.0,3.0,Operational,110
+Kerala,Kannur,Kannur,not stated,0.5,0.5,,110
+Madhya Pradesh,Bhopal,Bhopal (M Corp.),operational,35.0,30.43,Operational,111
+Madhya Pradesh,Bhopal,Bhopal (M Corp.),operational,10.0,8.69,Operational,111
+Madhya Pradesh,Bhopal,Bhopal (M Corp.),operational,16.7,14.52,Operational,111
+Madhya Pradesh,Bhopal,Bhopal (M Corp.),operational,2.59,2.25,Operational,111
+Madhya Pradesh,Bhopal,Bhopal (M Corp.),operational,4.5,3.91,Operational,111
+Madhya Pradesh,Bhopal,Bhopal (M Corp.),operational,13.0,11.3,Operational,111
+Madhya Pradesh,Bhopal,Bhopal (M Corp.),operational,4.0,3.48,Operational,111
+Madhya Pradesh,Bhopal,Bhopal (M Corp.),operational,2.0,1.74,Operational,111
+Madhya Pradesh,Bhopal,Bhopal (M Corp.),operational,2.5,2.17,Operational(BHEL),111
+Madhya Pradesh,Dewas,Dewas (M Corp.),operational,12.0,2.6,Operational,111
+Madhya Pradesh,Gwalior,Gwalior (M Corp.),operational,50.0,50.0,Operational,111
+Madhya Pradesh,Indore,Indore (M Corp.),operational,245.0,220.87,Operational,111
+Madhya Pradesh,Indore,Indore (M Corp.),operational,78.0,70.32,Operational,111
+Madhya Pradesh,Indore,Indore (M Corp.),operational,12.0,10.82,Operational,111
+Madhya Pradesh,Jabalpur,Jabalpur (M Corp.),operational,50.55,7.0,Operational,111
+Madhya Pradesh,Singrauli,Singrauli (M Corp.),operational,28.22,7.94,Operational (NTPC),111
+Madhya Pradesh,Ujjain,Ujjain (M Corp.),operational,83.0,64.0,Operational,111
+Madhya Pradesh,Sehore,Sehore (M),operational,12.0,5.0,Operational,111
+Madhya Pradesh,Vidisha,Vidisha (M),operational,7.2,7.2,Operational,111
+Madhya Pradesh,Burhanpur,Burhanpur (M Corp.),non-operational,4.5,0.0,Non-Operational,111
+Madhya Pradesh,Burhanpur,Burhanpur (M Corp.),non-operational,6.0,0.0,Non-Operational,111
+Madhya Pradesh,Rewa,Rewa (M Corp.),non-operational,12.0,0.0,Non-Operational,111
+Madhya Pradesh,Bhind,Bhind (M),under construction,12.0,0.0,Work in progress,111
+Madhya Pradesh,Bhopal,Bhopal (M Corp.),under construction,3.5,0.0,Work in progress,111
+Madhya Pradesh,Bhopal,Bhopal (M Corp.),under construction,3.5,0.0,Work in progress,112
+Madhya Pradesh,Bhopal,Bhopal (M Corp.),under construction,9.5,0.0,Work in progress,112
+Madhya Pradesh,Bhopal,Bhopal (M Corp.),under construction,4.5,0.0,Work in progress,112
+Madhya Pradesh,Bhopal,Bhopal (M Corp.),under construction,2.0,0.0,Work in progress,112
+Madhya Pradesh,Bhopal,Bhopal (M Corp.),under construction,6.0,0.0,Work in progress,112
+Madhya Pradesh,Bhopal,Bhopal (M Corp.),under construction,32.0,0.0,Work in progress,112
+Madhya Pradesh,Bhopal,Bhopal (M Corp.),under construction,20.5,0.0,Work in progress,112
+Madhya Pradesh,Bhopal,Bhopal (M Corp.),under construction,5.0,0.0,Work in progress,112
+Madhya Pradesh,Bhopal,Bhopal (M Corp.),trial or commissioning,35.0,0.0,Under Testing & Commissioning,112
+Madhya Pradesh,Bhopal,Bhopal (M Corp.),under construction,2.0,0.0,Work in progress,112
+Madhya Pradesh,Burhanpur,Burhanpur (M Corp.),under construction,21.0,0.0,Work in progress,112
+Madhya Pradesh,Datia,Datia (M),under construction,12.0,0.0,Work in progress,112
+Madhya Pradesh,Guna,Guna (M),under construction,7.6,0.0,Work in progress,112
+Madhya Pradesh,Guna,Guna (M),under construction,14.65,0.0,Work in progress,112
+Madhya Pradesh,Gwalior,Gwalior (M Corp.),trial or commissioning,145.0,0.0,Under Trial-run,112
+Madhya Pradesh,Gwalior,Gwalior (M Corp.),under construction,4.0,0.0,Work in progress,112
+Madhya Pradesh,Gwalior,Gwalior (M Corp.),under construction,65.0,0.0,Work in progress,112
+Madhya Pradesh,Gwalior,Gwalior (M Corp.),under construction,8.0,0.0,Work in progress,112
+Madhya Pradesh,Indore,Indore (M Corp.),under construction,6.0,0.0,Work in progress,112
+Madhya Pradesh,Indore,Indore (M Corp.),trial or commissioning,8.0,0.0,Under Testing & Commissioning,112
+Madhya Pradesh,Indore,Indore (M Corp.),under construction,7.0,0.0,Work in progress,112
+Madhya Pradesh,Indore,Indore (M Corp.),under construction,35.0,0.0,Work in progress,112
+Madhya Pradesh,Indore,Indore (M Corp.),under construction,11.0,0.0,Work in progress,112
+Madhya Pradesh,Jabalpur,Jabalpur (M Corp.),under construction,1.0,0.0,Work in progress,112
+Madhya Pradesh,Jabalpur,Jabalpur (M Corp.),under construction,5.0,0.0,Work in progress,112
+Madhya Pradesh,Jabalpur,Jabalpur (M Corp.),under construction,29.0,0.0,Work in progress,113
+Madhya Pradesh,Jabalpur,Jabalpur (M Corp.),under construction,32.0,0.0,Work in progress,113
+Madhya Pradesh,Jabalpur,Jabalpur (M Corp.),under construction,34.0,0.0,Work in progress,113
+Madhya Pradesh,Khargone,Khargone (M),trial or commissioning,17.6,0.0,Under Testing & Commissioning,113
+Madhya Pradesh,Morena,Morena (M),under construction,25.0,0.0,Work in progress,113
+Madhya Pradesh,Murwara (Katni),Murwara (Katni) (M Corp.),under construction,7.5,0.0,Work in progress,113
+Madhya Pradesh,Murwara (Katni),Murwara (Katni) (M Corp.),under construction,6.0,0.0,Work in progress,113
+Madhya Pradesh,Murwara (Katni),Murwara (Katni) (M Corp.),under construction,11.0,0.0,Work in progress,113
+Madhya Pradesh,Neemuch,Neemuch (M),under construction,7.0,0.0,Work in progress,113
+Madhya Pradesh,Neemuch,Neemuch (M),under construction,9.5,0.0,Work in progress,113
+Madhya Pradesh,Ratlam,Ratlam (M Corp.),under construction,16.0,0.0,Work in progress,113
+Madhya Pradesh,Ratlam,Ratlam (M Corp.),under construction,21.5,0.0,Work in progress,113
+Madhya Pradesh,Rewa,Rewa (M Corp.),under construction,1.0,0.0,Work in progress,113
+Madhya Pradesh,Rewa,Rewa (M Corp.),under construction,1.0,0.0,Work in progress,113
+Madhya Pradesh,Rewa,Rewa (M Corp.),under construction,1.0,0.0,Work in progress,113
+Madhya Pradesh,Rewa,Rewa (M Corp.),under construction,6.5,0.0,Work in progress,113
+Madhya Pradesh,Rewa,Rewa (M Corp.),under construction,6.5,0.0,Work in progress,113
+Madhya Pradesh,Rewa,Rewa (M Corp.),under construction,3.0,0.0,Work in progress,113
+Madhya Pradesh,Rewa,Rewa (M Corp.),under construction,6.0,0.0,Work in progress,113
+Madhya Pradesh,Sagar,Sagar (M Corp.),under construction,43.0,0.0,Work in progress,113
+Madhya Pradesh,Satna,Satna (M Corp.),under construction,15.0,0.0,Work in progress,113
+Madhya Pradesh,Satna,Satna (M Corp.),under construction,16.0,0.0,Work in progress,113
+Madhya Pradesh,Satna,Satna (M Corp.),under construction,11.0,0.0,Work in progress,113
+Madhya Pradesh,Singrauli,Singrauli (M Corp.),under construction,11.0,0.0,Work in progress,114
+Madhya Pradesh,Singrauli,Singrauli (M Corp.),under construction,10.0,0.0,Work in progress,114
+Madhya Pradesh,Singrauli,Singrauli (M Corp.),under construction,10.0,0.0,Work in progress,114
+Madhya Pradesh,Ujjain,Ujjain (M Corp.),under construction,92.5,0.0,Work in progress,114
+Madhya Pradesh,Vidisha,Vidisha (M),under construction,22.25,0.0,Work in progress,114
+Madhya Pradesh,Maheshwar,Maheshwar,under construction,4.91,0.0,Work in progress,114
+Madhya Pradesh,Shajapur,Shajapur,under construction,11.1,0.0,Work in progress,114
+Madhya Pradesh,Chhindwara,Chhindwara,under construction,28.0,0.0,Work in progress,114
+Madhya Pradesh,Nasrullaganj,Nasrullaganj,under construction,4.2,0.0,Work in progress,114
+Madhya Pradesh,Amarkantak,Amarkantak,under construction,1.2,0.0,Work in progress,114
+Madhya Pradesh,Dindori,Dindori,under construction,3.85,0.0,Work in progress,114
+Madhya Pradesh,Budhni,Budhni,under construction,2.8,0.0,Work in progress,114
+Madhya Pradesh,Budhni,Budhni,under construction,1.08,0.0,Work in progress,114
+Madhya Pradesh,Shahganj,Shahganj,proposed,2.0,0.0,"The ULB has resolved ""not to execute"" the sewerage scheme and hence, the work is stopped till final decision.",114
+Madhya Pradesh,Mandleshwar,Mandleshwar,under construction,3.0,0.0,Work in progress,114
+Madhya Pradesh,Omkareshwar,Omkareshwar,under construction,0.55,0.0,Work in progress,114
+Madhya Pradesh,Dharampuri,Dharampuri,under construction,2.5,0.0,Work in progress,114
+Madhya Pradesh,Nemawar,Nemawar,under construction,1.0,0.0,Work in progress,114
+Madhya Pradesh,Hoshangabad,Hoshgabad,under construction,21.0,0.0,Work in progress,114
+Madhya Pradesh,Badwani,Badwani,under construction,9.0,0.0,Work in progress,114
+Madhya Pradesh,Sendhwa,Sendhwa,under construction,8.5,0.0,Work in progress,114
+Madhya Pradesh,Barwaha,Barwaha,under construction,3.74,0.0,Work in progress,114
+Madhya Pradesh,Anjad,Anjad,under construction,3.66,0.0,Work in progress,115
+Madhya Pradesh,Saikhda,Saikhda,under construction,2.6,0.0,Work in progress,115
+Madhya Pradesh,Chitrakoot,Chitrakoot,under construction,4.7,0.0,Work in progress,115
+Madhya Pradesh,Dewas,Dewas,under construction,14.0,0.0,Under Construction,115
+Madhya Pradesh,Dewas,Dewas,under construction,22.0,0.0,Under Construction,115
+Madhya Pradesh,Shivpuri,Shivpuri,under construction,20.0,0.0,Under Construction,115
+Madhya Pradesh,Bhedaghat,Bhedaghat,proposed,0.43,0.0,Proposed,115
+Madhya Pradesh,Bhedaghat,Bhedaghat,proposed,0.22,0.0,Proposed,115
+Madhya Pradesh,Bhedaghat,Bhedaghat,proposed,0.06,0.0,Proposed,115
+Madhya Pradesh,Bhedaghat,Bhedaghat,proposed,0.06,0.0,Proposed,115
+Madhya Pradesh,Shahdol,Shahdol,proposed,17.0,0.0,Proposed,115
+Madhya Pradesh,Nagda,Nagda(Scheme II),proposed,12.62,0.0,Proposed,115
+Madhya Pradesh,Mandla,Mandla,proposed,7.75,0.0,Proposed,115
+Madhya Pradesh,Mandla,Mandla,proposed,1.75,0.0,Proposed,115
+Madhya Pradesh,Narsingpur,Narsingpur,proposed,7.75,0.0,Proposed,115
+Madhya Pradesh,Narsingpur,Narsingpur,proposed,1.25,0.0,Proposed,115
+Madhya Pradesh,Khajuraho,Khajuraho,proposed,4.45,0.0,Proposed,115
+Madhya Pradesh,Rajnagar,Rajnagar,proposed,2.82,0.0,Proposed,115
+Madhya Pradesh,Maihar,Maihar,proposed,14.45,0.0,Proposed,115
+Madhya Pradesh,Sanchi,Sanchi,proposed,1.9,0.0,Proposed,115
+Madhya Pradesh,Sanawad,Sanawad,proposed,5.58,0.0,Proposed,115
+Madhya Pradesh,Dhamnod,Dhamnod,proposed,6.8,0.0,Proposed,115
+Madhya Pradesh,Khandwa,Khandwa (M Corp.),operational,0.0018,0.0,Operational,115
+Madhya Pradesh,Morena,Morena (M Corp.),operational,0.0012,0.0012,operational,115
+Madhya Pradesh,Sagar,Sagar (M Corp.),operational,0.02,0.02,operational,116
+Madhya Pradesh,Betul,Betul,operational,0.001,0.001,operational,116
+Madhya Pradesh,Sarni,Sarni,operational,2.655,1.65,operational,116
+Madhya Pradesh,Raisen,Raisen,operational,1.0,1.0,operational,116
+Madhya Pradesh,Shahganj,Shahganj,operational,1.0,0.179,operational,116
+Madhya Pradesh,Pithampur,Pithampur,operational,0.02,0.02,operational,116
+Madhya Pradesh,Sanawad,Sanavad,operational,1.0,0.001,operational,116
+Madhya Pradesh,Maheshwar,Maheshwar,operational,0.001,0.001,operational,116
+Madhya Pradesh,Khargone,Khargone,operational,0.5,0.4,operational,116
+Madhya Pradesh,Malajkhand,Malajkhand,operational,0.031,0.015,operational,116
+Madhya Pradesh,Bamhani,Bamhani,operational,1.0,1.0,operational,116
+Madhya Pradesh,Kymore,Kymore,operational,0.8,0.4,operational,116
+Madhya Pradesh,Gotegaon,Gotegaon,operational,1.0,1.0,operational,116
+Madhya Pradesh,Chakghat,Chakghat,operational,1.0,1.0,operational,116
+Madhya Pradesh,Hatta,Hatta,operational,0.002,0.002,operational,116
+Madhya Pradesh,Damoh,Damoh,operational,0.09,0.09,operational,116
+Madhya Pradesh,Tendukheda,Tendukheda,operational,0.5,0.1,operational,116
+Madhya Pradesh,Patera,Patera,operational,0.5,0.1,operational,116
+Madhya Pradesh,Banda,Banda,operational,1.98,1.98,operational,116
+Madhya Pradesh,Makroniya,Makroniya,operational,1.35,1.35,operational,116
+Madhya Pradesh,Bhaurasa,Bhaurasa,operational,1.5,1.5,operational,116
+Madhya Pradesh,Ratangarh,Ratangarh,operational,0.1,0.1,operational,116
+Madhya Pradesh,Unhel,Unhel,operational,0.01,0.01,operational,116
+Madhya Pradesh,Badnagar,Badnagar,operational,0.001,0.001,operational,116
+Maharashtra,Mumbai,Colaba WWTF Nr Afgan Church Colaba Mumbai - 05,operational,37.0,22.51,Operational,117
+Maharashtra,Mumbai,"LGP WWTF-IPS 89,Dr.A.B. Road Worli Mumbai 18.",operational,757.0,374.78,Operational,117
+Maharashtra,Mumbai,"Malad STP Marve Road, MithChawky, Malad (W), Mumbai-95",operational,240.0,216.06,Operational,117
+Maharashtra,Mumbai,"Charkop STP MHADA, Sector 8 & 9, Kandivali(W),",operational,6.0,4.28,Operational,117
+Maharashtra,Mumbai,Bhandup WWTF Off eastern Express Highway Near Airoli Bridge Traffic Signal Bhandup East,operational,280.0,141.48,Operational,117
+Maharashtra,Mumbai,Ghatkopar WWTF Off eastern Express Highway Near Pant Nagar Traffic Signal Ghatkopar East,operational,386.0,151.7,Operational,117
+Maharashtra,Mumbai,"Worli STP, MCGm, Mumbai",proposed,500.0,,Proposed,117
+Maharashtra,Mumbai,"Bandra STP, MCGM, Mumbai",proposed,360.0,,Proposed,118
+Maharashtra,Mumbai,"Dharavi STP, MCGM, Mumbai",proposed,250.0,,Proposed,118
+Maharashtra,Mumbai,"Versova STP J.P. Road Jn.,Link Road, Near Apnana Bazar, Andheri (W), Mumbai-53",operational,180.0,108.0,Operational,118
+Maharashtra,Mumbai,"Influent Pumping Station Bandra, Opp Swami Vivekanand Garden, Mahim Causway, Mahim (West), Mumbai",operational,797.0,531.0,Operational,118
+Maharashtra,Mumbai,"Ghatkopar STP, MCGM, Mumbai",proposed,337.0,,Proposed,118
+Maharashtra,Mumbai,"Malad STP, MCGM, Mumbai",proposed,605.0,,Proposed,118
+Maharashtra,Thane,"TMC STP Kopri, Thane",operational,120.0,70.0,Operational,118
+Maharashtra,Thane,"TMC STP Mumbra, Thane",operational,32.0,12.0,Operational,118
+Maharashtra,Thane,TMC STP Vartak Nagar,operational,0.9,0.25,Operational,118
+Maharashtra,Thane,Vitava,operational,8.4,1.0,Operational,118
+Maharashtra,Thane,Kharegoan,non-operational,46.76,,Non- Operational,118
+Maharashtra,Thane,"Everest World, Kolshet",operational,23.06,5.0,Operational,118
+Maharashtra,Thane,Lodha,non-operational,22.02,,Non - Operational,119
+Maharashtra,Thane,Nagla Bunder,under construction,7.0,,Under Construction,119
+Maharashtra,Thane,Hiranandani,non-operational,59.0,,Non - Operational,119
+Maharashtra,Mira-Bhayandar,Bhayander (W) near Garden Court Tower,operational,8.0,8.0,Operational,119
+Maharashtra,Mira-Bhayandar,"Golden Nest Road, Bhayander (E) Goddev",operational,12.0,12.0,Operational,119
+Maharashtra,Mira-Bhayandar,"Kanakia, Mira Road (E)",operational,17.0,17.0,Operational,119
+Maharashtra,Mira-Bhayandar,Shanti Park - Mira road - Sanghavinagar,operational,13.0,13.0,Operational,119
+Maharashtra,Mira-Bhayandar,Mhada- shanti garden- Mira Penkarpadagavthan (Mhada Colony),operational,7.0,7.0,Operational,119
+Maharashtra,Mira-Bhayandar,"Shanti nagar Mira road station, Near ayappamandir,",operational,11.0,11.0,Operational,119
+Maharashtra,Mira-Bhayandar,"Near Corporation garden, Kashimira road, Reservation No 170",under construction,12.0,,Under Construction,119
+Maharashtra,Mira-Bhayandar,"Ghodbunder- Kashigaon, MashachhapadaBhayand er, Survey No. 233",operational,14.0,14.0,Operational,119
+Maharashtra,Mira-Bhayandar,Jesal park,operational,2.0,2.0,Operational,119
+Maharashtra,Mira-Bhayandar,"Shrushti complex, Mira Road",operational,1.5,1.5,Operational,119
+Maharashtra,Mira-Bhayandar,Bhayander West,proposed,8.0,,Proposed,120
+Maharashtra,Mira-Bhayandar,Kharigaon,proposed,13.0,,Proposed,120
+Maharashtra,Vasai-Virar,"Bolinge Village STP - 2,",operational,30.0,19.0,Operational,120
+Maharashtra,Vasai-Virar,Chikhaldongri,proposed,13.0,,Proposed,120
+Maharashtra,Vasai-Virar,Nallasopara (East),proposed,30.5,,Proposed,120
+Maharashtra,Vasai-Virar,Nallasopara (West),proposed,49.0,,Proposed,120
+Maharashtra,Vasai-Virar,Navghar Manikpur,proposed,7.1,,Proposed,120
+Maharashtra,Vasai-Virar,Navghar Manikpur,proposed,33.85,,Proposed,120
+Maharashtra,Vasai-Virar,Vasai,proposed,11.57,,Proposed,120
+Maharashtra,Kalyan-Dombivli,Adharwadi,operational,25.0,21.0,Operational,120
+Maharashtra,Kalyan-Dombivli,Barave,operational,15.0,11.0,Operational,120
+Maharashtra,Kalyan-Dombivli,Motagaon,operational,40.0,0.0,Operational,120
+Maharashtra,Kalyan-Dombivli,Chinchpada,operational,40.0,15.0,Operational,120
+Maharashtra,Kalyan-Dombivli,Manda Titwala 2.0 MLD.(E),operational,2.0,1.0,Operational,120
+Maharashtra,Kalyan-Dombivli,Manda Titwala 1.0 MLD (W),operational,1.0,0.5,Operational,120
+Maharashtra,Bhiwandi-Nizampur,Katai-1,operational,13.0,13.0,Operational,120
+Maharashtra,Bhiwandi-Nizampur,Katai-2,non-operational,17.0,0.0,Non- Operational,120
+Maharashtra,Bhiwandi-Nizampur,Bakra Bazar- Bhiwandi,under construction,29.0,,Under Construction,120
+Maharashtra,Bhiwandi-Nizampur,Slaughter House- Idgah,under construction,30.0,,Under Construction,120
+Maharashtra,Bhiwandi-Nizampur,Bhadwad,proposed,9.0,,Proposed,120
+Maharashtra,Bhiwandi-Nizampur,Stepping Garden,proposed,31.0,,Proposed,120
+Maharashtra,Ambernath,Vadalgaon,operational,45.0,22.0,Operational,121
+Maharashtra,Ambernath,Chikloli,operational,9.0,6.0,Operational,121
+Maharashtra,Kulgaon-Badlapur,Badlapur,operational,22.0,20.0,Operational,121
+Maharashtra,Ulhasnagar,Shanti Nagar-1,under construction,15.0,,Under Construction,121
+Maharashtra,Ulhasnagar,Shanti Nagar-2,under construction,31.26,,Under Construction,121
+Maharashtra,Ulhasnagar,Vadholgaon,operational,20.7,,Operational,121
+Maharashtra,Navi Mumbai,Sec-12 C.B.D.,operational,19.0,12.0,Operational,121
+Maharashtra,Navi Mumbai,"Sec-50, Nerul",operational,100.0,40.0,Operational,121
+Maharashtra,Navi Mumbai,"Sec-18, Vashi",operational,100.0,40.0,Operational,121
+Maharashtra,Navi Mumbai,"Sec-20, Sanpada",operational,37.5,18.0,Operational,121
+Maharashtra,Navi Mumbai,"Sec-15, Ghansoli",operational,30.0,10.0,Operational,121
+Maharashtra,Navi Mumbai,"Sec-14, Koparkhairane",operational,87.5,45.0,Operational,121
+Maharashtra,Navi Mumbai,"Sec-18, Airoli",operational,80.0,35.0,Operational,121
+Maharashtra,Panvel,"Bandar Road, Panvel, Dist. Raigad.",operational,14.0,12.0,Operational,121
+Maharashtra,Panvel,"Sector-16, Kharghar, Tal. Panvel, Dist. Raigad.",operational,25.0,23.0,Operational,121
+Maharashtra,Panvel,"Sector-16, Kharghar, Tal. Panvel, Dist. Raigad.",operational,70.0,63.0,Operational,121
+Maharashtra,Panvel,"Sector-32, ,Kamothe, Tal. Panvel, Dist. Raigad.",operational,85.0,79.0,Operational,121
+Maharashtra,Panvel,"Sector-12,Kalamboli, Tal. Panvel, Dist. Raigad.",operational,50.0,47.0,Operational,122
+Maharashtra,Panvel,"Sector-06, Ulwe, Tal. Panvel, Dist. Raigad.",operational,32.0,26.0,Operational,122
+Maharashtra,Panvel,"Kalundre, Kalundre Gaon, Panvel, Navi Mumbai",operational,2.0,1.7,Operational,122
+Maharashtra,Panvel,CIDCO Karanjade,proposed,28.0,,Proposed,122
+Maharashtra,Panvel,CIDCO Taloja Phase-I,proposed,32.0,,Proposed,122
+Maharashtra,Panvel,CIDCO Pushpak Nagar,proposed,45.0,,Proposed,122
+Maharashtra,Roha,"Kundalika River Right Bank at Survy No. 128/3A at Vill. Ashtami, about 120 mtrs. away from Kundalika River",under construction,1.0,,Under Construction,122
+Maharashtra,Roha,"Kundalika River Left Bank, at Survy No. 211/1/2/3/4/8/9/10/11 (0.43A) at Roha.",proposed,4.0,,Proposed,122
+Maharashtra,Nashik,Chehedi STP,operational,22.0,22.0,Operational,122
+Maharashtra,Nashik,Chehedi STP,operational,21.0,21.0,Operational,122
+Maharashtra,Nashik,Panchak,operational,7.5,7.5,Operational,122
+Maharashtra,Nashik,Panchak,operational,21.0,21.0,Operational,122
+Maharashtra,Nashik,Panchak,operational,32.0,32.0,Operational,122
+Maharashtra,Nashik,Tapvan,operational,78.0,78.0,Operational,122
+Maharashtra,Nashik,Tapvan,operational,52.0,52.0,Operational,122
+Maharashtra,Nashik,Agar Takali,operational,70.0,70.0,Operational,123
+Maharashtra,Nashik,Agar Takali,operational,40.0,40.0,Operational,123
+Maharashtra,Nashik,Municipal STP Gangapur,operational,18.0,,Operational,123
+Maharashtra,Nashik,"Municipal STP Pimpalgaon, Baswant",proposed,32.0,,Proposed,123
+Maharashtra,Trimbak,Municipal Council Tryambak,operational,1.0,1.0,Operational,123
+Maharashtra,Shirpur,"Municipal Council - Shirpur, TqShirpurDist Dhule",operational,12.5,8.64,Operational,123
+Maharashtra,Nandurbar,"Municipal Council - Nandurbar, Tq and Dist Nandurbar",operational,17.5,9.3,Operational,123
+Maharashtra,Shirdi,"Shirdi, Tal-- Rahata, Dist- Ahmednagar",operational,16.0,9.0,Operational,123
+Maharashtra,Ahmednagar,"Ahmednagar, Tal &Dist- Ahmednagar",proposed,57.0,,Proposed,123
+Maharashtra,Pune,Erandwane STP S.No.3&4 Erandwane,operational,50.0,50.0,Operational,123
+Maharashtra,Pune,"Bopodi STP, S.No.2A, 2B, 2C, 2D &6 (P) Bopodi",operational,18.0,15.0,Operational,123
+Maharashtra,Pune,"Tanajiwadi S.No.24, Shivajinagar",operational,17.0,13.0,Operational,123
+Maharashtra,Pune,"Bhairoba STP, Final plot No.330 S.No.33A, 33B Koregaon Park",operational,130.0,80.0,Operational,123
+Maharashtra,Pune,"Mundhawa STP, S.No.2,3A,4 Mundhawa",operational,45.0,42.0,Operational,124
+Maharashtra,Pune,"Vithalwadi STP, S.No.20(P) Hingane",operational,32.0,25.0,Operational,124
+Maharashtra,Pune,"Old Naidu STP, S.No.439 To 444 Pune final Plot No. 98 Knndy Road",non-operational,90.0,,Non- Operational,124
+Maharashtra,Pune,"Baner STP, S.No.221 To 227 Baner",operational,30.0,30.0,Operational,124
+Maharashtra,Pune,"Kharadi STP, S.No.74, 75 Kharadi",operational,40.0,40.0,Operational,124
+Maharashtra,Pune,"New Naidu STP, S.No.439 To 444 Pune final Plot No. 98 Knndy Road",operational,115.0,115.0,Operational,124
+Maharashtra,Pune,"Pune Municipal Corporation, Botanical Garden, Pune",proposed,10.0,,Proposed,124
+Maharashtra,Pune,"Pune Municipal Corporation, Baner,",proposed,25.0,,Proposed,124
+Maharashtra,Pune,"Pune Municipal Corporation, Warje, Pune",proposed,28.0,,Proposed,124
+Maharashtra,Pune,"Pune Municipal Corporation, Vadgaon, Pune",proposed,26.0,,Proposed,124
+Maharashtra,Pune,"Pune Municipal Corporation, TanajiWadi",proposed,15.0,,Proposed,124
+Maharashtra,Pune,"Pune Municipal Corporation,Naidu",proposed,127.0,,Proposed,124
+Maharashtra,Pune,"Pune Municipal Corporation, Dhanori, Pune",proposed,33.0,,Proposed,124
+Maharashtra,Pune,"Pune Municipal Corporation, Bhairoba, Pune",proposed,75.0,,Proposed,125
+Maharashtra,Pune,"Pune Municipal Corporation, Mundhva, Pune",proposed,20.0,,Proposed,125
+Maharashtra,Pune,"Pune Municipal Corporation, Kharadi, Pune",proposed,30.0,,Proposed,125
+Maharashtra,Pune,"Pune Municipal Corporation, Matsyabij Kendra, Pune",proposed,7.0,,Proposed,125
+Maharashtra,Baramati,"Gunawadi Road, Baramati",operational,11.5,11.5,Operational,125
+Maharashtra,Daund,Daund Municipal Council STP,non-operational,4.2,4.2,Non- Operational,125
+Maharashtra,Saswad,Saswad Municipal council STP,operational,2.0,2.0,Operational,125
+Maharashtra,Lonavala,"Dongar Gaon, Lonavala",non-operational,3.6,,Non- Operational,125
+Maharashtra,Shirur,"Sr. No. 269, Sonar Ali, Shirur",operational,6.0,2.5,Operational,125
+Maharashtra,Pune Cantonment,"900 Boottee Street, Pune",operational,20.0,9.0,Operational,125
+Maharashtra,Khadki Cantonment,"Gaddi Adda, Ward No. Tamela Chawl, Khadaki.",operational,8.0,6.0,Operational,125
+Maharashtra,Khadki Cantonment,"East Khadali, Near Lokmanya Tilak Highschool",operational,1.2,1.2,Operational,126
+Maharashtra,Pimpri-Chinchwad,Chikhali Phase I,operational,16.0,26.33,Operational,126
+Maharashtra,Pimpri-Chinchwad,Chikhali Phase II,operational,16.0,26.33,Operational,126
+Maharashtra,Pimpri-Chinchwad,Chinchwad Phase I (Bhatnagar),operational,30.0,28.9,Operational,126
+Maharashtra,Pimpri-Chinchwad,Chinchwad Phase II,operational,30.0,28.08,Operational,126
+Maharashtra,Pimpri-Chinchwad,Sangvi Phase I,operational,10.0,6.031,Operational,126
+Maharashtra,Pimpri-Chinchwad,Kasarwadi I,operational,40.0,85.312,Operational,126
+Maharashtra,Pimpri-Chinchwad,Kasarwadi II,operational,40.0,85.312,Operational,126
+Maharashtra,Pimpri-Chinchwad,Kasarwadi III,operational,40.0,85.312,Operational,126
+Maharashtra,Pimpri-Chinchwad,Pimple Nilekh,operational,20.0,18.741,Operational,126
+Maharashtra,Pimpri-Chinchwad,Ravet,operational,20.0,12.547,Operational,126
+Maharashtra,Pimpri-Chinchwad,Akurdi,operational,30.0,26.514,Operational,126
+Maharashtra,Pimpri-Chinchwad,Sangvi Phase II (Dapodi),operational,20.0,13.774,Operational,126
+Maharashtra,Pimpri-Chinchwad,Chahroli Phase I,operational,21.0,20.362,Operational,126
+Maharashtra,Pimpri-Chinchwad,Chahroli Phase II,operational,20.0,14.3,Operational,126
+Maharashtra,Solapur,Degaon STP,operational,75.0,52.12,Operational,126
+Maharashtra,Solapur,Kumathe STP,operational,12.5,5.39,Operational,126
+Maharashtra,Solapur,Pratap Nagar STP,operational,15.0,5.22,Operational,126
+Maharashtra,Mahabaleshwar,"compartment no. 79(City Survey no.257/1) behind KarmachariVasahat, At- Mahabaleshwar, Tal- Mahabaleshwar, Dist- Satara",operational,4.0,2.0,Operational,126
+Maharashtra,Mahabaleshwar,"at Survey No.626, near Dhobi Ghat,At- Mahabaleshwar, Tal- Mahabaleshwar, Dist- Satara",operational,1.0,0.5,Operational,127
+Maharashtra,Panchgani,"Survey No. 83/2 near Siddharthnagar,At- Panchgani, Tal- Mahabaleshwar, Dist- Satara",operational,0.65,0.65,Operational,127
+Maharashtra,Panchgani,"Plot no. 497/4 & 5 near Shivajinagar,At- Panchgani, Tal- Mahabaleshwar, Dist- Satara",operational,0.35,0.35,Operational,127
+Maharashtra,Panchgani,"Hindu Crematorium,At- Panchgani, Tal- Mahabaleshwar, Dist- Satara",operational,1.5,1.5,Operational,127
+Maharashtra,Karad,"Bara Dabari, Karad, Tal- Karad, Dist-Satara",operational,12.5,9.5,Operational,127
+Maharashtra,Malkapur,A/p-Malkapur Tal KaradDist-Satara,operational,5.0,5.0,Operational,127
+Maharashtra,Malkapur,A/p-Malkapur Tal KaradDist-Satara,operational,3.0,3.0,Operational,127
+Maharashtra,Pandharpur,"STP Gopalpur,Pandharpur",operational,15.5,12.0,Operational,127
+Maharashtra,Pandharpur,"STP, 65 Acre,Pandharpur",operational,2.5,0.5,Operational,127
+Maharashtra,Kolhapur,"Kolhapur Municipal Corporation STP, Kolhapur",operational,76.0,55.0,Operational,127
+Maharashtra,Kolhapur,"Kolhapur Municipal Corporation STP Dudhali, Kolhapur",operational,17.0,17.0,Operational,128
+Maharashtra,Kolhapur,"Kolhapur Municipal Corporation STP Bawda, Kolhapur",proposed,6.0,,Proposed,128
+Maharashtra,Kolhapur,"Kolhapur Municipal Corporation STP Dudhali, Kolhapur",proposed,4.0,,Proposed,128
+Maharashtra,Sangli-Miraj-Kupwad,Dhulgaon STP,operational,27.0,27.0,Operational,128
+Maharashtra,Sangli-Miraj-Kupwad,STP at Miraj,operational,9.2,9.2,Operational,128
+Maharashtra,Sangli-Miraj-Kupwad,Hamumannagar STP 100 Footy road,operational,23.5,13.0,Operational,128
+Maharashtra,Sangli-Miraj-Kupwad,SMKC Bedag road Miraj,proposed,22.5,,Proposed,128
+Maharashtra,Ichalkaranji,"Ichalkaranji Municipal Council Old Sangli Naka, Ichalkaranji",operational,20.0,14.0,Operational,128
+Maharashtra,Ichalkaranji,Ichalkaranji Municipal Council Ichalkaranji STP Takawade,under construction,18.0,,Under Construction,128
+Maharashtra,Malvan,Malvan Council,proposed,4.0,,Proposed,128
+Maharashtra,Chhatrapati Sambhajinagar,"Kanchanwadi, Aurangabad",operational,161.0,60.0,Operational,128
+Maharashtra,Chhatrapati Sambhajinagar,Padegaon,operational,10.0,5.0,Operational,128
+Maharashtra,Chhatrapati Sambhajinagar,Salim Ali Lake,operational,5.0,4.0,Operational,128
+Maharashtra,Chhatrapati Sambhajinagar,At Zalta,operational,35.0,15.0,Operational,128
+Maharashtra,Chhatrapati Sambhajinagar,Banewadi,proposed,10.0,,Proposed,129
+Maharashtra,Beed,Beed,under construction,35.0,,Under Construction,129
+Maharashtra,Nanded-Waghala,Elichpur,operational,30.0,12.0,Operational,129
+Maharashtra,Nanded-Waghala,Bondar,operational,87.0,35.0,Operational,129
+Maharashtra,Nanded-Waghala,Sangvi,operational,15.0,10.0,Operational,129
+Maharashtra,Nagpur,Bhandewadi,operational,200.0,200.0,Operational,129
+Maharashtra,Nagpur,Bhandewadi,operational,130.0,130.0,Operational,129
+Maharashtra,Nagpur,Mankapur,operational,5.0,5.0,Operational,129
+Maharashtra,Nagpur,Mokshadham,operational,5.0,5.0,Operational,129
+Maharashtra,Nagpur,Kachimet (NIT),operational,1.0,1.0,Operational,129
+Maharashtra,Nagpur,Sonegaon (NIT),operational,0.3,0.3,Operational,129
+Maharashtra,Nagpur,HazariPahad (NIT),operational,4.0,4.0,Operational,129
+Maharashtra,Nagpur,Somalwada-1(Ongoing work by NIT),under construction,20.0,,Under Construction,129
+Maharashtra,Nagpur,Somalwada-2 (Ongoing work by NIT),under construction,20.0,,Under Construction,129
+Maharashtra,Nagpur,Ambazari (NIT),under construction,3.2,,Under Construction,129
+Maharashtra,Nagpur,Dabha(NIT),under construction,5.0,,Under Construction,129
+Maharashtra,Nagpur,Ittabhatti(NIT),under construction,10.0,,Under Construction,129
+Maharashtra,Hinganghat,"Pili MazidBhimnagar Ward, Hinganghat.",proposed,10.0,,Proposed,130
+Maharashtra,Mouda,Nagpur road,proposed,1.0,,Proposed,130
+Maharashtra,Bhandara,"Tumsar Road, Bhandara",proposed,15.0,,Proposed,130
+Maharashtra,Pauni,"Near Mandir, Pauni",proposed,5.0,,Proposed,130
+Maharashtra,Amravati,STP-1 –Lalkhadi,operational,44.0,44.0,Operational,130
+Maharashtra,Amravati,STP-2-Lalkhadi,operational,30.5,30.5,Operational,130
+Maharashtra,Akola,Shiloda,under construction,30.0,,Under Construction,130
+Maharashtra,Akola,PDKV,under construction,7.0,,Under Construction,130
+Maharashtra,Shegaon,"S.No. 752/1, Charmori, Shegaon, Dist.-Buldana",operational,7.0,3.5,Operational,130
+Maharashtra,Washim,"Opposite to Chamunda Devi Mandir, NimazagaWashim",under construction,8.0,,Under Construction,130
+Maharashtra,Chandrapur,Pathanpura,operational,45.0,24.0,Operational,130
+Maharashtra,Chandrapur,Rehmat Nagar,operational,25.0,22.0,Operational,130
+Maharashtra,Chandrapur,Azad Garden,operational,0.5,0.5,Operational,130
+Mizoram,Aizawl,Bethlehem Vengthlang (on the bank of Chite stream),non-operational,10.0,,Non- Operational,131
+Delhi,Delhi,Mehrauli,operational,22.73,18.91,Operational,132
+Delhi,Delhi,Okhla Phase II,operational,54.55,27.24,Operational,132
+Delhi,Delhi,Okhla Phase III,operational,168.2,145.8,Operational,132
+Delhi,Delhi,Okhla Phase IV,operational,204.57,176.6,Operational,132
+Delhi,Delhi,Okhla Phase V,operational,72.74,63.5,Operational,132
+Delhi,Delhi,Okhla Phase VI,operational,136.38,120.5,Operational,132
+Delhi,Delhi,Molarband,operational,3.0,2.3,Operational,132
+Delhi,Delhi,Sen Nursing Home Nallah,operational,10.0,10.0,Operational,132
+Delhi,Delhi,Vasant Kunj Phase I,operational,10.0,7.7,Operational,132
+Delhi,Delhi,Vasant Kunj Phase II,operational,13.64,7.3,Operational,132
+Delhi,Delhi,Ghitorni,operational,22.73,2.5,Operational,132
+Delhi,Delhi,Delhi Gate Nallah Old Phase I,operational,10.0,10.0,Operational,132
+Delhi,Delhi,Delhi Gate Nallah New Phase II,operational,68.19,68.19,Operational,132
+Delhi,Delhi,Kondli Phase II,operational,113.65,113.5,Operational,132
+Delhi,Delhi,Kondli Phase IV,operational,204.57,204.57,Operational,132
+Delhi,Delhi,Chilla,operational,40.91,40.91,Operational,132
+Delhi,Delhi,Yamuna Vihar Phase I,operational,45.46,45.46,Operational,132
+Delhi,Delhi,Yamuna Vihar Phase II,operational,45.46,45.46,Operational,132
+Delhi,Delhi,Yamuna Vihar Phase III,operational,113.65,113.65,Operational,132
+Delhi,Delhi,Akshardham,operational,4.55,0.5,Operational,132
+Delhi,Delhi,Coronation Pillar Phase I & II,operational,90.92,90.92,Operational,132
+Delhi,Delhi,Coronation Pillar Phase III,operational,45.46,38.59,Operational,133
+Delhi,Delhi,Narela,operational,45.46,18.16,Operational,133
+Delhi,Delhi,Rithala Phase I,operational,90.92,90.92,Operational,133
+Delhi,Delhi,Rithala Phase II,operational,181.84,181.84,Operational,133
+Delhi,Delhi,Rohini,operational,68.19,22.7,Operational,133
+Delhi,Delhi,Keshopur Phase I,operational,54.55,54.55,Operational,133
+Delhi,Delhi,Keshopur Phase II,operational,90.92,90.92,Operational,133
+Delhi,Delhi,Keshopur Phase III,operational,181.84,181.84,Operational,133
+Delhi,Delhi,Nilothi Phase I,operational,181.84,68.1,Operational,133
+Delhi,Delhi,Nilothi Phase II,operational,90.92,90.92,Operational,133
+Delhi,Delhi,Pappankalan Phase I,operational,90.92,90.92,Operational,133
+Delhi,Delhi,Pappankalan Phase II,operational,90.92,90.92,Operational,133
+Delhi,Delhi,Najafgarh,operational,22.73,11.35,Operational,133
+Delhi,Delhi,Kapashera,operational,22.73,8.17,Operational,133
+Delhi,Delhi,Kondli Phase I,non-operational,45.46,0.0,Under Rehabilitation,133
+Delhi,Delhi,Kondli Phase III,non-operational,45.46,0.0,Under Rehabilitation,133
+Delhi,Delhi,Coronation Pillar Old,non-operational,90.92,0.0,Under Rehabilitation,133
+Odisha,Bhubaneswar,Rokat,under construction,48.0,,"Under Construction by OISIP, JICA",134
+Odisha,Bhubaneswar,Meherpalli,under construction,56.0,,Under Construction by OWSSB,134
+Odisha,Bhubaneswar,Basuaghai,under construction,28.0,,Under Construction by OWSSB,134
+Odisha,Bhubaneswar,Kochilaput,under construction,43.5,,Under Construction by OWSSB,134
+Odisha,Bhubaneswar,Paikarapur,under construction,8.0,,"Under Construction by OISIP, JICA",134
+Odisha,Cuttack,Matgajpur,under construction,16.0,,"Under Construction by OISIP, JICA",134
+Odisha,Cuttack,CDA,under construction,36.0,10.0,"Under Construction by OISIP, JICA",134
+Odisha,Cuttack,Mattagajpur,operational,33.0,33.0,Operational,134
+Odisha,Puri,Mangalagha t,operational,15.0,12.0,Operational,134
+Odisha,Puri,Bankimuhan,operational,5.0,3.0,Operational,134
+Odisha,Sambalpur,Dhanupalli,under construction,40.0,,Under Construction by OWSSB,134
+Odisha,Rourkela,Koel Nagar,under construction,8.0,,Under Construction by OWSSB,134
+Odisha,Rourkela,Ruptala,under construction,40.0,,Under Construction by OWSSB,134
+Odisha,Talcher,Mandapal,operational,2.0,2.0,Operational,134
+Punjab,Amritsar,Amritsar (North),operational,95.0,66.0,Operational,135
+Punjab,Amritsar,Amritsar (South),operational,95.0,92.2,Operational,135
+Punjab,Amritsar,Amritsar (South East Zone),trial or commissioning,27.5,,Under stabilisation,135
+Punjab,Barnala,Barnala,under construction,20.0,,Under Construction,135
+Punjab,Bathinda,Bathinda,operational,52.0,30.0,Operational,135
+Punjab,Bathinda,Bathinda,under construction,4.5,,Under Construction,135
+Punjab,Bhucho,Bhucho,operational,3.0,2.25,Operational,135
+Punjab,Goniana,Goniana,operational,3.0,2.2,Operational,135
+Punjab,Kot fatta,Kot fatta,operational,1.5,1.0,Operational,135
+Punjab,Maur,Maur,operational,5.0,4.95,Operational,135
+Punjab,Rampura Phul,Rampura Phul,operational,7.0,0.0,Operational,135
+Punjab,Sangat,Sangat,operational,1.5,0.8,Operational,135
+Punjab,Talwandi Sabo,Talwandi Sabo,operational,3.0,3.0,Operational,135
+Punjab,Jaito,Jaito,under construction,6.0,,Under Construction,135
+Punjab,Kotkapura,Kotkapura,under construction,8.0,,Under Construction,135
+Punjab,Kotkapura,Kotkapura,under construction,6.0,,Under Construction,135
+Punjab,Mandi Gobindgarh,Mandi Gobindgarh,operational,25.0,24.6,Operational,135
+Punjab,Bassi Pathana,Bassi Pathana,under construction,3.0,,Under Construction,136
+Punjab,Sirhind,Sirhind,under construction,5.0,,Under Construction,136
+Punjab,Sirhind,Sirhind,under construction,4.0,,Under Construction,136
+Punjab,Sirhind,Sirhind,under construction,2.0,,Under Construction,136
+Punjab,Jalalabad,Jalalabad (DWSS),operational,8.0,12.0,Operational,136
+Punjab,Abohar,Abohar (AMRUT),operational,25.0,,Operational,136
+Punjab,Fazilka,Fazilka,operational,8.0,11.0,Operational,136
+Punjab,Ferozepur,Ferozepur,under construction,18.0,,Under Construction,136
+Punjab,Guru Harsahai,Guru Harsahai,under construction,4.0,,Under Construction,136
+Punjab,Guru Harsahai,Guru Harsahai,under construction,1.0,,Under Construction,136
+Punjab,Makhu,Makhu,operational,4.0,1.5,Operational,136
+Punjab,Talwandi Bhai,Talwandi Bhai,operational,4.0,1.3,Operational,136
+Punjab,Zira,Zira,operational,8.0,6.33,Operational,136
+Punjab,Dera Baba Nanak,Dera Baba Nanak,operational,1.5,1.2,Operational,136
+Punjab,Sri Hargobindpur,Sri Hargobindpur,operational,1.0,0.8,Operational,136
+Punjab,Dasuya,Dasuya,operational,4.0,0.3,Operational,136
+Punjab,Hoshiarpur,Hoshiarpur,operational,30.0,20.0,Operational,136
+Punjab,Mukerian,Mukerian,operational,5.0,4.0,Operational,136
+Punjab,Sham Churasi,Sham Churasi,operational,1.0,0.8,Operational,137
+Punjab,Tanda,Tanda,operational,4.0,3.5,Operational,137
+Punjab,Jalandhar,Jalandhar,operational,100.0,100.0,Operational,137
+Punjab,Jalandhar,Jalandhar (Pholriwal-I),operational,25.0,,Operational,137
+Punjab,Jalandhar,Jalandhar (Pir Dad),operational,50.0,42.0,Operational,137
+Punjab,Jalandhar,Jalandhar,operational,25.0,25.0,Operational,137
+Punjab,Jalandhar,Jalandhar (Jaitewali),operational,25.0,15.0,Operational,137
+Punjab,Jalandhar,Jalandhar (Bambianwali),operational,10.0,,Operational,137
+Punjab,Nakodar,Nakodar,operational,6.0,4.5,Operational,137
+Punjab,Phillaur,Phillaur (North),operational,2.6,2.6,Operational,137
+Punjab,Phillaur,Phillaur (South),operational,3.0,2.0,Operational,137
+Punjab,Nurmahal,Nurmahal (GLADA),operational,2.6,,Operational,137
+Punjab,Shahkot,Shahkot,under construction,3.0,,Under Construction,137
+Punjab,Begowal,Begowal,operational,2.5,2.0,Operational,137
+Punjab,Bhulath,Bhulath,operational,4.0,3.0,Operational,137
+Punjab,Kapurthala,Kapurthala,operational,25.0,25.0,Operational,137
+Punjab,Phagwara,Phagwara (North),operational,20.0,15.0,Operational,137
+Punjab,Phagwara,Phagwara (South),operational,8.0,8.0,Operational,137
+Punjab,Phagwara,Phagwara (North),operational,8.0,7.25,Operational,138
+Punjab,Sultanpur Lodhi,Sultanpur Lodhi,operational,2.6,2.6,Operational,138
+Punjab,Jagraon,Jagraon,operational,16.0,14.0,Operational,138
+Punjab,Jagraon,Jagraon,operational,12.0,12.0,Operational,138
+Punjab,Ludhiana,Ludhiana (Balloke),operational,152.0,152.0,Operational,138
+Punjab,Ludhiana,Ludhiana (Bhattian),operational,111.0,111.0,Operational,138
+Punjab,Ludhiana,Ludhiana (Jamalpur),operational,48.0,48.0,Operational,138
+Punjab,Ludhiana,Ludhiana (Bhattian),operational,50.0,50.0,Operational,138
+Punjab,Ludhiana,Ludhiana (Balloke),operational,105.0,105.0,Operational,138
+Punjab,Machhiwara,Machhiwara,operational,4.0,1.7,Operational,138
+Punjab,Sahnewal,Sahnewal,operational,7.0,4.25,Operational,138
+Punjab,Maloud,Maloud (GLADA),operational,1.0,1.0,Operational,138
+Punjab,Mullanpur Dakha,Mullanpur Dakha (GLADA),operational,3.0,,Operational,138
+Punjab,Payal,Payal (GLADA),operational,1.0,1.0,Operational,138
+Punjab,Doraha,Doraha (GLADA),operational,2.75,1.5,Operational,138
+Punjab,Doraha,Doraha (GLADA),operational,1.0,0.8,Operational,138
+Punjab,Doraha,Doraha (GLADA),operational,1.0,0.75,Operational,138
+Punjab,Khanna,Khanna,trial or commissioning,29.0,,Under stabilisation,138
+Punjab,Baretta,Baretta,operational,3.0,3.0,Operational,139
+Punjab,Bhikhi,Bhikhi,operational,3.0,3.0,Operational,139
+Punjab,Budhlada,Budhlada,operational,6.5,5.0,Operational,139
+Punjab,Mansa,Mansa,operational,14.0,1.5,Operational,139
+Punjab,Sardulgarh,Sardulgarh,operational,4.0,4.0,Operational,139
+Punjab,Boha,Boha,under construction,2.0,,Under Construction,139
+Punjab,Moga,Moga,operational,27.0,10.0,Operational,139
+Punjab,Dharamkot,Dharamkot,operational,4.0,3.65,Operational,139
+Punjab,Bagha Purana,Bagha Purana (DWSS),under construction,3.8,,Under Construction,139
+Punjab,Gidderbaha,Gidderbaha,trial or commissioning,7.0,,Under stabilisation,139
+Punjab,Shri Mukatsar sahib,Shri Mukatsar sahib (DWSS),operational,8.7,,Operational,139
+Punjab,Shri Mukatsar sahib,Shri Mukatsar sahib (DWSS),operational,5.7,,Operational,139
+Punjab,Shri Mukatsar sahib,Shri Mukatsar sahib (DWSS),non-operational,3.5,,Non Operational,139
+Punjab,Malout,Malout,operational,3.0,3.0,Operational,139
+Punjab,Malout,Malout,operational,10.0,10.0,Operational,139
+Punjab,Banga,Banga,operational,3.0,2.8,Operational,139
+Punjab,Nawanshahar,Nawanshahar,operational,6.0,5.8,Operational,139
+Punjab,Patiala,Patiala (Shermajra),operational,46.0,46.0,Operational,139
+Punjab,Patiala,Patiala (Ablowal),operational,10.0,10.0,Operational,140
+Punjab,Patiala,Puda Patiala,operational,13.0,8.0,Operational,140
+Punjab,Patran,Patran,operational,4.0,2.5,Operational,140
+Punjab,Rajpura,Rajpura,operational,10.0,9.65,Operational,140
+Punjab,Rajpura,Rajpura,operational,7.0,6.0,Operational,140
+Punjab,Samana,Samana,operational,10.0,7.0,Operational,140
+Punjab,Pathankot,Pathankot,operational,27.0,2.7,Operational,140
+Punjab,Chamkaur Sahib,Chamkaur Sahib,trial or commissioning,1.7,,Under stabilisation,140
+Punjab,Morinda,Morinda,operational,5.5,1.5,Operational,140
+Punjab,Nangal,Nangal,operational,8.0,8.0,Operational,140
+Punjab,Nangal,Nangal (Burari),operational,5.0,5.0,Operational,140
+Punjab,Anandpur Sahib,Anandpur Sahib (DWSS),operational,8.0,,Operational,140
+Punjab,Ropar,"Ropar, Badi haweli",operational,10.0,7.8,Operational,140
+Punjab,Ropar,"Ropar, Rasulpur",operational,2.5,1.2,Operational,140
+Punjab,Ropar,"Ropar,Sadavarat",operational,2.0,0.5,Operational,140
+Punjab,Bhawanigarh,Bhawanigarh,trial or commissioning,4.0,,Under stabilisation,140
+Punjab,Dhuri,Dhuri,under construction,5.0,,Under Construction,140
+Punjab,Khanauri,Khanauri,operational,3.0,2.2,Operational,140
+Punjab,Lehragaga,Lehragaga,operational,4.0,1.5,Operational,140
+Punjab,Moonak,Moonak,operational,3.0,1.8,Operational,140
+Punjab,Sangrur,Sangrur,under construction,4.0,,Under Construction,141
+Punjab,Sunam,Sunam,operational,8.0,6.8,Operational,141
+Punjab,Banur,Banur,operational,4.0,2.5,Operational,141
+Punjab,Dera Bassi,Dera Bassi,operational,4.0,1.2,Operational,141
+Punjab,Kharar,Kharar,operational,11.0,9.0,Operational,141
+Punjab,Lalru,Lalru,operational,1.5,0.1,Operational,141
+Punjab,Kurali,Kurali (GMADA),operational,5.0,3.2,Operational,141
+Punjab,Mohali,Mohali (AMRUT) (DWSS),operational,45.4,,Operational,141
+Punjab,Zirakpur,Zirakpur,operational,17.3,13.5,Operational,141
+Punjab,Tarn Taran,Tarn Taran,trial or commissioning,9.0,6.9,Under stabilisation,141
+Puducherry,Puducherry,Lawespet,operational,19.5,17.5,Operational,142
+Puducherry,Puducherry,Kanaganeri,operational,17.0,5.0,Operational,142
+Puducherry,Puducherry,Dubrayarpet,operational,19.5,7.0,Operational,142
+Puducherry,Karaikal,Karaikal,proposed,3.0,0.0,Proposed,142
+Rajasthan,Jaipur,Brahampuri,operational,8.0,,Operational,143
+Rajasthan,Jaipur,Dalawas,operational,62.5,,Operational,143
+Rajasthan,Jaipur,Delawas,operational,62.5,,Operational,143
+Rajasthan,Jaipur,Jaisinghpura Khor,operational,50.0,30.0,Operational,143
+Rajasthan,Jaipur,Jawahar Circle,under construction,1.0,,Under Construction,143
+Rajasthan,Jaipur,Ramniwas Bagh,operational,1.0,,Operational,143
+Rajasthan,Jaipur,Central Park,operational,1.0,,Operational,143
+Rajasthan,Jaipur,Ralawata,operational,30.0,6.0,Operational,143
+Rajasthan,Jaipur,M/s Jaipur Development Authority,operational,30.0,12.0,Operational,143
+Rajasthan,Jaipur,Taal Katora,under construction,1.0,,Under Construction,143
+Rajasthan,Alwar,Agyara,operational,20.0,12.0,Operational,143
+Rajasthan,Alwar,Bhiwadi,operational,4.0,,Operational,143
+Rajasthan,Jodhpur,Nandari,operational,20.0,20.0,Operational,144
+Rajasthan,Jodhpur,Salawas,operational,50.0,50.0,Operational,144
+Rajasthan,Jodhpur,Salawas Road,operational,50.0,50.0,Operational,144
+Rajasthan,Jalore,Jalore,operational,10.0,45.0,Operational,144
+Rajasthan,Jaisalmer,Jaisalmer,operational,10.0,10.0,Operational,144
+Rajasthan,Ajmer,Pushkar,under construction,3.5,1.6,Under Construction,144
+Rajasthan,Ajmer,Anasagar Lake,operational,13.0,9.0,Operational,144
+Rajasthan,Ajmer,Khanpura Nasirabad Road,under construction,40.0,,Under Construction,144
+Rajasthan,Ajmer,Kishangarh,under construction,10.0,6.0,Under Construction,145
+Rajasthan,Ajmer,PIU-Ajmer I I 8,operational,20.0,12.0,Operational,145
+Rajasthan,Nagaur,Nagaur,operational,8.0,3.5,Operational,145
+Rajasthan,Barmer,Barmer,operational,10.0,35.0,Operational,145
+Rajasthan,Karauli,Karauli,operational,5.0,1.0,Operational,145
+Rajasthan,Bharatpur,Makrana,under construction,8.0,,Under Construction,145
+Rajasthan,Dholpur,Dholpur,operational,10.0,10.0,Operational,145
+Rajasthan,Sawai Madhopur,Sawaimadhopur,operational,10.0,2.5,Operational,145
+Rajasthan,Chittorgarh,Chittorgarh,operational,5.0,1.0,Operational,145
+Rajasthan,Kota,Kota,operational,30.0,7.0,Operational,146
+Rajasthan,Kota,balita,non-operational,6.0,,Non- Operational,146
+Rajasthan,Bundi,Bundi,operational,8.0,2.0,Operational,146
+Rajasthan,Pali,Pali,operational,10.0,3.0,Operational,146
+Rajasthan,Sirohi,Sirohi,operational,6.0,1.0,Operational,146
+Rajasthan,Jhunjunu,Jhunjunu,not stated,8.5,,,146
+Rajasthan,Churu,Gajsar,operational,7.0,,Operational,146
+Rajasthan,Churu,Churu,under construction,2.0,,Under Construction,147
+Rajasthan,Churu,Sardarsahar,under construction,5.0,,Under Construction,147
+Rajasthan,Bikaner,Bikaner,operational,20.0,,Operational,147
+Rajasthan,Bikaner,"Sarai nathania, Bikaner",operational,12.0,,Operational,147
+Rajasthan,Hanumangarh,Hanumangarh,operational,7.5,,operational,147
+Rajasthan,Hanumangarh,Hanumangarh,operational,5.0,,Operational,147
+Rajasthan,Rajsamand,Rajsamand,operational,5.0,1.4,Operational,147
+Rajasthan,Kota,Kota,operational,20.0,12.0,Operational,147
+Rajasthan,Bhiwara,Kuwada,operational,10.0,3.8,Operational,147
+Rajasthan,Jhalawar,Jhalawar,operational,3.0,1.7,Operational,148
+Rajasthan,Jhalawar,"Faisalpur, Jhalawar",non-operational,6.0,,Non- operational,148
+Rajasthan,Rajsamand,Nathdwara,non-operational,4.3,,Non- operational,148
+Rajasthan,Udaipur,Udaipur,operational,25.0,25.0,Operational,148
+Rajasthan,Bhiwara,Kuwada,not stated,4.5,3.8,NA,148
+Rajasthan,Sikar,Fatehpur Shekhawati,operational,7.5,,Operational,148
+Rajasthan,Nagaur,Didwana,operational,5.0,3.0,Operational,148
+Rajasthan,Tonk,Tonk,under construction,1.016,,Under Construction,148
+Rajasthan,Jaipur,Jaipur,proposed,2.0,,Proposed,148
+Rajasthan,Nagaur,Nagaur,operational,6.0,3.5,Operational,148
+Rajasthan,Ganganagar,Sri Ganganagar,operational,10.0,,Operational,148
+Rajasthan,Ganganagar,Sri Ganganagar,under construction,10.0,,Under,148
+Rajasthan,Ganganagar,Sri Ganganagar,operational,15.0,,Operational,149
+Rajasthan,Jaipur,Jaipur,operational,1.0,,Operational,149
+Rajasthan,Barmer,Balotra,operational,9.0,55.0,Operational,149
+Rajasthan,Sikar,Sikar,proposed,5.0,,Proposed,149
+Rajasthan,Jaipur,Jaipur,under construction,1.0,,Under Construction,149
+Rajasthan,Jaipur,Jaipur,under construction,0.85,,Under Construction,149
+Rajasthan,Jaipur,Jaipur,under construction,0.41,,Under Construction,149
+Rajasthan,Jaipur,Jaipur,under construction,0.25,,Under Construction,149
+Rajasthan,Dholpur,Dholpur,operational,3.0,3.0,Operational,149
+Rajasthan,Chittorgarh,Chittorgarh,operational,1.0,1.0,Operational,149
+Rajasthan,Chittorgarh,Chittorgarh,operational,3.0,2.5,Operational,149
+Rajasthan,Jaipur,Jaipur,operational,3.0,,Operational,149
+Rajasthan,Tonk,Tonk,under construction,4.0,4.0,Under Construction,150
+Rajasthan,Jaipur,Jaipur,operational,1.0,,Operational,150
+Rajasthan,Pali,Pali,operational,15.0,4.0,Operational,150
+Rajasthan,Tonk,Tonk,under construction,16.0,16.0,Under Construction,150
+Rajasthan,Sikar,Sikar,operational,2.0,,Operational,150
+Rajasthan,Sikar,Sikar,not stated,8.0,,NA,150
+Rajasthan,Alwar,Bhiwadi,under construction,3.0,,Under Construction,150
+Rajasthan,Alwar,Bhiwadi,operational,1.5,1.0,Operational,150
+Rajasthan,Alwar,Bhiwadi,operational,2.0,0.05,Operational,150
+Rajasthan,Alwar,Bhiwadi,under construction,3.0,,Under Construction,150
+Rajasthan,Alwar,Bhiwadi,under construction,2.0,,under installation,150
+Rajasthan,Jhunjunu,Jhunjunu,under construction,7.0,,Under Construction,150
+Rajasthan,Bhadra,bhadra,under construction,3.5,,Under,150
+Rajasthan,Ganganagar,Suratgarh,under construction,2.5,,Under Construction,151
+Rajasthan,Ganganagar,Suratgarh,under construction,2.5,,Under Construction,151
+Rajasthan,Hanumangarh,bhadra,under construction,1.0,,Under Construction,151
+Rajasthan,Ajmer,Beawar,proposed,5.0,2.0,Proposed,151
+Rajasthan,Chittorgarh,Chittorgarh,under construction,1.0,,Under Construction,151
+Rajasthan,Chittorgarh,Chittorgarh,under construction,2.0,,Under Construction,151
+Rajasthan,Jhunjunu,Nawalgargh,proposed,3.0,,Proposed,151
+Rajasthan,Jhunjunu,Jhunjunu,proposed,1.0,,Proposed,151
+Rajasthan,Jhunjunu,Chirawara,proposed,3.0,,Proposed,151
+Rajasthan,Sikar,Ramgarh Shekawati,proposed,2.0,,Proposed,151
+Rajasthan,Sikar,Laxmangarh,proposed,1.0,,Proposed,151
+Rajasthan,Sikar,Laxmangarh,proposed,1.5,,Proposed,151
+Rajasthan,Churu,Churu,under construction,2.5,,under Construction,151
+Rajasthan,Ajmer,Beawar,proposed,1.5,0.6,Proposed,151
+Rajasthan,Udaipur,Udaipur,operational,20.0,20.0,Operational,151
+Rajasthan,Ajmer,Beawar,proposed,4.0,1.6,Proposed,151
+Rajasthan,Udaipur,Fatehnagar,proposed,1.0,0.4,Proposed,151
+Rajasthan,Churu,Churu,under construction,1.0,1.0,under Construction,152
+Rajasthan,Chittorgarh,Badi Sadri,non-operational,2.5,,Non- operational,152
+Rajasthan,Banswara,"Kushalgarh, Banswara",proposed,1.0,,Proposed,152
+Rajasthan,Chittorgarh,Railway colony chittorgarh,under construction,1.0,,Under Construction,152
+Rajasthan,Chittorgarh,Bundi road,under construction,1.0,,Under Construction,152
+Rajasthan,Churu,"Gas Agency Dumping Yard, Sujangarh Churu, Rajasthan",under construction,5.5,,Under Construction,152
+Rajasthan,Churu,"near Gularia Hotel , Khasra no. 787, 246 city Sujangarh",under construction,2.0,,Under Construction,152
+Rajasthan,Jodhpur,Near Basni Benda Jodhpur,under construction,40.0,40.0,Civil work is under progress,152
+Rajasthan,Pali,"Khasra No.432/222 Karoliya village on Nimbola Road, Tehsil - Pali, District- Pali",operational,2.0,1.0,Operational,152
+Rajasthan,Bikaner,"Near Kali Mata Temple, Sujandesar, Tehsil and District- Bikaner",under construction,20.0,,Under Construction,152
+Rajasthan,Bharatpur,"Khasara No 44, Ikaran, Village-Nagla Gopal ,",under construction,5.0,,Under Construction,152
+Rajasthan,Karauli,"Khasara No. 5430,Near Ganesh Hotel, Hindaun City",under construction,3.0,,Under Construction,153
+Rajasthan,Karauli,"Jaccha Ki Bawri, Tehsil- Hindaun City, district- Karauli",under construction,0.75,,Under Construction,153
+Rajasthan,Sawai Madhopur,"Khasra No. 275, Gangapur City, Sawai Madhopur",under construction,2.5,,Under Construction,153
+Rajasthan,Sawai Madhopur,"Khasara No. 167, Hingotia , Gangapur City",under construction,5.5,,Under Construction,153
+Rajasthan,Sawai Madhopur,"Khasra No 152, 153 STP (2.5) MLD, Nagar Parishad, Gangapur City",proposed,1.5,,Proposed,153
+Rajasthan,Chittorgarh,"behind shamshan ghat Karthana Road STP, Nimbahera",under construction,2.0,,Under Construction,153
+Rajasthan,Chittorgarh,"near Kasod Basti, Nimbahera Tebsil.- Nimbahera",under construction,1.0,,Under Construction,153
+Rajasthan,Bikaner,"ward no. 7, Nokha",non-operational,1.0,,Non- operational,153
+Rajasthan,Churu,"Gopal Goushala Land Near Salasar Road, Khasra No. 202, Sujangarh, Churu",under construction,1.5,,Under Construction,153
+Rajasthan,Nagaur,"Ambuja Cement Ltd., Marwar Mundwa, Mundwa, Nagaur",under construction,0.3,,Under Construction,153
+Rajasthan,Udaipur,"near FCI Godown ,Tehsil Girwa, Udaipur",operational,10.0,,Operational,154
+Rajasthan,Udaipur,"Near Karjali House Tehsil Girwa, Udaipur",under construction,5.0,,Under Construction,154
+Rajasthan,Bhiwara,"Village- Kuwada, District- Bhilwara",under construction,30.0,,Under Construction,154
+Rajasthan,Bikaner,"at Village - Sujadesar (khasra no.341,357,358,3 59,360) Bikaner",proposed,0.02,,Proposed,154
+Rajasthan,Hanumangarh,"Hanurnangarh Town, District-Hanumangarh",proposed,2.0,,Proposed,154
+Rajasthan,Hanumangarh,"Hanumangarh Junction, Hanumangarh",proposed,4.0,,Proposed,154
+Rajasthan,Bundi,"Bibnawa Road,Tehsil:- Bundi",proposed,0.5,,Proposed,154
+Rajasthan,Bundi,near Gandhi Gram Tehsil.- Bundi,proposed,0.5,,Proposed,154
+Rajasthan,Ajmer,"Kundan Nagar, Beawar, Ajmer",proposed,1.0,0.4,Proposed,154
+Rajasthan,Sikar,"Gogamedi, Ramgarh Shekhawati",under construction,1.0,,Under Construction,154
+Rajasthan,Kota,Dhakar Kheri,proposed,40.0,,Proposed,154
+Rajasthan,Nagaur,"Khasra No. 405, STP station road, bad i kuwa",proposed,1.5,1.0,Proposed,154
+Rajasthan,Kota,"K.no. 1146, 1189, 1192, 1193, 1217, 1218, 1220, 1277, 1281-1284, 1286,",proposed,15.0,,Proposed,154
+Rajasthan,Pali,Near E.S.I Hospital,operational,7.5,2.0,Operational,155
+Rajasthan,Jhunjunu,"Khasra no. 72 I , Bhagat Singh Joha ,Nawalgarh,Jhunjhunu",not stated,1.0,,NA,155
+Rajasthan,Churu,At near Gaushala Bikaner road Sardarshar,not stated,2.0,,,155
+Rajasthan,Jhunjunu,"Bhageniya Johda, Chirawa, Jhunjhunu",not stated,2.0,,,155
+Rajasthan,Chittorgarh,"near Ambamata temple, neemuch highway, Nimbahera, Tehsil:- Nimbahera, C",not stated,4.5,,NA,155
+Rajasthan,Laxmangarh,"Near Todikui, Sikar",not stated,3.0,,NA,155
+Sikkim,Gangtok,Adampool,operational,8.0,8.0,Functional,156
+Sikkim,Gangtok,Adampool,operational,4.69,3.0,Functional,156
+Sikkim,Gangtok,Ranipool,operational,1.27,1.0,Functional,156
+Sikkim,Gangtok,Zone - IV,operational,3.9,1.95,Functional,156
+Sikkim,Gangtok,Zone - II,under construction,1.6,0.0,Under Construction,156
+Sikkim,Gangtok,Zone - III,proposed,3.25,0.0,Proposed,156
+Sikkim,Gangtok,Singtam,operational,0.66,0.66,Functional,156
+Sikkim,Gangtok,Rangpo,proposed,1.4,0.0,Proposed,156
+Sikkim,Gangtok,Namchi,proposed,3.63,0.0,Proposed,156
+Sikkim,Gangtok,Jorethang,proposed,1.7,0.0,Proposed,156
+Sikkim,Gangtok,Meilli,proposed,0.5,0.0,Proposed,156
+Tamil Nadu,Ariyalur,Ariyalur,operational,4.16,0.7,Operational,157
+Tamil Nadu,Perambalur,Perambalur,operational,4.2,3.2,Operational,157
+Tamil Nadu,Chennai,Kodungaiyur,operational,110.0,110.0,Operational,157
+Tamil Nadu,Chennai,Kodungaiyur,operational,80.0,40.0,Operational,157
+Tamil Nadu,Chennai,Kodungaiyur,operational,80.0,40.0,Operational,157
+Tamil Nadu,Chennai,Koyambedu,operational,60.0,60.0,Operational,157
+Tamil Nadu,Chennai,Koyambedu,operational,120.0,120.0,Operational,157
+Tamil Nadu,Chennai,Koyambedu,operational,34.0,34.0,Operational,157
+Tamil Nadu,Chennai,Nesapakkam,operational,40.0,40.0,Operational,157
+Tamil Nadu,Chennai,Nesapakkam,operational,54.0,54.0,Operational,157
+Tamil Nadu,Chennai,Nesapakkam,operational,23.0,23.0,Operational,157
+Tamil Nadu,Coimbatore,M/s. CBE Corporation STP at Ukkadam,operational,70.0,30.0,Operational,157
+Tamil Nadu,Coimbatore,M/s. CBE Corporation STP at Ondipudur,operational,60.0,5.0,Operational,157
+Tamil Nadu,Cuddalore,M/s. Cuddalore Muncipality UGSS S.F.No.1508,operational,12.25,12.25,Operational,157
+Tamil Nadu,Dharmapuri,M/s. Dharmapuri Municipality UGSS S.No.474/5,operational,4.86,1.0,Operational,157
+Tamil Nadu,Dharmapuri,"M/s. Hogenakka 1 UGSS STP S.No. 1103/4,6,7",operational,0.35,0.35,Operational,158
+Tamil Nadu,Dindigul,Dindigul,operational,13.65,2.5,Operational,158
+Tamil Nadu,Chennai,Greater Chennai Corporation,operational,54.0,54.0,Operational,158
+Tamil Nadu,Chennai,Greater Chennai Corporation,operational,60.0,60.0,Operational,158
+Tamil Nadu,Chennai,Greater Chennai Corporation,operational,12.0,12.0,Operational,158
+Tamil Nadu,Chennai,Greater Chennai Corporation,operational,18.0,18.0,Operational,158
+Tamil Nadu,Chengalpattu,Maraimalainagar,operational,2.2,2.2,Operational,158
+Tamil Nadu,Chengalpattu,Mamallapuram,operational,2.34,2.34,Operational,158
+Tamil Nadu,Chengalpattu,Kancheepuram Municipality,operational,14.71,14.71,Operational,159
+Tamil Nadu,Karur,Karur,operational,15.0,15.0,Operational,159
+Tamil Nadu,Hosur,Hosur,operational,9.0,9.0,Operational,159
+Tamil Nadu,Madurai,Sakkimangalam,operational,45.7,12.0,Operational,159
+Tamil Nadu,Madurai,Avaniyapuram,operational,125.0,20.0,Operational,159
+Tamil Nadu,Nagapattinam,Nagapattinam,operational,9.63,4.0,Operational,159
+Tamil Nadu,Nagapattinam,Mayiladuthru Rai,operational,6.0,6.0,Operational,159
+Tamil Nadu,Thiruvarur,Thiruvarur,operational,6.92,4.0,Operational,159
+Tamil Nadu,Namakkal,Namakkal,operational,5.0,5.0,Operational,159
+Tamil Nadu,Namakkal,Namakkal,operational,6.96,1.2,Operational,159
+Tamil Nadu,Nilgris,Nilgiris,operational,5.0,4.0,Operational,159
+Tamil Nadu,Nilgris,Nilgiris,operational,2.0,1.5,Operational,159
+Tamil Nadu,Pudukkottai,Pudukkottai,operational,10.62,5.5,Operational,160
+Tamil Nadu,Ramanathapuram,Ramanathapuram,operational,8.19,5.0,Operational,160
+Tamil Nadu,Salem,Salem,operational,13.0,2.0,Operational,160
+Tamil Nadu,Salem,Salem,operational,6.0,1.0,Operational,160
+Tamil Nadu,Salem,Salem,operational,5.45,1.7,Operational,160
+Tamil Nadu,Salem,Salem,operational,0.92,0.13,Operational,161
+Tamil Nadu,Salem,Salem,operational,0.82,0.27,Operational,161
+Tamil Nadu,Thanjavur,M/s. Tanjavur Municipality STP,operational,28.05,28.05,Operational,161
+Tamil Nadu,Thanjavur,M/s. STP Kumbakonam Municipality,operational,15.0,15.0,Operational,161
+Tamil Nadu,Thanjavur,M/s. STP Orathanadu Town Panchayat,operational,1.5,1.5,Operational,161
+Tamil Nadu,Theni,Theni Allinagaram Municipality,operational,12.05,5.5,Operational,161
+Tamil Nadu,Theni,Chinnamanur Municipality STP,operational,3.99,3.6,Operational,161
+Tamil Nadu,Theni,Bodinaickanur Municipality STP,operational,12.08,2.5,Operational,161
+Tamil Nadu,Theni,Periyakulam Municipality STP,operational,5.47,4.0,Operational,161
+Tamil Nadu,Thoothukudi,Tiruchendur Town Panchayat,operational,4.39,4.0,Operational,161
+Tamil Nadu,Thirunelveli,Thirunelveli,operational,24.2,8.0,Operational,161
+Tamil Nadu,Tiruppur,Tiruppur Corporation,operational,15.0,7.5,Operational,162
+Tamil Nadu,Tiruppur,Udumalpet,operational,7.81,3.4,Operational,162
+Tamil Nadu,Tiruvallur,Tiruvallur Municipality,operational,6.208,2.0,Operational,162
+Tamil Nadu,Tiruvallur,Avadi City Municipal Corporation,operational,4.0,1.0,Operational,162
+Tamil Nadu,Tiruvallur,Tirumazhisai Town Panchayat STP,operational,3.0,1.6,Operational,162
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,operational,8.7,2.5,Operational,162
+Tamil Nadu,Trichy,Trichy,operational,88.64,55.32,Operational,162
+Tamil Nadu,Vellore,Vellore City Municipal Corporation STP,operational,10.28,7.5,Operational,162
+Tamil Nadu,Ranipet,Sholingur Liquid Waste Management System,operational,7.0,2.0,Operational,162
+Tamil Nadu,Villupuram,Villupuram,operational,9.0,,Operational,162
+Tamil Nadu,Villupuram,Villupuram,operational,3.5,,Operational,162
+Tamil Nadu,Virudhunagar,Virudhunagar,operational,7.65,3.5,Operational,162
+Telangana,Hyderabad,Amberpet,operational,339.0,300.0,Operational,163
+Telangana,Hyderabad,Miralam Tank Phase I,operational,10.0,9.5,Operational,163
+Telangana,Hyderabad,Miralam Tank Phase II,operational,5.0,5.0,Operational,163
+Telangana,Hyderabad,Kharitabad,operational,20.0,20.0,Operational,163
+Telangana,Hyderabad,Langer House,operational,1.2,1.0,Operational,163
+Telangana,Hyderabad,Attapur Phase I,operational,23.0,20.0,Operational,163
+Telangana,Hyderabad,Attapur Phase II,operational,51.0,45.0,Operational,163
+Telangana,Hyderabad,Krishna Kanth Park,non-operational,0.5,0.5,Non Operational,163
+Telangana,Hyderabad,Jalagam Vengal Rao,operational,0.5,0.5,Operational,163
+Telangana,Rangareddy,Nagole,operational,172.0,172.0,Operational,163
+Telangana,Rangareddy,Nalla Cheruvu,operational,30.0,30.0,Operational,163
+Telangana,Rangareddy,Nacharam,operational,10.0,10.0,Operational,163
+Telangana,Rangareddy,Durgam Cheruvu,operational,5.0,5.0,Operational,163
+Telangana,Rangareddy,Saroornagar,operational,2.5,0.8,Operational,164
+Telangana,Secunderabad,KIMS,operational,30.0,30.0,Operational,164
+Telangana,Rangareddy,Safilguda,operational,0.6,0.6,Operational,164
+Telangana,Rangareddy,Nanakramguda,operational,4.5,4.0,Operational,164
+Telangana,Rangareddy,Khajaguda,operational,7.0,5.5,Operational,164
+Telangana,Rangareddy,Khazakunta,operational,12.0,12.0,Operational,164
+Telangana,Rangareddy,Pragathi Nagar,operational,2.5,2.5,Operational,164
+Telangana,Rangareddy,Rangadhamuni,operational,5.0,4.5,Operational,164
+Telangana,Rangareddy,Noor-Mohammed Kunta,operational,4.0,4.0,Operational,164
+Telangana,Rangareddy,Patel Cheruvu,operational,2.5,2.5,Operational,164
+Telangana,Vikarabad,Vikarabad Sakaliguda near Aalampally,operational,13.0,6.0,Operational,164
+Telangana,Karimnagar,Karimnagar Municipal Corporation,operational,38.0,2.0,Operational,164
+Telangana,Miryalaguda,Thallagadda,not stated,11.5,0.0,,164
+Telangana,Miryalaguda,Ramnagar Bandam,under construction,5.45,0.0,Under Construction,164
+Telangana,Nizamabad,"Dubba, Nizamabad",operational,31.5,6.5,Operational,164
+Telangana,Nizamabad,Yellamagutta,operational,15.0,2.5,Operational,165
+Telangana,Siddipet,Chintla Cheruvu at Siddipet,operational,7.25,5.0,Operational,165
+Telangana,Siddipet,Narsapur Cheruvu,under construction,11.0,0.0,Under Construction,165
+Telangana,Nalgonda,Nalgonda,under construction,2.55,0.0,Under Construction,165
+Telangana,Serilingampally,Gopannapally,under construction,4.5,0.0,Under Construction,165
+Telangana,Ramagundam,River Godavari at Ramagundam,non-operational,4.0,0.0,Non Operational,165
+Telangana,Ramagundam,Malkapur on River Godavari,non-operational,14.0,0.0,Non Operational,165
+Telangana,Bhadrachalam,Bhadrachalam near River Godavari,non-operational,2.0,0.0,Non Operational,165
+Telangana,Mancherial,River Godavari at Mancherial Reddy Colony,non-operational,4.0,0.0,Non Operational,165
+Tripura,Agartala,"Near Lanka Mura, W - 02, Chandina Mura, Agartala, West Tripura",operational,8.0,1.5,Operational,166
+Uttar Pradesh,Agra,"Dhadhupura, Agra",operational,78.0,68.41,Operational,167
+Uttar Pradesh,Agra,"Budi ka Nagla, Agra",operational,2.25,2.97,Operational,167
+Uttar Pradesh,Agra,"Peelakhar, Agra",operational,10.0,9.74,Operational,167
+Uttar Pradesh,Agra,"(Bhimnagri),",operational,12.0,6.35,Operational,167
+Uttar Pradesh,Agra,"Sikandarpur,",operational,14.0,13.39,Operational,167
+Uttar Pradesh,Agra,"Sadarban, Bichhpuri, Agra",operational,40.0,18.73,Operational,167
+Uttar Pradesh,Agra,"Dhadhupura (New), Agra",operational,24.0,18.91,Operational,167
+Uttar Pradesh,Agra,Sadarwan (Bichpuri) New,operational,36.0,36.0,Operational,167
+Uttar Pradesh,Agra,"Kalindi Vihar, Agra",operational,4.5,4.5,Operational,167
+Uttar Pradesh,Bijnor,"Vill- Khedki, Tehsil- Bijnor,",operational,24.0,11.0,Operational,167
+Uttar Pradesh,Kannauj,sewage treatment,operational,13.0,10.0,Operational,167
+Uttar Pradesh,Saharanpur,"STP, Mahilpur Road",operational,38.0,38.0,Operational,167
+Uttar Pradesh,Noida,"33 MLD, Sector- 54, Noida",operational,33.0,26.0,Operational,167
+Uttar Pradesh,Noida,"25 MLD, Sector- 50, Noida",operational,25.0,20.0,Operational,168
+Uttar Pradesh,Noida,"35 MLD, Sector- 123, Noida",operational,35.0,28.0,Operational,168
+Uttar Pradesh,Noida,"50 MLD, Sector- 168, Noida",operational,50.0,40.0,Operational,168
+Uttar Pradesh,Noida,"34 MLD, Sector - 50 Noida",operational,34.0,27.0,Operational,168
+Uttar Pradesh,Noida,"54 MLD, Sector- 54, Noida",operational,54.0,43.0,Operational,168
+Uttar Pradesh,Meerut,"03 MLD, Pandav Nagar, Meerut",operational,3.0,2.7,Operational,168
+Uttar Pradesh,Meerut,"Pallavpuram-1,",operational,7.0,6.5,Operational,168
+Uttar Pradesh,Meerut,"10 MLD, Lohiya Nagar, Meerut",operational,10.0,2.0,Operational,168
+Uttar Pradesh,Meerut,"Shatabdinagar,",operational,15.0,4.8,Operational,168
+Uttar Pradesh,Meerut,"Pallavpuram-2,",operational,11.0,8.0,Operational,168
+Uttar Pradesh,Meerut,Vedvyaspuri,operational,15.0,4.5,Operational,168
+Uttar Pradesh,Meerut,"Rakshapuram,",operational,6.0,4.4,Operational,168
+Uttar Pradesh,Meerut,"Shradhapuri-1,",operational,6.0,5.5,Operational,168
+Uttar Pradesh,Meerut,06 MLD Sainik Vihar,operational,6.0,5.95,Operational,168
+Uttar Pradesh,Meerut,Modipuram,operational,5.0,4.9,Operational,169
+Uttar Pradesh,Meerut,"Goods Complex,",operational,7.0,4.0,Operational,169
+Uttar Pradesh,Meerut,"10 MLD, Ganga Nagar, Meerut",operational,10.0,3.8,Operational,169
+Uttar Pradesh,Meerut,road (Jagriti,operational,72.0,65.0,Operational,169
+Uttar Pradesh,Meerut,Shradhapuri-,operational,6.0,5.6,Operational,169
+Uttar Pradesh,Muzaffar Nagar,Muzaffar Nagar,operational,32.5,2.0,Operational,169
+Uttar Pradesh,Lucknow,"STP, Bharwara",operational,345.0,345.0,Operational,169
+Uttar Pradesh,Lucknow,,operational,42.0,,Operational,169
+Uttar Pradesh,Lucknow,,operational,42.0,,Operational,169
+Uttar Pradesh,Lucknow,vikas Parishad,operational,37.5,12.0,Operational,169
+Uttar Pradesh,Lucknow,6.5 MLD Awas vikas Parishad,operational,6.5,5.0,Operational,169
+Uttar Pradesh,Prayagraj,,operational,29.0,25.89,Operational,169
+Uttar Pradesh,Prayagraj,,operational,14.0,16.0,Operational,169
+Uttar Pradesh,Prayagraj,,operational,60.0,,Operational,170
+Uttar Pradesh,Prayagraj,,operational,20.0,,Operational,170
+Uttar Pradesh,Prayagraj,STP Rajapur,operational,60.0,79.21,Operational,170
+Uttar Pradesh,Prayagraj,STP Ponghat,operational,10.0,6.54,Operational,170
+Uttar Pradesh,Prayagraj,STP Numayadahi,operational,50.0,55.0,Operational,170
+Uttar Pradesh,Prayagraj,STP Kodra,operational,25.0,29.4,Operational,170
+Uttar Pradesh,Ghaziabad,"Indirapuram,",operational,74.0,35.0,Operational,170
+Uttar Pradesh,Ghaziabad,"Hindon, Indirapuram,",operational,56.0,45.0,Operational,170
+Uttar Pradesh,Ghaziabad,"Indirapuram,",operational,56.0,50.0,Operational,170
+Uttar Pradesh,Ghaziabad,Dudahaida Vijay,operational,56.0,50.0,Operational,170
+Uttar Pradesh,Ghaziabad,70 MLD Dudahaida Vijay,operational,70.0,50.0,Operational,170
+Uttar Pradesh,Ghaziabad,"Govindpuram,",operational,56.0,11.0,Operational,171
+Uttar Pradesh,Ghaziabad,"56 MLD, Morty, Ghaziabad",operational,56.0,14.0,Operational,171
+Uttar Pradesh,Ghaziabad,"M.B.B.R,",non-operational,30.0,,Not Operational,171
+Uttar Pradesh,Ghaziabad,Bapudham,operational,56.0,1.0,Operational,171
+Uttar Pradesh,Ghaziabad,"5 MLD STP Tronica city, loni",operational,5.0,2.0,Operational,171
+Uttar Pradesh,Hapur,3 MLD Pilkhuwa,operational,3.0,1.9,Operational,171
+Uttar Pradesh,Hapur,zone Garhmukteshwar,operational,6.0,3.5,Operational,171
+Uttar Pradesh,Hapur,3 MLD Brijghat zone Garhmukteshwar Hapur zone Garhmukteshwar,operational,3.0,1.0,Operational,171
+Uttar Pradesh,Sultanpur,Sultanpur Hathia Nala,operational,5.0,5.0,Operational,171
+Uttar Pradesh,Pratapgarh,Pratapgarh,non-operational,8.95,8.95,Not Operational,171
+Uttar Pradesh,Varanasi,STP Goithaha,operational,120.0,30.0,Operational,172
+Uttar Pradesh,Varanasi,STP Dinapur 140 MLD,operational,140.0,85.0,Operational,172
+Uttar Pradesh,Varanasi,STP Dinapur 80 MLD,operational,80.0,80.0,Operational,172
+Uttar Pradesh,Varanasi,STP DLW,operational,12.0,8.0,Operational,172
+Uttar Pradesh,Varanasi,STP Bhagwanpur,operational,9.8,9.8,Operational,172
+Uttar Pradesh,Ayodhya,Ayodhya,operational,12.0,6.0,Operational,172
+Uttar Pradesh,Ayodhya,"Pakka Pokhra,",operational,14.0,1.0,Operational,172
+Uttar Pradesh,Sonbhadra,"Vindhyachal,",operational,4.0,0.63,Operational,172
+Uttar Pradesh,Banda,Karvi Chitrkoot,non-operational,2.92,,Not Operational,172
+Uttar Pradesh,Banda,"Kanwara Road, Banda",non-operational,4.0,3.6,Not Operational,172
+Uttar Pradesh,Chitrakoot,Sitapur Gramin,operational,3.46,3.46,Operational,172
+Uttar Pradesh,Moradabad,Moradabad,non-operational,20.0,,Not Operational,172
+Uttar Pradesh,Moradabad,Moradabad,operational,58.0,18.0,Operational,172
+Uttar Pradesh,Rampur,,operational,15.0,0.07,Operational,172
+Uttar Pradesh,Rampur,,operational,14.0,0.11,Operational,172
+Uttar Pradesh,Rampur,,operational,5.0,0.003,Partially Operational,173
+Uttar Pradesh,Bulandshahr,"Ahara Road, Zone-A,",operational,0.805,0.25,Operational,173
+Uttar Pradesh,Bulandshahr,"Road, Zone-B,",operational,1.75,0.75,Operational,173
+Uttar Pradesh,Bulandshahr,04 MLD Narora (NGRBA),operational,4.0,2.0,Operational,173
+Uttar Pradesh,Bulandshahr,Narora Atomic power Station,operational,2.25,1.0,Operational,173
+Uttar Pradesh,Bulandshahr,Anoopshahar,operational,1.5,1.25,Operational,173
+Uttar Pradesh,Bulandshahr,"STP, Zone-B Anoopshahar",operational,1.0,0.75,Operational,173
+Uttar Pradesh,Gorakhpur,Garib Avas,operational,30.0,24.0,Operational,173
+Uttar Pradesh,Gorakhpur,"Near Mahadev Jharkhandi,",operational,15.0,15.0,Operational,173
+Uttar Pradesh,Kanpur,210 MLD at Bingawan,operational,210.0,145.0,Operational,174
+Uttar Pradesh,Kanpur,42 MLD at Sajari,operational,42.0,30.0,Operational,174
+Uttar Pradesh,Kanpur,05 MLD at Jajmau,operational,5.0,,Operational,174
+Uttar Pradesh,Kanpur,130 MLD at Jajmau,operational,130.0,105.0,Operational,174
+Uttar Pradesh,Kanpur,43 MLD at Jajmau,operational,43.0,35.0,Operational,174
+Uttar Pradesh,Fatehgarh,Fatehgarh,operational,2.7,2.7,Operational,174
+Uttar Pradesh,Etawah,STP near Tixi Tempel,operational,10.445,10.445,Operational,174
+Uttar Pradesh,Etawah,STP at Mauja Umrain,non-operational,13.5,3.0,Not Operational,175
+Uttar Pradesh,Mainpuri,"STP at Mauja Odenya, Padaria",operational,23.0,10.4,Operational,175
+Uttar Pradesh,Safai,Safai,operational,1.6,1.6,Operational,175
+Uttar Pradesh,Firozabad,Firozabad,non-operational,67.0,,Not Operational,175
+Uttar Pradesh,Firozabad,Firozabad,operational,3.0,3.0,Operational,175
+Uttar Pradesh,Greater Noida,"Noida Authority STP, Vill-",operational,2.0,2.0,Operational,176
+Uttar Pradesh,Greater Noida,"Kasana,",operational,137.0,50.0,Operational,176
+Uttar Pradesh,Greater Noida,ECOTECH-2,operational,15.0,8.0,Operational,176
+Uttar Pradesh,Greater Noida,ECOTYECH-3,operational,20.0,10.0,Operational,176
+Uttar Pradesh,Mathura,Masani,operational,13.59,8.0,Operational,176
+Uttar Pradesh,Mathura,Trans Yamuna,operational,14.5,7.0,Operational,176
+Uttar Pradesh,Vrindavan,Near Pagal Baba,non-operational,4.0,,Not Operational,176
+Uttar Pradesh,Mathura,Trans Yamuna,operational,16.0,6.0,Operational,176
+Uttar Pradesh,Vrindavan,Vrindavan (Near 100 Bed Hospital),operational,8.0,4.0,Operational,176
+Uttar Pradesh,Goverdhan,Goverdhan,operational,2.76,1.35,Operational,176
+Uttarakhand,Chamoli,"Banni Gaon, Badrinath",operational,0.26,0.18,Operational,177
+Uttarakhand,Chamoli,"Near Temple, Bad~inath.",operational,0.01,0.01,Operational,177
+Uttarakhand,Chamoli,Badrinath (Near suspension Bridge),trial or commissioning,1.0,,Under Trial,177
+Uttarakhand,Chamoli,Joshimath (Pokhri),operational,1.08,0.421,Operational,177
+Uttarakhand,Chamoli,Gopeshwar (ChamoliGhat),operational,0.76,0.037,Operational,177
+Uttarakhand,Chamoli,"Gopeshwar (Near old Suspension Bridge), Chamoli",operational,0.05,0.007,Operational,177
+Uttarakhand,Chamoli,Gopeshwar (Vivekanand Colony),trial or commissioning,1.19,,Under Trial,177
+Uttarakhand,Chamoli,Gopeshwar (DeenDayalUpa dhyak ),trial or commissioning,1.12,0.075,Under Trial,177
+Uttarakhand,Chamoli,Gopeshwar (Pokhari Band),trial or commissioning,1.25,,Under Trial,177
+Uttarakhand,Chamoli,Nandprayag (Sangam Road),operational,0.05,0.002,Operational,177
+Uttarakhand,Chamoli,Nandprayag (Forest Office),operational,0.1,0.002,Operational,177
+Uttarakhand,Chamoli,karan Prayag (Police Chowki),operational,0.05,0.05,Operational,177
+Uttarakhand,Chamoli,karan Prayag (Purana Pull),operational,0.1,0.01,Operational,178
+Uttarakhand,Chamoli,karan Prayag (Ward number 1 &3),operational,0.1,0.025,Operational,178
+Uttarakhand,Chamoli,karan Prayag (Subhash Nagar),operational,0.05,0.02,Operational,178
+Uttarakhand,Chamoli,karan Prayag (Naya Pull),operational,0.05,0.02,Operational,178
+Uttarakhand,Rudraprayag,Rudraprayag (Near AnoopNegi School ),non-operational,0.075,,Non Operational,178
+Uttarakhand,Rudraprayag,Rudraprayag (Near Rudra Complex),non-operational,0.1,0.1,Non Operational,178
+Uttarakhand,Rudraprayag,Rudraprayag (Near Bus Stand),operational,0.075,0.009,Operational,178
+Uttarakhand,Rudraprayag,Rudraprayag (Near SB! Maszid),operational,0.1,0.009,Operational,178
+Uttarakhand,Rudraprayag,Rudraprayag (Near Steel Bridge & Syndicate Bank ),operational,0.125,0.125,Operational,178
+Uttarakhand,Tehri Garhwal,Kirtinagar (BRO Bridge),operational,0.05,0.024,Operational,178
+Uttarakhand,Tehri Garhwal,Kirtinagar (Near Temple),operational,0.01,0.01,Operational,178
+Uttarakhand,Tehri Garhwal,"Bhagirathipura m, TehriGarhwal",operational,5.0,2.5,Operational,178
+Uttarakhand,Tehri Garhwal,"Chorpani, Muni ki Reti, Dhalwala, Rishikesh",trial or commissioning,5.0,3.2,Under Trial,179
+Uttarakhand,Tehri Garhwal,"7.50 MLD STP at Chandreshwar Ghat, Muni kiReti,Dhalwala , Rishikesh",trial or commissioning,7.5,3.5,Under Trial,179
+Uttarakhand,Tehri Garhwal,"3.5 MLD STP at Tapovan, Rishikesh",operational,3.5,0.893,Operational,179
+Uttarakhand,Tehri Garhwal,"0.075 MLD STP at shanti bazar, Devprayag",operational,0.075,0.012,operational,179
+Uttarakhand,Tehri Garhwal,"Sangam bazar, Devprayag",operational,0.15,0.121,operational,179
+Uttarakhand,Uttarkashi,"Baah Bazar, Devpravag",operational,1.4,0.039,operational,179
+Uttarakhand,Uttarkashi,"Gyansu, Uttarkashi",operational,2.0,1.783,operational,179
+Uttarakhand,Uttarkashi,"Gangotri, Uttarkashi",operational,1.0,0.2,operational,179
+Uttarakhand,Pauri Garhwal,"SriNagar, Pauri Garhwal",operational,3.5,1.645,operational,179
+Uttarakhand,Pauri Garhwal,"Srinagar, Pauri Garhwal",operational,1.0,0.248,operational,179
+Uttarakhand,Pauri Garhwal,"Swargashram, Rish'kesh, Pauri Garhwal.",operational,3.0,2.254,operational,179
+Uttarakhand,Dehradun,"Lakkarghat, Rishikesh",trial or commissioning,26.0,10.8,Under Trial,179
+Uttarakhand,Haridwar,"Jagjeetpur, Haridwar",operational,27.0,26.68,Operational,179
+Uttarakhand,Haridwar,"Jagjeetpur, Haridwar",operational,18.0,18.3,Operational,180
+Uttarakhand,Haridwar,"Jagjeetpur, Haridwar",operational,68.0,44.01,Operational,180
+Uttarakhand,Haridwar,"Sarai, Haridwar",operational,18.0,18.0,Operational,180
+Uttarakhand,Haridwar,"Sarai, Haridwar",operational,14.0,13.0,Operational,180
+Uttarakhand,Haridwar,"Saliyar, Roorkee",operational,33.0,,Operational,180
+Uttarakhand,Dehradun,"Motharawala-1, Dehradun",operational,20.0,13.52,Operational,180
+Uttarakhand,Dehradun,"Motharawala- 11, Dehradun",operational,20.0,11.0,Operational,180
+Uttarakhand,Dehradun,"Kargi, Dehradun",operational,68.0,13.0,Operational,180
+Uttarakhand,Dehradun,"Vijay Colony, Dehradun",operational,0.42,0.3,Operational,180
+Uttarakhand,Dehradun,"Salawala, Dehradun",operational,0.72,0.35,Operational,180
+Uttarakhand,Dehradun,"Indira Nagar, Dehradun",operational,5.0,5.0,Operational,180
+Uttarakhand,Dehradun,Jakhan: Dehradun,operational,1.0,0.35,Operational,180
+Uttarakhand,Dehradun,"Bhattafall, Mussoorie",operational,3.12,0.5,Operational,180
+Uttarakhand,Dehradun,"Happy Vally, Mussoorie. Mussoorie.",operational,1.2,0.2,Operational,180
+Uttarakhand,Dehradun,"Landour, South, Mussoorie.",operational,1.3,0.25,Operational,180
+Uttarakhand,Dehradun,"Landour, North, Mussoorie.",operational,0.8,0.3,Operational,180
+Uttarakhand,Dehradun,"Kulri Bazaar, Mussoorie",operational,0.9,0.35,Operational,180
+Uttarakhand,Nainital,"Hari Nagar,",operational,0.45,0.25,Operational,180
+Uttarakhand,Nainital,"Krishna Nagar, Nainital",operational,0.8,0.45,Operational,181
+Uttarakhand,Nainital,"Rusi Pond, Nainital",operational,10.0,6.75,Operational,181
+Uttarakhand,Nainital,"Bheemtal, Nainital",operational,1.25,1.0,Operational,181
+Uttarakhand,Almora,Almora,operational,2.0,1.65,Operational,181
+Uttarakhand,Pithoragarh,"Acholi, Pithoragarth",operational,5.0,1.0,Operational,181
+Uttarakhand,Pithoragarh,"Mirada, Pithoragarth",operational,1.25,0.8,Operational,181
+Uttarakhand,Dehradun,Kolagarth,under construction,3.0,,under Consruction,181
+Uttarakhand,Chamoli,"Marwari, Joshimath",under construction,2.7,,under Consruction,181
+Uttarakhand,Rudraprayag,"Belani,Rudrpra yag.",under construction,0.05,,under Consruction,181
+Uttarakhand,Pouri garhwal,"junior,srikot, Shrinacar",under construction,0.075,,under Consruction,181
+Uttarakhand,Pouri garhwal,"Taulia,srikot ,Shrinagar",under construction,0.05,,under Consruction,181
+Uttarakhand,Nainital,STP-1 at Ramnagar,under construction,7.0,,under Consruction,181
+Uttarakhand,Nainital,STP-2 at Ramnagar,under construction,1.5,,under Consruction,181
+Uttarakhand,Nainital,Haldwani,under construction,28.0,,under Consruction,181
+Uttarakhand,Nainital,"Narayan Nagar, Nainital",under construction,0.45,,under Consruction,181
+Uttarakhand,U.S Nagar,Kashipur,under construction,18.0,,under Consruction,181
+Uttarakhand,U.S Nagar,"Kashipur, STP.",proposed,10.0,,Proposed,182
+Uttarakhand,U.S Nagar,"Mukhandpur, Kashipr",proposed,0.31,,Proposed,182
+Uttarakhand,U.S Nagar,"Gularia, Kashipr",proposed,0.14,,Proposed,182
+Uttarakhand,U.S Nagar,"Jaspur Kurd, Kashipr",proposed,1.55,,Proposed,182
+Uttarakhand,U.S Nagar,Hempurlsmile,proposed,0.14,,Proposed,182
+Uttarakhand,U.S Nagar,"Beljuri, Kashipr",proposed,0.31,,Proposed,182
+Uttarakhand,U.S Nagar,Bazpur STP.,proposed,8.5,,Proposed,182
+Uttarakhand,U.S Nagar,Rudrapur STP- 1.,proposed,26.0,,Proposed,182
+Uttarakhand,U.S Nagar,Rudrapur STP- 2.,proposed,18.0,,Proposed,182
+Uttarakhand,U.S Nagar,"Kichha, Rudrapur",proposed,2.0,,Proposed,182
+West Bengal,Jagaddal Bhatpara,Jagaddal Bhatpara,operational,31.0,24.1,Operational,183
+West Bengal,Jagaddal Bhatpara,Jagaddal Bhatpara,operational,10.0,24.1,Operational,183
+West Bengal,Jagaddal Bhatpara,Jagaddal Bhatpara,operational,9.5,24.1,Operational,183
+West Bengal,Kankinara,Kankinara,operational,10.0,24.1,Operational,183
+West Bengal,Kalyani,Kalyani,operational,11.0,19.0,Operational,183
+West Bengal,Kalyani,Kalyani,operational,10.0,19.0,Operational,183
+West Bengal,Gayeshpur,Gayeshpur,operational,8.33,3.2,Operational,183
+West Bengal,Baidyabati,Baidyabati,operational,6.0,5.0,Operational,183
+West Bengal,Bhadreswar,Bhadreswar,operational,7.6,5.5,Operational,183
+West Bengal,Chandannagore,Chandannagore,operational,18.16,14.5,Operational,183
+West Bengal,Chandannagore,Chandannagore,operational,4.5,4.5,Operational,183
+West Bengal,Bansberia,Bansberia,operational,0.3,0.3,Operational,183
+West Bengal,Konnagar,Konnagar,operational,22.0,12.0,Operational,183
+West Bengal,Naihati,Naihati,operational,11.56,7.0,Operational,183
+West Bengal,Titagarh,Titagarh,operational,9.0,8.5,Operational,183
+West Bengal,Budge Budge,Budge Budge,under construction,9.33,0.0,Under Construction,183
+West Bengal,Barrackpore,Barrackpore,under construction,24.0,0.0,Under Construction,183
+West Bengal,Halisahar,Halisahar,under construction,16.0,0.0,Under Construction,183
+West Bengal,Nabadwip,Nabadwip,under construction,9.5,0.0,Under Construction,183
+West Bengal,Kancharapara,Kancharapara,under construction,18.0,0.0,Under Construction,184
+West Bengal,Baharampore,Baharampore,under construction,3.5,0.0,Under Construction,184
+West Bengal,Jangipur,Jangipur,under construction,8.0,0.0,Under Construction,184
+West Bengal,Jangipur,Jangipur,under construction,5.0,0.0,Under Construction,184
+West Bengal,Bandipur (Khardaha),Bandipur (Khardaha),non-operational,14.0,0.0,Non- Operational,184
+West Bengal,Champadani,Champadani,non-operational,1.0,0.0,Non- Operational,184
+West Bengal,Garulia,Garulia,non-operational,7.9,0.0,Non- Operational,184
+West Bengal,Naihati,Naihati,non-operational,6.5,0.0,Non- Operational,184
+West Bengal,Panihati,Panihati,non-operational,12.0,0.0,Non- Operational,184
+West Bengal,Serampore,Serampore,non-operational,18.6,0.0,Non- Operational,184
+West Bengal,Balli (Kona),Balli (Kona),non-operational,62.0,0.0,Non- Operational,184
+West Bengal,Howrah,Howrah,non-operational,65.0,0.0,Non- Operational,184
+West Bengal,Kamarhati - Baranagar,Kamarhati - Baranagar,non-operational,60.0,0.0,Non- Operational,184
+West Bengal,Maheshtala,Maheshtala,proposed,35.0,0.0,Proposed,184
+West Bengal,Hooghly-Chinsurah,Hooghly-Chinsurah,proposed,29.3,0.0,Proposed,184
+West Bengal,North-Barracpore,North-Barracpore,proposed,17.75,0.0,Proposed,184
+West Bengal,Ranaghat,Ranaghat,proposed,4.0,0.0,Proposed,184
+West Bengal,Ranaghat,Ranaghat,proposed,5.2,0.0,Proposed,184
+West Bengal,Ranaghat,Ranaghat,proposed,2.6,0.0,Proposed,184
+West Bengal,Kolkata,"Bangur STP Kaji Nazul Islam Sarani, Lake Town, Kolkata-700055",operational,52.0,26.0,Operational,185
+West Bengal,Kolkata,"Gardenreach STP Taratala Road, Santoshpur, Kolkata-700066",non-operational,57.0,0.0,Non- Operational,185
+West Bengal,Kolkata,"South- suburban (Keorapukur) Dhalipara, Haridevpur, Kolkata-700104",operational,45.0,36.0,Operational,185
+West Bengal,Kolkata,"Baghajatin STP Baghajatin Rail Bridge, E.M Bye- pass, Kolkata",non-operational,15.0,0.0,Non- Operational,185
+West Bengal,Kolkata,"Hatisur STP Santi Pally, Kasba, Kolkata-700107",operational,10.0,8.0,operational,185
+West Bengal,"At Rajpur-Sonarpur, Rania","At Rajpur- Sonarpur, Rania",under construction,30.0,0.0,Under Construction,185
+West Bengal,"Near WBSETCL, Joka","Near WBSETCL, Joka",under construction,45.0,0.0,Under Construction,185
+West Bengal,"At Bank Plot, M.G","At Bank Plot, M.G",under construction,40.0,0.0,Under,185
+West Bengal,Kolkata,"Police Telecom Department Land, near Wireless Park",proposed,15.3,0.0,Proposed,186
+West Bengal,"Near Golf Garden, Sukhapukur","Near Golf Garden, Sukhapukur",proposed,5.06,0.0,Proposed,186
+West Bengal,Kolkata,"Near Kavi Nazrul Metro Station, Birji Road",proposed,5.7,0.0,Proposed,186
+West Bengal,STP Near L.S 10,STP Near L.S 10,proposed,16.0,0.0,Proposed,186
+West Bengal,Kolkata,"STP Near At SurinaamGhat, DhankhetiNikashi",proposed,25.0,0.0,Proposed,186
+West Bengal,Kolkata,"STP Near BhangaKhal, Gardenreach area",proposed,35.0,0.0,Proposed,186
+West Bengal,Proposed STP for Borough-XII,Proposed STP for Borough-XII,proposed,70.0,0.0,Proposed,186
+West Bengal,Kolkata,"New Town, Rajarhat, Kolkata Action Area-IIB",operational,14.0,11.0,Operational,186
+West Bengal,Kolkata,"New Town, Rajarhat, Kolkata Action Area-IIC",operational,31.0,20.0,Operational,186
+West Bengal,Kolkata,"New Town, Rajarhat, Kolkata Action Area-IIID",under construction,24.0,0.0,Under Construction,186
+West Bengal,Tarapith,Tarapith Birbhum District Tarapith Temple,under construction,4.25,0.0,Under Construction,186
+West Bengal,Nabadwip Fansitala Ghat,Nabadwip Fansitala Ghat,operational,10.0,6.72,Operational,186
+West Bengal,Diamond Harbour,Diamond Harbour Near Diamond Harbour Police Station,operational,2.03,0.2,Operational,187
+West Bengal,Katwa Municipality,Katwa Municipality,operational,2.36,2.36,Operational,187
+West Bengal,Behrampore Indraprastha,Behrampore Indraprastha,non-operational,3.7,0.0,Non- Operational,187
+West Bengal,Murshidabad Ward No 2 Lalbag,Murshidabad Ward No 2 Lalbag,operational,1.96,0.283,Operational,187
+West Bengal,"JiaganjAjimganj Takia, Jiaganj","JiaganjAjimganj Takia, Jiaganj",non-operational,1.39,0.0,Non- Operational,187
+West Bengal,Siliguri,Siliguri Left Bank of Mahananda River,proposed,15.0,0.0,Proposed,187
+West Bengal,Siliguri,Siliguri Jorapani And Fuleshwari River,proposed,24.0,0.0,Proposed,187

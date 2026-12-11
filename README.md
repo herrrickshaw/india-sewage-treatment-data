@@ -141,10 +141,45 @@ Read these with care:
 - Mahabaleshwar has a plant whose utilisation (22 MLD) exceeds its capacity (4 MLD) in the source.
 - Tables were extracted from the PDF by script. Plant names are often cut short and a few are blank; check the PDF before relying on a single row.
 
+## All states: city-wise STP capacity (CPCB, 2021)
+
+PIB does not publish city lists, so this comes from the Central Pollution Control Board's [National Inventory of Sewage Treatment Plants, March 2021](https://web.archive.org/web/2023id_/https://cpcb.nic.in/openpdffile.php?id=UmVwb3J0RmlsZXMvMTIyOF8xNjE1MTk2MzIyX21lZGlhcGhvdG85NTY0LnBkZg==) (Annexure III, archived copy): 1,628 plant rows in 28 states and UTs. It is older than the Maharashtra board list above.
+
+The 15 largest by operational capacity:
+
+| City / district | State / UT | Plant rows | Operational MLD | Utilisation MLD |
+|---|---|---|---|---|
+| Delhi | Delhi | 38 | 2,715 | 2,355 |
+| Mumbai | Maharashtra | 13 | 2,683 | 1,550 |
+| Bengaluru | Karnataka | 39 | 1,212 | 914 |
+| Surat | Gujarat | 11 | 1,173 | 928 |
+| Ahmedabad | Gujarat | 18 | 1,008 | 974 |
+| Chennai | Tamil Nadu | 13 | 745 | 665 |
+| Ghaziabad | Uttar Pradesh | 10 | 485 | 258 |
+| Pune | Maharashtra | 21 | 477 | 410 |
+| Lucknow | Uttar Pradesh | 5 | 473 | 362 |
+| Ludhiana | Punjab | 5 | 466 | 466 |
+| Navi Mumbai | Maharashtra | 7 | 454 | 200 |
+| Hyderabad | Telangana | 9 | 450 | 401 |
+| Kanpur | Uttar Pradesh | 5 | 430 | 315 |
+| Gurgaon | Haryana | 13 | 425 | 391 |
+| Varanasi | Uttar Pradesh | 5 | 362 | 213 |
+
+How far to trust it:
+
+- 1,093 rows are marked operational, with 26,903 MLD of capacity. The report's national figures are 1,093 plants and 26,869 MLD.
+- For 24 of 28 states and UTs, plant count and capacity (excluding proposed) agree with the report's own table within rounding. Rajasthan, Himachal Pradesh, Jharkhand and Bihar do not; see the check file.
+- Some states are listed by district rather than city (for example Haryana, Uttarakhand, Himachal Pradesh and much of Tamil Nadu).
+- City names were cleaned by script. For Karnataka, which has no city column, the town was taken from the plant name.
+- Blank utilisation means none was readable in the source. Check the PDF page (`report_page`) before relying on a single row.
+
 ## Data files
 
 | File | Contents |
 |---|---|
+| `data/stp_capacity_by_city_cpcb2021.csv` | All states: capacity by city or district and status |
+| `data/stp_plants_by_state_cpcb2021.csv` | All states: plant-wise rows with report page |
+| `data/stp_cpcb2021_check_against_report_totals.csv` | Extracted totals against the report's state totals |
 | `data/maharashtra_city_stp_capacity_pib.csv` | Maharashtra city and group figures found in PIB releases |
 | `data/maharashtra_city_stp_capacity_mpcb_aug2025.csv` | City totals from the pollution board's list (not PIB) |
 | `data/maharashtra_stp_plants_mpcb_aug2025.csv` | Plant-wise rows from the same list (not PIB) |

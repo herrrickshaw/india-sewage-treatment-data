@@ -1,0 +1,29 @@
+state_ut,extracted_plants_excl_proposed,report_plants,extracted_mld_excl_proposed,report_installed_mld,matches
+Maharashtra,154,154,6920.3,6890,yes
+Gujarat,70,70,3378.1,3378,yes
+Uttar Pradesh,107,107,3374.8,3374,yes
+Delhi,38,38,2897.0,2896,yes
+Karnataka,139,140,2712.2,2712,yes
+Haryana,153,153,1880.7,1880,yes
+Madhya Pradesh,126,126,1839.8,1839,yes
+Punjab,119,119,1781.7,1781,yes
+Tamil Nadu,63,63,1492.4,1492,yes
+Rajasthan,116,114,1098.4,1086,no
+Telangana,37,37,901.5,901,yes
+West Bengal,50,50,898.0,897,yes
+Andhra Pradesh,66,66,833.0,833,yes
+Uttarakhand,71,71,448.9,448.18,yes
+Odisha,14,14,378.5,378,yes
+Chandigarh,7,7,294.0,293,yes
+Jammu & Kashmir,24,24,218.3,218,yes
+Himachal Pradesh,85,78,154.8,136,no
+Kerala,7,7,120.3,120,yes
+Chhattisgarh,3,3,73.1,73,yes
+Goa,11,11,66.9,66,yes
+Puducherry,3,3,56.0,56,yes
+Dadra & Nagar Haveli and Daman & Diu,3,3,24.2,24,yes
+Jharkhand,5,2,98.5,22,no
+Sikkim,6,6,20.1,20,yes
+Bihar,20,1,533.5,10,no
+Mizoram,1,1,10.0,10,yes
+Tripura,1,1,8.0,8,yes

@@ -1,0 +1,601 @@
+state_ut,city_or_district,plant_rows,operational_mld,non_operational_mld,under_construction_mld,trial_mld,proposed_mld,status_not_stated_mld,utilisation_of_operational_mld
+Andhra Pradesh,Visakhapatnam,19,166.0,11.0,54.0,0,0,0,88.35
+Andhra Pradesh,Krishna,7,130.0,0,0,0,0,0,122.06
+Andhra Pradesh,Chittoor,2,50.0,0,7.0,0,0,0,36.0
+Andhra Pradesh,East Godavari,1,30.0,0,0,0,0,0,30.0
+Andhra Pradesh,Kadapa,3,26.5,0,0,0,20.0,0,6.0
+Andhra Pradesh,Guntur,12,15.95,0,144.2,0,0,0,8.9
+Andhra Pradesh,Ananthapur,5,11.5,1.5,0,0,0,0,8.0
+Andhra Pradesh,Kurnool,4,8.4,0,0,0,0,0,7.1
+Andhra Pradesh,Nellore,5,5.0,0,101.0,0,0,0,3.0
+Andhra Pradesh,Annamayya Bhawan,1,0,0,1.0,0,0,0,0
+Andhra Pradesh,Bhimavaram,1,0,0,5.0,0,0,0,0
+Andhra Pradesh,Eluru,1,0,0,5.0,0,0,0,0
+Andhra Pradesh,Madanapalle,1,0,0,5.0,0,0,0,0
+Andhra Pradesh,Prakasam,1,0,0,15.0,0,0,0,0
+Andhra Pradesh,Srikakulam,1,0,0,10.0,0,0,0,0
+Andhra Pradesh,Tanuku,1,0,0,5.0,0,0,0,0
+Andhra Pradesh,Vijayawada,1,0,0,20.0,0,0,0,0
+Andhra Pradesh,Vizianagaram,1,0,0,5.0,0,0,0,0
+Bihar,Begusarai,1,0,0,0,0,17.0,0,0
+Bihar,Bhagalpur,4,0,0,19.0,0,51.0,0,0
+Bihar,Buxar,1,0,0,0,0,0,16.0,0
+Bihar,Khagaria,1,0,0,0,0,4.5,0,0
+Bihar,Lakhisarai,2,0,0,0,0,14.0,0,0
+Bihar,Munger,1,0,0,0,0,30.0,0,0
+Bihar,Patna,12,0,0,174.0,37.0,211.5,0,0
+Bihar,Saran,1,0,0,32.0,0,0,0,0
+Bihar,Vaishali,2,0,0,3.5,0,22.0,0,0
+Chandigarh,Chandigarh,7,271.26,22.7,0,0,0,0,207.7
+Chhattisgarh,Bilaspur,2,71.0,0,0,0,0,0,4.0
+Chhattisgarh,Kawardha,1,2.1,0,0,0,0,0,1.65
+Dadra & Nagar Haveli and Daman & Diu,Silvassa,1,13.0,0,0,0,0,0,1.2
+Dadra & Nagar Haveli and Daman & Diu,Diu,1,7.0,0,0,0,0,0,4.5
+Dadra & Nagar Haveli and Daman & Diu,Daman,1,4.21,0,0,0,0,0,1.1
+Delhi,Delhi,38,2715.14,181.84,0,0,0,0,2355.41
+Goa,Navelim,1,20.0,0,0,0,0,0,14.0
+Goa,Vasco,1,20.0,0,0,0,0,0,8.0
+Goa,Bambolim,1,1.35,0,0,0,0,0,0.7
+Goa,Durbhat,1,1.0,0,0,0,0,0,0.4
+Goa,Sancaole,1,1.0,0,0,0,0,0,1.0
+Goa,Sanquelim,1,0.8,0,0,0,0,0,0.8
+Goa,Ponda,1,0.1,0,0,0,0,0,0.08
+Goa,Porvorim,2,0.08,0,0,0,15.0,0,0.05
+Goa,Santa Cruz,1,0.025,0,0,0,0,0,0.017
+Goa,Colva,1,0,0,7.5,0,0,0,0
+Goa,Curti,1,0,0,0,0,8.0,0,0
+Goa,Quela,1,0,0,15.0,0,0,0,0
+Goa,Undir,1,0,0,0,0,15.0,0,0
+Gujarat,Surat,11,1173.0,0,0,0,0,0,927.9
+Gujarat,Ahmedabad,18,1008.0,0,0,0,0,0,974.0
+Gujarat,Vadodara,8,354.5,0,0,0,0,0,301.0
+Gujarat,Rajkot,6,316.5,0,0,0,0,0,120.0
+Gujarat,Gandhinagar,3,88.0,0,0,0,0,0,45.0
+Gujarat,Bhavnagar,2,75.0,0,0,0,0,0,64.0
+Gujarat,Jamnagar,1,70.0,0,0,0,0,0,65.0
+Gujarat,Nadiad,1,51.26,0,0,0,0,0,20.0
+Gujarat,Godhra,1,27.6,0,0,0,0,0,4.0
+Gujarat,Patan,1,25.0,0,0,0,0,0,13.0
+Gujarat,Bhuj,1,23.7,0,0,0,0,0,19.0
+Gujarat,Gandhidham,1,18.0,0,0,0,0,0,18.0
+Gujarat,Himmatnagar,1,17.51,0,0,0,0,0,6.0
+Gujarat,Vallabh Vidhyanagar,1,15.0,0,0,0,0,0,12.0
+Gujarat,Savarkundla,1,13.9,0,0,0,0,0,5.0
+Gujarat,Dholka,1,13.6,0,0,0,0,0,8.0
+Gujarat,Anjar,1,12.0,0,0,0,0,0,4.0
+Gujarat,Petlad,1,10.37,0,0,0,0,0,8.0
+Gujarat,Bhachau,1,10.0,0,0,0,0,0,4.0
+Gujarat,Dwarka,1,7.5,0,0,0,0,0,2.28
+Gujarat,Gadhda,1,6.5,0,0,0,0,0,2.0
+Gujarat,Siddhpur,1,5.62,0,0,0,0,0,5.0
+Gujarat,Bayad,1,4.0,0,0,0,0,0,2.06
+Gujarat,Kathlal,1,3.8,0,0,0,0,0,2.59
+Gujarat,Patadi,1,2.8,0,0,0,0,0,1.33
+Gujarat,Sojitra,1,2.3,0,0,0,0,0,2.0
+Gujarat,Mahudha,1,2.1,0,0,0,0,0,1.76
+Gujarat,Sanand,1,0,20.5,0,0,0,0,0
+Haryana,Gurgaon,13,424.6,0,0,0,0,0,390.75
+Haryana,Panipat,7,125.8,0,0,0,0,0,80.69
+Haryana,Hisar,10,109.5,0,0,0,0,0,57.0
+Haryana,Rohtak,8,106.0,0,0,0,0,0,63.6
+Haryana,Ballabhgarh,2,95.0,0,0,0,0,0,95.0
+Haryana,Karnal,10,95.0,0,0,0,0,0,71.5
+Haryana,Punchkula,7,90.75,0,0,0,0,0,74.75
+Haryana,Yamuna Nagar,6,85.5,0,0,0,0,0,76.5
+Haryana,Sonepat,7,85.3,0,0,0,0,0,46.89
+Haryana,Bhiwani,11,85.0,0,0,0,0,0,59.62
+Haryana,Sirsa,8,84.5,0,0,0,0,0,46.65
+Haryana,Kurukshetra,5,66.5,0,0,0,0,0,39.21
+Haryana,Bahadurgarh,3,64.0,0,0,0,0,0,26.1
+Haryana,Jind,11,62.75,0,0,0,0,0,49.1
+Haryana,Kaithal,7,56.0,0,0,0,0,0,32.81
+Haryana,Rewari,7,51.0,0,0,0,0,0,31.25
+Haryana,Ambala,13,47.0,0,0,0,0,0,23.71
+Haryana,Faridabad,1,45.0,0,0,0,0,0,10.0
+Haryana,Fattehabad,6,44.5,0,0,0,0,0,24.5
+Haryana,Palwal,4,25.5,0,0,0,0,0,16.45
+Haryana,Mohindergarh,4,19.0,0,0,0,0,0,7.87
+Haryana,Jhajjar,3,12.5,0,0,0,0,0,8.7
+Himachal Pradesh,Shimla,21,33.89,0,2.65,0,0,11.84,18.635
+Himachal Pradesh,Kangra,10,16.221,0,0,0,3.13,0,9.15
+Himachal Pradesh,Hamirpur,7,10.37,0,0,0,0,0,3.26
+Himachal Pradesh,Mandi,7,9.815,0,0.35,0,1.67,6.28,4.73
+Himachal Pradesh,Kullu,8,9.59,0,0.06,0,0,0,6.26
+Himachal Pradesh,Solan,9,8.19,0,5.5,0,2.0,3.9,4.83
+Himachal Pradesh,Una,9,3.18,0,11.23,0,0,0,0.368
+Himachal Pradesh,Bilaspur,4,3.02,0,1.0,0,0,0,1.59
+Himachal Pradesh,Chamba,5,2.591,0,2.15,0,1.01,0,1.72
+Himachal Pradesh,Kinnaur,2,1.44,0,0,0,0,0,0.63
+Himachal Pradesh,Sirmour,1,1.0,0,0,0,0,0,0.2
+Himachal Pradesh,Paonta Sahib,2,0,0,1.72,0,1.0,0,0
+Jammu & Kashmir,Srinagar,15,56.026,9.0,60.13,0,3.5,0,31.2
+Jammu & Kashmir,Jammu,5,30.0,0,4.0,37.164,0,0,13.0
+Jammu & Kashmir,Nagrota,1,4.0,0,0,0,0,0,2.0
+Jammu & Kashmir,Reasi Katra,1,3.2,0,0,0,0,0,2.08
+Jammu & Kashmir,Patnatop,1,0,1.2,0,0,0,0,0
+Jammu & Kashmir,Udhampur,3,0,13.6,0,0,0,0,0
+Jharkhand,Sahibganj,1,12.0,0,0,0,0,0,5.0
+Jharkhand,Ranchi,3,10.0,0,37.0,0,269.0,0,10.0
+Jharkhand,Adityapur,1,0,0,36.0,0,0,0,0
+Jharkhand,Dhanbad,1,0,0,0,0,144.0,0,0
+Jharkhand,Jamshedpur,1,0,0,0,0,20.0,0,0
+Jharkhand,Jugsalai,1,0,0,0,0,9.0,0,0
+Jharkhand,Mango,1,0,0,0,0,43.0,0,0
+Jharkhand,Phusro,1,0,0,0,0,15.0,0,0
+Jharkhand,Rajmahal,1,0,0,3.5,0,0,0,0
+Jharkhand,Ramgarh,1,0,0,0,0,40.0,0,0
+Karnataka,Bengaluru,39,1212.5,0,425.0,0,0,0,914.239
+Karnataka,Mangaluru,4,88.75,0,0,0,0,0,88.75
+Karnataka,Kalaburagi,2,65.0,0,0,0,0,0,40.0
+Karnataka,Dharwad,1,60.0,0,0,0,0,0,60.0
+Karnataka,Davanagere,4,59.8,0,0,0,0,0,45.0
+Karnataka,Ballari,2,45.0,0,0,0,0,0,27.5
+Karnataka,Shivamogga,3,35.58,5.18,0,0,0,0,13.0
+Karnataka,Vijayapura,1,31.0,0,0,0,0,0,21.7
+Karnataka,Tumakuru,1,25.0,0,0,0,0,0,20.0
+Karnataka,Chitradurga,1,20.0,0,0,0,0,0,3.0
+Karnataka,Raichur,1,20.0,0,0,0,0,0,10.0
+Karnataka,Mandya,1,18.5,0,0,0,0,0,11.2
+Karnataka,Ranebennur,1,15.0,0,0,0,0,0,4.0
+Karnataka,Bhadravati,3,13.03,1.0,0,0,0,0,6.0
+Karnataka,Doddaballapura,1,12.0,0,0,0,0,0,5.0
+Karnataka,Tiptur,1,12.0,0,0,0,0,0,6.0
+Karnataka,Udupi,1,12.0,0,0,0,0,0,5.5
+Karnataka,Yadgir,1,11.0,0,0,0,0,0,0
+Karnataka,Chikkaballapura,1,10.0,0,0,0,0,0,5.0
+Karnataka,Hassan,1,10.0,0,0,0,0,0,10.0
+Karnataka,Chamarajanagar,1,9.0,0,0,0,0,0,6.0
+Karnataka,Shahapur,1,9.0,0,0,0,0,0,0
+Karnataka,Gokak,1,8.7,0,0,0,0,0,2.531
+Karnataka,Hosur,1,8.0,0,0,0,0,0,5.0
+Karnataka,Ramanagara,1,7.56,0,0,0,0,0,6.0
+Karnataka,Nanjangud,1,7.0,0,0,0,0,0,1.365
+Karnataka,Kanakapura,1,6.29,0,0,0,0,0,3.8
+Karnataka,Chikkodi,1,5.8,0,0,0,0,0,2.145
+Karnataka,Malavalli,1,5.69,0,0,0,0,0,3.6
+Karnataka,T. Narasipura,1,5.5,0,0,0,0,0,3.8
+Karnataka,Channarayapatna,1,4.5,0,0,0,0,0,4.5
+Karnataka,Huvina Hadagali,1,4.27,0,0,0,0,0,2.3
+Karnataka,Indi,1,4.24,0,0,0,0,0,2.5
+Karnataka,Talikote,1,4.24,0,0,0,0,0,2.5
+Karnataka,Basavana Bagewadi,1,4.02,0,0,0,0,0,2.4
+Karnataka,Hunsur,1,3.9,0,0,0,0,0,3.9
+Karnataka,Sadalaga,1,3.72,0,0,0,0,0,1.142
+Karnataka,Magadi,1,3.7,0,0,0,0,0,2.9
+Karnataka,Gundlupet,1,3.6,0,0,0,0,0,3.0
+Karnataka,Srirangapatna,1,3.59,0,0,0,0,0,2.69
+Karnataka,Arsikere,1,3.5,0,0,0,0,0,3.5
+Karnataka,Maddur,1,3.5,0,0,0,0,0,2.8
+Karnataka,Kollegal,1,3.34,0,0,0,0,0,3.34
+Karnataka,Bannur,1,3.31,0,0,0,0,0,2.36
+Karnataka,Holenarasipura,1,3.0,0,0,0,0,0,3.0
+Karnataka,Nagamangala,1,3.0,0,0,0,0,0,1.6
+Karnataka,Belur,1,2.7,0,0,0,0,0,2.7
+Karnataka,Hutti,1,2.5,0,0,0,0,0,0.0
+Karnataka,Chintamani,1,2.0,0,0,0,0,0,2.0
+Karnataka,Bhatkal,1,1.5,0,0,0,0,0,1.5
+Karnataka,Karwar,1,1.5,0,0,0,0,0,1.5
+Karnataka,K.R. Nagar,2,1.45,1.45,0,0,0,0,3.8
+Karnataka,Shorapur,1,1.1,0,0,0,0,0,0
+Karnataka,Sullia,1,0.5,0,0,0,0,0,400.0
+Karnataka,Gurumitkal,1,0.3,0,0,0,0,0,0
+Karnataka,Anekal,2,0,6.4,0,0,0,0,0
+Karnataka,Badami,1,0,0,0,0,0,4.3,0
+Karnataka,Bagalkot,2,0,0,0,0,0,15.5,0
+Karnataka,Bidar,1,0,17.26,0,0,0,0,0
+Karnataka,Birur,1,0,2.5,0,0,0,0,0
+Karnataka,Byadgi,1,0,0,5.0,0,0,0,0
+Karnataka,Chikkamagaluru,1,0,20.0,0,0,0,0,0
+Karnataka,Gadag,1,0,10.8,0,0,0,0,0
+Karnataka,Gangavathi,1,0,9.0,0,0,0,0,0
+Karnataka,Harihar,1,0,0,18.0,0,0,0,0
+Karnataka,Haveri,1,0,0,4.71,0,0,0,0
+Karnataka,Humnabad,1,0,6.0,0,0,0,0,0
+Karnataka,Hunagund,1,0,0,0,0,0,3.5,0
+Karnataka,Ilkal,1,0,0,0,0,0,8.0,0
+Karnataka,Jamakhandi,1,0,0,0,0,0,7.6,0
+Karnataka,Jewargi,1,0,3.25,0,0,0,0,0
+Karnataka,Karkala,1,0,3.0,0,0,0,0,0
+Karnataka,Kaup,1,0,0.3,0,0,0,0,0
+Karnataka,Koppal,1,0,0,9.0,0,0,0,0
+Karnataka,Kundapura,1,0,3.1,0,0,0,0,0
+Karnataka,Lakshmeshwar,1,0,5.5,0,0,0,0,0
+Karnataka,Muddebihal,1,0,0,5.24,0,0,0,0
+Karnataka,Mudhol,1,0,0,0,0,0,9.06,0
+Karnataka,Mysuru,3,0,157.65,0,0,0,0,0
+Karnataka,Nargund,1,0,4.18,0,0,0,0,0
+Karnataka,Sagar,1,0,9.0,0,0,0,0,0
+Karnataka,Shidlaghatta,1,0,3.1,0,0,0,0,0
+Karnataka,Shikaripura,1,0,5.0,0,0,0,0,0
+Karnataka,Turuvekere,1,0,0,0,0,0,1.97,0
+Kerala,Thiruvananthapuram,1,107.0,0,0,0,0,0,44.0
+Kerala,Ernakulam,1,4.5,0,0,0,0,0,3.5
+Kerala,Thrissur,1,3.0,0,0,0,0,0,3.0
+Kerala,Alappuzha,1,0,0,0,0,0,0.18,0
+Kerala,Kannur,1,0,0,0,0,0,0.5,0
+Kerala,Kottayam,1,0,0,0,0,0,0.09,0
+Kerala,Pathanamthitta,1,0,0,0,0,0,5.0,0
+Madhya Pradesh,Indore,8,335.0,0,59.0,8.0,0,0,302.01
+Madhya Pradesh,Bhopal,20,90.29,0,88.5,35.0,0,0,78.49
+Madhya Pradesh,Ujjain,2,83.0,0,92.5,0,0,0,64.0
+Madhya Pradesh,Jabalpur,6,50.55,0,101.0,0,0,0,7.0
+Madhya Pradesh,Gwalior,5,50.0,0,77.0,145.0,0,0,50.0
+Madhya Pradesh,Singrauli,4,28.22,0,31.0,0,0,0,7.94
+Madhya Pradesh,Dewas,3,12.0,0,36.0,0,0,0,2.6
+Madhya Pradesh,Sehore,1,12.0,0,0,0,0,0,5.0
+Madhya Pradesh,Vidisha,2,7.2,0,22.25,0,0,0,7.2
+Madhya Pradesh,Sarni,1,2.655,0,0,0,0,0,1.65
+Madhya Pradesh,Banda,1,1.98,0,0,0,0,0,1.98
+Madhya Pradesh,Bhaurasa,1,1.5,0,0,0,0,0,1.5
+Madhya Pradesh,Makroniya,1,1.35,0,0,0,0,0,1.35
+Madhya Pradesh,Bamhani,1,1.0,0,0,0,0,0,1.0
+Madhya Pradesh,Chakghat,1,1.0,0,0,0,0,0,1.0
+Madhya Pradesh,Gotegaon,1,1.0,0,0,0,0,0,1.0
+Madhya Pradesh,Raisen,1,1.0,0,0,0,0,0,1.0
+Madhya Pradesh,Sanawad,2,1.0,0,0,0,5.58,0,0.001
+Madhya Pradesh,Shahganj,2,1.0,0,0,0,2.0,0,0.179
+Madhya Pradesh,Kymore,1,0.8,0,0,0,0,0,0.4
+Madhya Pradesh,Khargone,2,0.5,0,0,17.6,0,0,0.4
+Madhya Pradesh,Patera,1,0.5,0,0,0,0,0,0.1
+Madhya Pradesh,Tendukheda,1,0.5,0,0,0,0,0,0.1
+Madhya Pradesh,Ratangarh,1,0.1,0,0,0,0,0,0.1
+Madhya Pradesh,Damoh,1,0.09,0,0,0,0,0,0.09
+Madhya Pradesh,Malajkhand,1,0.031,0,0,0,0,0,0.015
+Madhya Pradesh,Pithampur,1,0.02,0,0,0,0,0,0.02
+Madhya Pradesh,Sagar,2,0.02,0,43.0,0,0,0,0.02
+Madhya Pradesh,Unhel,1,0.01,0,0,0,0,0,0.01
+Madhya Pradesh,Hatta,1,0.002,0,0,0,0,0,0.002
+Madhya Pradesh,Khandwa,1,0.002,0,0,0,0,0,0.0
+Madhya Pradesh,Badnagar,1,0.001,0,0,0,0,0,0.001
+Madhya Pradesh,Betul,1,0.001,0,0,0,0,0,0.001
+Madhya Pradesh,Maheshwar,2,0.001,0,4.91,0,0,0,0.001
+Madhya Pradesh,Morena,2,0.001,0,25.0,0,0,0,0.001
+Madhya Pradesh,Amarkantak,1,0,0,1.2,0,0,0,0
+Madhya Pradesh,Anjad,1,0,0,3.66,0,0,0,0
+Madhya Pradesh,Badwani,1,0,0,9.0,0,0,0,0
+Madhya Pradesh,Barwaha,1,0,0,3.74,0,0,0,0
+Madhya Pradesh,Bhedaghat,4,0,0,0,0,0.77,0,0
+Madhya Pradesh,Bhind,1,0,0,12.0,0,0,0,0
+Madhya Pradesh,Budhni,2,0,0,3.88,0,0,0,0
+Madhya Pradesh,Burhanpur,3,0,10.5,21.0,0,0,0,0
+Madhya Pradesh,Chhindwara,1,0,0,28.0,0,0,0,0
+Madhya Pradesh,Chitrakoot,1,0,0,4.7,0,0,0,0
+Madhya Pradesh,Datia,1,0,0,12.0,0,0,0,0
+Madhya Pradesh,Dhamnod,1,0,0,0,0,6.8,0,0
+Madhya Pradesh,Dharampuri,1,0,0,2.5,0,0,0,0
+Madhya Pradesh,Dindori,1,0,0,3.85,0,0,0,0
+Madhya Pradesh,Guna,2,0,0,22.25,0,0,0,0
+Madhya Pradesh,Hoshangabad,1,0,0,21.0,0,0,0,0
+Madhya Pradesh,Khajuraho,1,0,0,0,0,4.45,0,0
+Madhya Pradesh,Maihar,1,0,0,0,0,14.45,0,0
+Madhya Pradesh,Mandla,2,0,0,0,0,9.5,0,0
+Madhya Pradesh,Mandleshwar,1,0,0,3.0,0,0,0,0
+Madhya Pradesh,Murwara (Katni),3,0,0,24.5,0,0,0,0
+Madhya Pradesh,Nagda,1,0,0,0,0,12.62,0,0
+Madhya Pradesh,Narsingpur,2,0,0,0,0,9.0,0,0
+Madhya Pradesh,Nasrullaganj,1,0,0,4.2,0,0,0,0
+Madhya Pradesh,Neemuch,2,0,0,16.5,0,0,0,0
+Madhya Pradesh,Nemawar,1,0,0,1.0,0,0,0,0
+Madhya Pradesh,Omkareshwar,1,0,0,0.55,0,0,0,0
+Madhya Pradesh,Rajnagar,1,0,0,0,0,2.82,0,0
+Madhya Pradesh,Ratlam,2,0,0,37.5,0,0,0,0
+Madhya Pradesh,Rewa,8,0,12.0,25.0,0,0,0,0
+Madhya Pradesh,Saikhda,1,0,0,2.6,0,0,0,0
+Madhya Pradesh,Sanchi,1,0,0,0,0,1.9,0,0
+Madhya Pradesh,Satna,3,0,0,42.0,0,0,0,0
+Madhya Pradesh,Sendhwa,1,0,0,8.5,0,0,0,0
+Madhya Pradesh,Shahdol,1,0,0,0,0,17.0,0,0
+Madhya Pradesh,Shajapur,1,0,0,11.1,0,0,0,0
+Madhya Pradesh,Shivpuri,1,0,0,20.0,0,0,0,0
+Maharashtra,Mumbai,13,2683.0,0,0,0,2052.0,0,1549.81
+Maharashtra,Pune,21,477.0,90.0,0,0,396.0,0,410.0
+Maharashtra,Navi Mumbai,7,454.0,0,0,0,0,0,200.0
+Maharashtra,Nashik,11,361.5,0,0,0,32.0,0,343.5
+Maharashtra,Pimpri-Chinchwad,14,353.0,0,0,0,0,0,477.845
+Maharashtra,Nagpur,12,345.3,0,58.2,0,0,0,345.3
+Maharashtra,Panvel,10,278.0,0,0,0,105.0,0,251.7
+Maharashtra,Chhatrapati Sambhajinagar,5,211.0,0,0,0,10.0,0,84.0
+Maharashtra,Thane,9,184.36,127.78,7.0,0,0,0,88.25
+Maharashtra,Nanded-Waghala,3,132.0,0,0,0,0,0,57.0
+Maharashtra,Kalyan-Dombivli,6,123.0,0,0,0,0,0,48.5
+Maharashtra,Solapur,3,102.5,0,0,0,0,0,62.73
+Maharashtra,Kolhapur,4,93.0,0,0,0,10.0,0,72.0
+Maharashtra,Mira-Bhayandar,12,85.5,0,12.0,0,21.0,0,85.5
+Maharashtra,Amravati,2,74.5,0,0,0,0,0,74.5
+Maharashtra,Chandrapur,3,70.5,0,0,0,0,0,46.5
+Maharashtra,Sangli-Miraj-Kupwad,4,59.7,0,0,0,22.5,0,49.2
+Maharashtra,Ambernath,2,54.0,0,0,0,0,0,28.0
+Maharashtra,Vasai-Virar,7,30.0,0,0,0,145.02,0,19.0
+Maharashtra,Kulgaon-Badlapur,1,22.0,0,0,0,0,0,20.0
+Maharashtra,Ulhasnagar,3,20.7,0,46.26,0,0,0,0
+Maharashtra,Ichalkaranji,2,20.0,0,18.0,0,0,0,14.0
+Maharashtra,Pune Cantonment,1,20.0,0,0,0,0,0,9.0
+Maharashtra,Pandharpur,2,18.0,0,0,0,0,0,12.5
+Maharashtra,Nandurbar,1,17.5,0,0,0,0,0,9.3
+Maharashtra,Shirdi,1,16.0,0,0,0,0,0,9.0
+Maharashtra,Bhiwandi-Nizampur,6,13.0,17.0,59.0,0,40.0,0,13.0
+Maharashtra,Karad,1,12.5,0,0,0,0,0,9.5
+Maharashtra,Shirpur,1,12.5,0,0,0,0,0,8.64
+Maharashtra,Baramati,1,11.5,0,0,0,0,0,11.5
+Maharashtra,Khadki Cantonment,2,9.2,0,0,0,0,0,7.2
+Maharashtra,Malkapur,2,8.0,0,0,0,0,0,8.0
+Maharashtra,Shegaon,1,7.0,0,0,0,0,0,3.5
+Maharashtra,Shirur,1,6.0,0,0,0,0,0,2.5
+Maharashtra,Mahabaleshwar,2,5.0,0,0,0,0,0,2.5
+Maharashtra,Panchgani,3,2.5,0,0,0,0,0,2.5
+Maharashtra,Saswad,1,2.0,0,0,0,0,0,2.0
+Maharashtra,Trimbak,1,1.0,0,0,0,0,0,1.0
+Maharashtra,Ahmednagar,1,0,0,0,0,57.0,0,0
+Maharashtra,Akola,2,0,0,37.0,0,0,0,0
+Maharashtra,Beed,1,0,0,35.0,0,0,0,0
+Maharashtra,Bhandara,1,0,0,0,0,15.0,0,0
+Maharashtra,Daund,1,0,4.2,0,0,0,0,0
+Maharashtra,Hinganghat,1,0,0,0,0,10.0,0,0
+Maharashtra,Lonavala,1,0,3.6,0,0,0,0,0
+Maharashtra,Malvan,1,0,0,0,0,4.0,0,0
+Maharashtra,Mouda,1,0,0,0,0,1.0,0,0
+Maharashtra,Pauni,1,0,0,0,0,5.0,0,0
+Maharashtra,Roha,2,0,0,1.0,0,4.0,0,0
+Maharashtra,Washim,1,0,0,8.0,0,0,0,0
+Mizoram,Aizawl,1,0,10.0,0,0,0,0,0
+Odisha,Cuttack,3,33.0,0,52.0,0,0,0,33.0
+Odisha,Puri,2,20.0,0,0,0,0,0,15.0
+Odisha,Talcher,1,2.0,0,0,0,0,0,2.0
+Odisha,Bhubaneswar,5,0,0,183.5,0,0,0,0
+Odisha,Rourkela,2,0,0,48.0,0,0,0,0
+Odisha,Sambalpur,1,0,0,40.0,0,0,0,0
+Puducherry,Puducherry,3,56.0,0,0,0,0,0,29.5
+Puducherry,Karaikal,1,0,0,0,0,3.0,0,0
+Punjab,Ludhiana,5,466.0,0,0,0,0,0,466.0
+Punjab,Jalandhar,6,235.0,0,0,0,0,0,182.0
+Punjab,Amritsar,3,190.0,0,0,27.5,0,0,158.2
+Punjab,Patiala,3,69.0,0,0,0,0,0,64.0
+Punjab,Bathinda,2,52.0,0,4.5,0,0,0,30.0
+Punjab,Mohali,1,45.4,0,0,0,0,0,0
+Punjab,Phagwara,3,36.0,0,0,0,0,0,30.25
+Punjab,Hoshiarpur,1,30.0,0,0,0,0,0,20.0
+Punjab,Jagraon,2,28.0,0,0,0,0,0,26.0
+Punjab,Moga,1,27.0,0,0,0,0,0,10.0
+Punjab,Pathankot,1,27.0,0,0,0,0,0,2.7
+Punjab,Abohar,1,25.0,0,0,0,0,0,0
+Punjab,Kapurthala,1,25.0,0,0,0,0,0,25.0
+Punjab,Mandi Gobindgarh,1,25.0,0,0,0,0,0,24.6
+Punjab,Zirakpur,1,17.3,0,0,0,0,0,13.5
+Punjab,Rajpura,2,17.0,0,0,0,0,0,15.65
+Punjab,Ropar,3,14.5,0,0,0,0,0,9.5
+Punjab,Shri Mukatsar sahib,3,14.4,3.5,0,0,0,0,0
+Punjab,Mansa,1,14.0,0,0,0,0,0,1.5
+Punjab,Malout,2,13.0,0,0,0,0,0,13.0
+Punjab,Nangal,2,13.0,0,0,0,0,0,13.0
+Punjab,Kharar,1,11.0,0,0,0,0,0,9.0
+Punjab,Samana,1,10.0,0,0,0,0,0,7.0
+Punjab,Anandpur Sahib,1,8.0,0,0,0,0,0,0
+Punjab,Fazilka,1,8.0,0,0,0,0,0,11.0
+Punjab,Jalalabad,1,8.0,0,0,0,0,0,12.0
+Punjab,Sunam,1,8.0,0,0,0,0,0,6.8
+Punjab,Zira,1,8.0,0,0,0,0,0,6.33
+Punjab,Rampura Phul,1,7.0,0,0,0,0,0,0.0
+Punjab,Sahnewal,1,7.0,0,0,0,0,0,4.25
+Punjab,Budhlada,1,6.5,0,0,0,0,0,5.0
+Punjab,Nakodar,1,6.0,0,0,0,0,0,4.5
+Punjab,Nawanshahar,1,6.0,0,0,0,0,0,5.8
+Punjab,Phillaur,2,5.6,0,0,0,0,0,4.6
+Punjab,Morinda,1,5.5,0,0,0,0,0,1.5
+Punjab,Kurali,1,5.0,0,0,0,0,0,3.2
+Punjab,Maur,1,5.0,0,0,0,0,0,4.95
+Punjab,Mukerian,1,5.0,0,0,0,0,0,4.0
+Punjab,Doraha,3,4.75,0,0,0,0,0,3.05
+Punjab,Banur,1,4.0,0,0,0,0,0,2.5
+Punjab,Bhulath,1,4.0,0,0,0,0,0,3.0
+Punjab,Dasuya,1,4.0,0,0,0,0,0,0.3
+Punjab,Dera Bassi,1,4.0,0,0,0,0,0,1.2
+Punjab,Dharamkot,1,4.0,0,0,0,0,0,3.65
+Punjab,Lehragaga,1,4.0,0,0,0,0,0,1.5
+Punjab,Machhiwara,1,4.0,0,0,0,0,0,1.7
+Punjab,Makhu,1,4.0,0,0,0,0,0,1.5
+Punjab,Patran,1,4.0,0,0,0,0,0,2.5
+Punjab,Sardulgarh,1,4.0,0,0,0,0,0,4.0
+Punjab,Talwandi Bhai,1,4.0,0,0,0,0,0,1.3
+Punjab,Tanda,1,4.0,0,0,0,0,0,3.5
+Punjab,Banga,1,3.0,0,0,0,0,0,2.8
+Punjab,Baretta,1,3.0,0,0,0,0,0,3.0
+Punjab,Bhikhi,1,3.0,0,0,0,0,0,3.0
+Punjab,Bhucho,1,3.0,0,0,0,0,0,2.25
+Punjab,Goniana,1,3.0,0,0,0,0,0,2.2
+Punjab,Khanauri,1,3.0,0,0,0,0,0,2.2
+Punjab,Moonak,1,3.0,0,0,0,0,0,1.8
+Punjab,Mullanpur Dakha,1,3.0,0,0,0,0,0,0
+Punjab,Talwandi Sabo,1,3.0,0,0,0,0,0,3.0
+Punjab,Nurmahal,1,2.6,0,0,0,0,0,0
+Punjab,Sultanpur Lodhi,1,2.6,0,0,0,0,0,2.6
+Punjab,Begowal,1,2.5,0,0,0,0,0,2.0
+Punjab,Dera Baba Nanak,1,1.5,0,0,0,0,0,1.2
+Punjab,Kot fatta,1,1.5,0,0,0,0,0,1.0
+Punjab,Lalru,1,1.5,0,0,0,0,0,0.1
+Punjab,Sangat,1,1.5,0,0,0,0,0,0.8
+Punjab,Maloud,1,1.0,0,0,0,0,0,1.0
+Punjab,Payal,1,1.0,0,0,0,0,0,1.0
+Punjab,Sham Churasi,1,1.0,0,0,0,0,0,0.8
+Punjab,Sri Hargobindpur,1,1.0,0,0,0,0,0,0.8
+Punjab,Bagha Purana,1,0,0,3.8,0,0,0,0
+Punjab,Barnala,1,0,0,20.0,0,0,0,0
+Punjab,Bassi Pathana,1,0,0,3.0,0,0,0,0
+Punjab,Bhawanigarh,1,0,0,0,4.0,0,0,0
+Punjab,Boha,1,0,0,2.0,0,0,0,0
+Punjab,Chamkaur Sahib,1,0,0,0,1.7,0,0,0
+Punjab,Dhuri,1,0,0,5.0,0,0,0,0
+Punjab,Ferozepur,1,0,0,18.0,0,0,0,0
+Punjab,Gidderbaha,1,0,0,0,7.0,0,0,0
+Punjab,Guru Harsahai,2,0,0,5.0,0,0,0,0
+Punjab,Jaito,1,0,0,6.0,0,0,0,0
+Punjab,Khanna,1,0,0,0,29.0,0,0,0
+Punjab,Kotkapura,2,0,0,14.0,0,0,0,0
+Punjab,Sangrur,1,0,0,4.0,0,0,0,0
+Punjab,Shahkot,1,0,0,3.0,0,0,0,0
+Punjab,Sirhind,3,0,0,11.0,0,0,0,0
+Punjab,Tarn Taran,1,0,0,0,9.0,0,0,0
+Rajasthan,Jaipur,18,250.0,0,4.51,0,2.0,0,48.0
+Rajasthan,Jodhpur,4,120.0,0,40.0,0,0,0,120.0
+Rajasthan,Udaipur,5,55.0,0,5.0,0,1.0,0,45.0
+Rajasthan,Kota,5,50.0,6.0,0,0,55.0,0,19.0
+Rajasthan,Pali,4,34.5,0,0,0,0,0,10.0
+Rajasthan,Ajmer,9,33.0,0,53.5,0,11.5,0,21.0
+Rajasthan,Bikaner,5,32.0,1.0,20.0,0,0.02,0,0
+Rajasthan,Alwar,7,27.5,0,8.0,0,0,0,13.05
+Rajasthan,Ganganagar,5,25.0,0,15.0,0,0,0,0
+Rajasthan,Barmer,2,19.0,0,0,0,0,0,90.0
+Rajasthan,Nagaur,5,19.0,0,0.3,0,1.5,0,10.0
+Rajasthan,Dholpur,2,13.0,0,0,0,0,0,13.0
+Rajasthan,Hanumangarh,5,12.5,0,1.0,0,6.0,0,0
+Rajasthan,Bhiwara,3,10.0,0,30.0,0,0,4.5,3.8
+Rajasthan,Jaisalmer,1,10.0,0,0,0,0,0,10.0
+Rajasthan,Jalore,1,10.0,0,0,0,0,0,45.0
+Rajasthan,Sawai Madhopur,4,10.0,0,8.0,0,1.5,0,2.5
+Rajasthan,Sikar,8,9.5,0,1.0,0,9.5,8.0,0
+Rajasthan,Chittorgarh,11,9.0,2.5,8.0,0,0,4.5,4.5
+Rajasthan,Bundi,3,8.0,0,0,0,1.0,0,2.0
+Rajasthan,Churu,9,7.0,0,19.5,0,0,2.0,0
+Rajasthan,Sirohi,1,6.0,0,0,0,0,0,1.0
+Rajasthan,Karauli,3,5.0,0,3.75,0,0,0,1.0
+Rajasthan,Rajsamand,2,5.0,4.3,0,0,0,0,1.4
+Rajasthan,Jhalawar,2,3.0,6.0,0,0,0,0,1.7
+Rajasthan,Banswara,1,0,0,0,0,1.0,0,0
+Rajasthan,Bhadra,1,0,0,3.5,0,0,0,0
+Rajasthan,Bharatpur,2,0,0,13.0,0,0,0,0
+Rajasthan,Jhunjunu,7,0,0,7.0,0,7.0,11.5,0
+Rajasthan,Laxmangarh,1,0,0,0,0,0,3.0,0
+Rajasthan,Tonk,3,0,0,21.016,0,0,0,0
+Sikkim,Gangtok,11,18.52,0,1.6,0,10.48,0,14.61
+Tamil Nadu,Chennai,13,745.0,0,0,0,0,0,665.0
+Tamil Nadu,Madurai,2,170.7,0,0,0,0,0,32.0
+Tamil Nadu,Coimbatore,2,130.0,0,0,0,0,0,35.0
+Tamil Nadu,Trichy,1,88.64,0,0,0,0,0,55.32
+Tamil Nadu,Thanjavur,3,44.55,0,0,0,0,0,44.55
+Tamil Nadu,Theni,4,33.59,0,0,0,0,0,15.6
+Tamil Nadu,Salem,5,26.19,0,0,0,0,0,5.1
+Tamil Nadu,Thirunelveli,1,24.2,0,0,0,0,0,8.0
+Tamil Nadu,Tiruppur,2,22.81,0,0,0,0,0,10.9
+Tamil Nadu,Chengalpattu,3,19.25,0,0,0,0,0,19.25
+Tamil Nadu,Nagapattinam,2,15.63,0,0,0,0,0,10.0
+Tamil Nadu,Karur,1,15.0,0,0,0,0,0,15.0
+Tamil Nadu,Dindigul,1,13.65,0,0,0,0,0,2.5
+Tamil Nadu,Tiruvallur,3,13.208,0,0,0,0,0,4.6
+Tamil Nadu,Villupuram,2,12.5,0,0,0,0,0,0
+Tamil Nadu,Cuddalore,1,12.25,0,0,0,0,0,12.25
+Tamil Nadu,Namakkal,2,11.96,0,0,0,0,0,6.2
+Tamil Nadu,Pudukkottai,1,10.62,0,0,0,0,0,5.5
+Tamil Nadu,Vellore,1,10.28,0,0,0,0,0,7.5
+Tamil Nadu,Hosur,1,9.0,0,0,0,0,0,9.0
+Tamil Nadu,Tiruvannamalai,1,8.7,0,0,0,0,0,2.5
+Tamil Nadu,Ramanathapuram,1,8.19,0,0,0,0,0,5.0
+Tamil Nadu,Virudhunagar,1,7.65,0,0,0,0,0,3.5
+Tamil Nadu,Nilgris,2,7.0,0,0,0,0,0,5.5
+Tamil Nadu,Ranipet,1,7.0,0,0,0,0,0,2.0
+Tamil Nadu,Thiruvarur,1,6.92,0,0,0,0,0,4.0
+Tamil Nadu,Dharmapuri,2,5.21,0,0,0,0,0,1.35
+Tamil Nadu,Thoothukudi,1,4.39,0,0,0,0,0,4.0
+Tamil Nadu,Perambalur,1,4.2,0,0,0,0,0,3.2
+Tamil Nadu,Ariyalur,1,4.16,0,0,0,0,0,0.7
+Telangana,Hyderabad,9,449.7,0.5,0,0,0,0,401.0
+Telangana,Rangareddy,13,257.6,0,0,0,0,0,253.4
+Telangana,Nizamabad,2,46.5,0,0,0,0,0,9.0
+Telangana,Karimnagar,1,38.0,0,0,0,0,0,2.0
+Telangana,Secunderabad,1,30.0,0,0,0,0,0,30.0
+Telangana,Vikarabad,1,13.0,0,0,0,0,0,6.0
+Telangana,Siddipet,2,7.25,0,11.0,0,0,0,5.0
+Telangana,Bhadrachalam,1,0,2.0,0,0,0,0,0
+Telangana,Mancherial,1,0,4.0,0,0,0,0,0
+Telangana,Miryalaguda,2,0,0,5.45,0,0,11.5,0
+Telangana,Nalgonda,1,0,0,2.55,0,0,0,0
+Telangana,Ramagundam,2,0,18.0,0,0,0,0,0
+Telangana,Serilingampally,1,0,0,4.5,0,0,0,0
+Tripura,Agartala,1,8.0,0,0,0,0,0,1.5
+Uttar Pradesh,Ghaziabad,10,485.0,30.0,0,0,0,0,258.0
+Uttar Pradesh,Lucknow,5,473.0,0,0,0,0,0,362.0
+Uttar Pradesh,Kanpur,5,430.0,0,0,0,0,0,315.0
+Uttar Pradesh,Varanasi,5,361.8,0,0,0,0,0,212.8
+Uttar Pradesh,Prayagraj,8,268.0,0,0,0,0,0,212.04
+Uttar Pradesh,Noida,6,231.0,0,0,0,0,0,184.0
+Uttar Pradesh,Agra,9,220.75,0,0,0,0,0,179.0
+Uttar Pradesh,Meerut,14,179.0,0,0,0,0,0,127.65
+Uttar Pradesh,Greater Noida,4,174.0,0,0,0,0,0,70.0
+Uttar Pradesh,Moradabad,2,58.0,20.0,0,0,0,0,18.0
+Uttar Pradesh,Gorakhpur,2,45.0,0,0,0,0,0,39.0
+Uttar Pradesh,Mathura,3,44.09,0,0,0,0,0,21.0
+Uttar Pradesh,Saharanpur,1,38.0,0,0,0,0,0,38.0
+Uttar Pradesh,Rampur,3,34.0,0,0,0,0,0,0.183
+Uttar Pradesh,Muzaffar Nagar,1,32.5,0,0,0,0,0,2.0
+Uttar Pradesh,Ayodhya,2,26.0,0,0,0,0,0,7.0
+Uttar Pradesh,Bijnor,1,24.0,0,0,0,0,0,11.0
+Uttar Pradesh,Mainpuri,1,23.0,0,0,0,0,0,10.4
+Uttar Pradesh,Kannauj,1,13.0,0,0,0,0,0,10.0
+Uttar Pradesh,Hapur,3,12.0,0,0,0,0,0,6.4
+Uttar Pradesh,Bulandshahr,6,11.305,0,0,0,0,0,6.0
+Uttar Pradesh,Etawah,2,10.445,13.5,0,0,0,0,10.445
+Uttar Pradesh,Vrindavan,2,8.0,4.0,0,0,0,0,4.0
+Uttar Pradesh,Sultanpur,1,5.0,0,0,0,0,0,5.0
+Uttar Pradesh,Sonbhadra,1,4.0,0,0,0,0,0,0.63
+Uttar Pradesh,Chitrakoot,1,3.46,0,0,0,0,0,3.46
+Uttar Pradesh,Firozabad,2,3.0,67.0,0,0,0,0,3.0
+Uttar Pradesh,Goverdhan,1,2.76,0,0,0,0,0,1.35
+Uttar Pradesh,Fatehgarh,1,2.7,0,0,0,0,0,2.7
+Uttar Pradesh,Safai,1,1.6,0,0,0,0,0,1.6
+Uttar Pradesh,Banda,2,0,6.92,0,0,0,0,0
+Uttar Pradesh,Pratapgarh,1,0,8.95,0,0,0,0,0
+Uttarakhand,Haridwar,6,178.0,0,0,0,0,0,119.99
+Uttarakhand,Dehradun,14,122.46,0,3.0,26.0,0,0,45.12
+Uttarakhand,Nainital,8,12.5,0,36.95,0,0,0,8.45
+Uttarakhand,Tehri Garhwal,8,8.785,0,0,12.5,0,0,3.56
+Uttarakhand,Pauri Garhwal,3,7.5,0,0,0,0,0,4.147
+Uttarakhand,Pithoragarh,2,6.25,0,0,0,0,0,1.8
+Uttarakhand,Uttarkashi,3,4.4,0,0,0,0,0,2.022
+Uttarakhand,Chamoli,17,2.66,0,2.7,4.56,0,0,0.784
+Uttarakhand,Almora,1,2.0,0,0,0,0,0,1.65
+Uttarakhand,Rudraprayag,6,0.3,0.175,0.05,0,0,0,0.143
+Uttarakhand,Pouri garhwal,2,0,0,0.125,0,0,0,0
+Uttarakhand,U.S Nagar,11,0,0,18.0,0,66.95,0,0
+West Bengal,Kolkata,12,152.0,72.0,24.0,0,81.0,0,101.0
+West Bengal,Jagaddal Bhatpara,3,50.5,0,0,0,0,0,72.3
+West Bengal,Chandannagore,2,22.66,0,0,0,0,0,19.0
+West Bengal,Konnagar,1,22.0,0,0,0,0,0,12.0
+West Bengal,Kalyani,2,21.0,0,0,0,0,0,38.0
+West Bengal,Naihati,2,11.56,6.5,0,0,0,0,7.0
+West Bengal,Kankinara,1,10.0,0,0,0,0,0,24.1
+West Bengal,Nabadwip Fansitala Ghat,1,10.0,0,0,0,0,0,6.72
+West Bengal,Titagarh,1,9.0,0,0,0,0,0,8.5
+West Bengal,Gayeshpur,1,8.33,0,0,0,0,0,3.2
+West Bengal,Bhadreswar,1,7.6,0,0,0,0,0,5.5
+West Bengal,Baidyabati,1,6.0,0,0,0,0,0,5.0
+West Bengal,Katwa Municipality,1,2.36,0,0,0,0,0,2.36
+West Bengal,Diamond Harbour,1,2.03,0,0,0,0,0,0.2
+West Bengal,Murshidabad Ward No 2 Lalbag,1,1.96,0,0,0,0,0,0.283
+West Bengal,Bansberia,1,0.3,0,0,0,0,0,0.3
+West Bengal,"At Bank Plot, M.G",1,0,0,40.0,0,0,0,0
+West Bengal,"At Rajpur-Sonarpur, Rania",1,0,0,30.0,0,0,0,0
+West Bengal,Baharampore,1,0,0,3.5,0,0,0,0
+West Bengal,Balli (Kona),1,0,62.0,0,0,0,0,0
+West Bengal,Bandipur (Khardaha),1,0,14.0,0,0,0,0,0
+West Bengal,Barrackpore,1,0,0,24.0,0,0,0,0
+West Bengal,Behrampore Indraprastha,1,0,3.7,0,0,0,0,0
+West Bengal,Budge Budge,1,0,0,9.33,0,0,0,0
+West Bengal,Champadani,1,0,1.0,0,0,0,0,0
+West Bengal,Garulia,1,0,7.9,0,0,0,0,0
+West Bengal,Halisahar,1,0,0,16.0,0,0,0,0
+West Bengal,Hooghly-Chinsurah,1,0,0,0,0,29.3,0,0
+West Bengal,Howrah,1,0,65.0,0,0,0,0,0
+West Bengal,Jangipur,2,0,0,13.0,0,0,0,0
+West Bengal,"JiaganjAjimganj Takia, Jiaganj",1,0,1.39,0,0,0,0,0
+West Bengal,Kamarhati - Baranagar,1,0,60.0,0,0,0,0,0
+West Bengal,Kancharapara,1,0,0,18.0,0,0,0,0
+West Bengal,Maheshtala,1,0,0,0,0,35.0,0,0
+West Bengal,Nabadwip,1,0,0,9.5,0,0,0,0
+West Bengal,"Near Golf Garden, Sukhapukur",1,0,0,0,0,5.06,0,0
+West Bengal,"Near WBSETCL, Joka",1,0,0,45.0,0,0,0,0
+West Bengal,North-Barracpore,1,0,0,0,0,17.75,0,0
+West Bengal,Panihati,1,0,12.0,0,0,0,0,0
+West Bengal,Proposed STP for Borough-XII,1,0,0,0,0,70.0,0,0
+West Bengal,Ranaghat,3,0,0,0,0,11.8,0,0
+West Bengal,STP Near L.S 10,1,0,0,0,0,16.0,0,0
+West Bengal,Serampore,1,0,18.6,0,0,0,0,0
+West Bengal,Siliguri,2,0,0,0,0,39.0,0,0
+West Bengal,Tarapith,1,0,0,4.25,0,0,0,0
