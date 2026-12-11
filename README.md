@@ -175,7 +175,7 @@ How far to trust it:
 
 ## Newer state data (2025–26)
 
-For 15 states and union territories, the latest monthly progress report that the state filed in National Green Tribunal case O.A. 673/2018, as published by the [National Mission for Clean Ganga](https://nmcg.nic.in/ngtprogressreport.aspx), lists existing sewage treatment plants. These are state government returns, compiled by the pollution board or the department concerned. Delhi, Uttar Pradesh and West Bengal filed scanned reports, read here with OCR.
+For 17 states and union territories, the latest monthly progress report that the state filed in National Green Tribunal case O.A. 673/2018, as published by the [National Mission for Clean Ganga](https://nmcg.nic.in/ngtprogressreport.aspx), lists existing sewage treatment plants. These are state government returns, compiled by the pollution board or the department concerned. Chhattisgarh, Delhi, Uttar Pradesh, Uttarakhand and West Bengal filed scanned reports, read here with OCR.
 
 | State | Report month | Capacity listed 2025–26 (MLD) | Utilised (MLD) | CPCB 2021 installed (MLD) | CPCB 2021 operational (MLD) | Gap to report's own total |
 |---|---|--:|--:|--:|--:|--:|
@@ -191,6 +191,8 @@ For 15 states and union territories, the latest monthly progress report that the
 | [Rajasthan](https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/28_Rajasthan%20-%20MPR%20January%202026.pdf) | Jan 2026 | 1,543 | 1,150 | 1,086 | 783 | matches |
 | [Andhra Pradesh](https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/51_Andhra%20Pradesh%20-%20MPR%20June%202026.pdf) | Jun 2026 | 716 | 558 | 833 | 443 | -1.1% |
 | [Bihar](https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/40_Bihar%20-%20MPR%20January%202026.pdf) | Jan 2026 | 525 | 271 | 10 | 0 | matches |
+| [Chhattisgarh](https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/4_Chhattisgarh%20-%20MPR%20June%202026.pdf) | Jun 2026 | 458 | 312 | 73 | 73 | matches |
+| [Uttarakhand](https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/15_Uttarakhand%20-%20MPR%20May%202026.pdf) | May 2026 | 431 | 294 | 448 | 345 | matches |
 | [Himachal Pradesh](https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/45_Himachal%20Pradesh%20-%20MPR%20Jan-2026.pdf) | Jan 2026 | 150 | 90 | 136 | 99 | -2.7% |
 | [Goa](https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/29_Goa%20-%20MPR%20July%202026.pdf) | Jul 2026 | 114 | 74 | 66 | 44 | matches |
 | [Sikkim](https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/42_Sikkim%20-%20MPR%20April-May%202026.pdf) | May 2026 | 23 | — | 20 | 18 | no total checked |
@@ -222,13 +224,13 @@ For 15 states and union territories, the latest monthly progress report that the
 - Haryana rows are town totals (99 rows covering 205 plants). Punjab town totals are by district and have no utilisation figures.
 - West Bengal's 2,079 MLD includes the East Kolkata Wetlands (910 MLD, natural treatment) and a 95 MLD primary treatment entry. It also counts five plants under trial run, and the report's own summary counts 58 operational plants against 59 table rows.
 - Delhi publishes capacity in MGD, converted here at 4.546 MLD per MGD.
-- Delhi, Uttar Pradesh and West Bengal come from scanned pages. Capacity and utilisation figures were checked against the page images and add up to each report's printed totals; plant names may carry small spelling errors.
+- Chhattisgarh, Delhi, Uttar Pradesh, Uttarakhand and West Bengal come from scanned pages. Capacity and utilisation figures were checked against the page images and add up to each report's printed totals; plant names may carry small spelling errors.
 - Small gaps: Andhra Pradesh, Himachal Pradesh and Tamil Nadu have a few rows that did not extract cleanly.
-- Town totals are provided for Andhra Pradesh, Gujarat, Haryana, Madhya Pradesh, Punjab, Rajasthan and Uttar Pradesh. Other states are plant-level only.
+- Town totals are provided for Andhra Pradesh, Gujarat, Haryana, Madhya Pradesh, Punjab, Rajasthan, Uttar Pradesh, Chhattisgarh and Uttarakhand (by district). Other states are plant-level only.
 
 ### States still on 2021 data
 
-- **Latest report is scanned images, not extracted:** Uttarakhand, Chhattisgarh, Mizoram.
+- **No existing plant listed:** Mizoram's June 2026 report (scanned) gives no capacity for any existing plant. It lists one 3.5 MLD plant under construction at Tuikual, Aizawl.
 - **Report has text, but no plant table was extracted reliably:** Karnataka, Kerala, Jammu & Kashmir, Jharkhand, Odisha, Puducherry, Tripura.
 - **Not checked:** Chandigarh, Dadra & Nagar Haveli and Daman & Diu. Maharashtra has its own section above.
 
@@ -241,8 +243,8 @@ For 15 states and union territories, the latest monthly progress report that the
 
 | File | Contents |
 |---|---|
-| `data/stp_plants_state_reports_2025_26.csv` | 15 states: plant rows (town totals for Haryana) from 2025–26 state reports, with page and source |
-| `data/stp_capacity_by_town_state_reports_2025_26.csv` | Town or district totals for seven of those states |
+| `data/stp_plants_state_reports_2025_26.csv` | 17 states: plant rows (town totals for Haryana) from 2025–26 state reports, with page and source |
+| `data/stp_capacity_by_town_state_reports_2025_26.csv` | Town or district totals for nine of those states |
 | `data/state_stp_totals_state_reports_vs_cpcb2021.csv` | State totals, check against each report, and 2021 comparison |
 | `data/stp_capacity_by_city_cpcb2021.csv` | All states: capacity by city or district and status |
 | `data/stp_plants_by_state_cpcb2021.csv` | All states: plant-wise rows with report page |
