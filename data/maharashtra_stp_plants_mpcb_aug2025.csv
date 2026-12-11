@@ -1,0 +1,311 @@
+city,plant_or_location,list,capacity_mld,utilisation_mld,remarks
+Mumbai,Colaba WWTF Nr Afgan,"existing, operational",41.0,31.0,
+Mumbai,LGP WWTF-IPS,"existing, operational",757.0,309.0,
+Mumbai,Malad STP,"existing, operational",280.0,204.0,
+Mumbai,Charkop STP,"existing, operational",6.0,5.0,
+Mumbai,Bhandup WWTF,"existing, operational",280.0,102.0,
+Mumbai,Ghatkopar WWTF Off eastern Express Highway Near Pant Nagar Traffic Signal Ghatkopar East,"existing, operational",386.0,116.0,
+Mumbai,"Versova STP J.P. Road Jn.,Link Road, Near Apnana Bazar, Andheri (W), Mumbai-53","existing, operational",180.0,113.0,
+Mumbai,"Influent Pumping Station Bandra, Mahim (West), Mumbai 400016","existing, operational",797.0,572.0,
+Mumbai,"WSP compound, Powai STP","existing, operational",8.0,8.0,
+Thane,"TMC STP Kopri, Thane","existing, operational",120.0,60.0,
+Thane,"TMC STP Mumbra, Thane","existing, operational",32.0,13.0,
+Thane,TMC STP Vartak Nagar,"existing, operational",0.9,0.3,
+Thane,Vitava,"existing, operational",8.45,5.0,
+Thane,"Everest World, Kolshet","existing, operational",23.06,8.0,
+Thane,Lodha,"existing, operational",22.02,16.0,
+Thane,Nagla Bunder,"existing, operational",7.0,3.5,
+Thane,Kharegaon,"existing, operational",46.76,40.0,
+Thane,Hiranandani,"existing, operational",59.0,50.0,
+Mira-Bhayandar,Bhayander (W) near,"existing, operational",8.0,8.0,
+Mira-Bhayandar,Golden Nest Road,"existing, operational",12.0,7.0,
+Mira-Bhayandar,"Kanakia, Mira Road (E)","existing, operational",17.0,10.0,
+Mira-Bhayandar,Shanti Park - Mira road,"existing, operational",13.0,8.0,
+Mira-Bhayandar,Mhada- shanti garden,"existing, operational",7.0,7.0,
+Mira-Bhayandar,Shanti nagar Mira road,"existing, operational",11.0,6.0,
+Mira-Bhayandar,Ghodbunder- Kashigaon,"existing, operational",14.0,14.0,
+Mira-Bhayandar,Jesal park,"existing, operational",2.0,2.0,
+Mira-Bhayandar,Near Corporation Garden,"existing, operational",12.0,12.0,
+Mira-Bhayandar,"Shrushti complex, Mira","existing, operational",1.5,1.5,
+Vasai-Virar,Bolinge Village STP - 2,"existing, operational",30.0,30.0,
+Kalyan-Dombivli,Adharwadi,"existing, operational",25.0,22.0,
+Kalyan-Dombivli,Barave,"existing, operational",15.0,10.0,
+Kalyan-Dombivli,Motagaon-1,"existing, not operational",40.0,5.0,
+Kalyan-Dombivli,Motagaon-2,"existing, operational",40.0,40.0,
+Kalyan-Dombivli,Chinchpada,"existing, operational",40.0,15.0,
+Kalyan-Dombivli,Manda Titwala 2.0,"existing, operational",2.0,1.0,
+Kalyan-Dombivli,Manda Titwala 1.0 MLD,"existing, operational",1.0,0.5,
+Kalyan-Dombivli,"Vadavali, STP)","existing, operational",21.0,10.0,
+Kalyan-Dombivli,(Vadeghar STP),"existing, operational",26.0,10.0,
+Bhiwandi-Nizampur,Katai-1,"existing, operational",13.0,13.0,
+Bhiwandi-Nizampur,Katai-2,"existing, not operational",17.0,,
+Bhiwandi-Nizampur,Idgah Slaughter House STP,"existing, operational",30.0,30.0,
+Ambernath,Vadalgaon STP,"existing, operational",45.0,22.0,
+Ambernath,Chikloli STP,"existing, operational",9.0,2.5,
+Kulgaon-Badlapur,Rameshwadi - Badlapur,"existing, operational",26.0,21.5,
+Ulhasnagar,Shanti Nagar-1,"existing, operational",31.26,15.0,
+Ulhasnagar,Shanti Nagar-2,"existing, operational",15.0,6.0,
+Ulhasnagar,Vadholgaon,"existing, operational",20.7,15.0,
+Ulhasnagar,Khade govil,"existing, operational",8.0,8.0,
+Navi Mumbai,Sec-12 C.B.D,"existing, operational",19.0,12.0,
+Navi Mumbai,"Sec-50, Nerul","existing, operational",100.0,32.9,
+Navi Mumbai,"Sec-18, Vashi","existing, operational",100.0,21.6,
+Navi Mumbai,"Sec-20, Sanpada","existing, operational",37.5,18.9,
+Navi Mumbai,"Sec-15, Ghansoli","existing, operational",30.0,11.9,
+Navi Mumbai,"Sec-14, Koparkhairane","existing, operational",87.5,30.8,
+Navi Mumbai,"Sec-18, Airoli","existing, operational",80.0,27.3,
+Panvel,"Bandar Road, Panvel, Dist","existing, operational",14.0,12.0,
+Panvel,"Sector-16, Kharghar, Tal. Panvel, Dist. Raigad","existing, not operational",25.0,8.0,
+Panvel,"Sector-16, Kharghar, Tal. Panvel, Dist. Raigad","existing, operational",70.0,32.0,
+Panvel,"Sector-32, , Kamothe, Tal","existing, operational",85.0,42.4,
+Panvel,"Sector-12,Kalamboli, Tal. Panvel, Dist. Raigad","existing, operational",50.0,30.0,
+Panvel,"Sector-06, Ulwe, Tal","existing, operational",32.0,2.0,
+Panvel,"Kalundre, Kalundre Gaon, Panvel, Navi Mumbai","existing, operational",2.0,2.0,
+Panvel,CIDCO Karanjade,"existing, operational",28.0,2.0,
+Panvel,"Plot No. 73, Navade","existing, operational",3.5,3.5,
+Panvel,CIDCO Taloja phase-I,"existing, operational",32.0,7.0,
+Nashik,Chehedi STP,"existing, operational",22.0,22.0,
+Nashik,Chehedi STP,"existing, operational",21.0,21.0,
+Nashik,Panchak,"existing, operational",7.5,7.5,
+Nashik,Panchak,"existing, operational",21.0,21.0,
+Nashik,Panchak,"existing, operational",32.0,32.0,
+Nashik,Tapvan,"existing, operational",78.0,78.0,
+Nashik,Tapvan,"existing, operational",52.0,52.0,
+Nashik,Agar Takali,"existing, operational",70.0,70.0,
+Nashik,Agar Takali,"existing, operational",40.0,40.0,
+Nashik,Municipal STP Gangapur,"existing, operational",18.0,18.0,
+Nashik,Municipal STP,"existing, operational",32.0,32.0,
+Deolali Cantonment,"Deolali, Nashik","existing, operational",11.0,6.5,
+Trimbak,,"existing, operational",1.0,1.0,
+Jalgaon,"Shivajinagar, Jalgaon","existing, operational",48.0,12.0,
+Shirpur,Municipal Council,"existing, operational",12.5,6.0,
+Nandurbar,Municipal Council,"existing, operational",17.5,9.3,
+Shrirampur,"Shrirampur, Tal. A’Nagar","existing, operational",6.0,6.0,
+Shirdi,"Shirdi, Tal-- Rahata, Dist","existing, operational",16.0,4.2,
+Pune,"Erandwane STP, S.No.3&4 Erandwane","existing, operational",50.0,50.0,
+Pune,"Bopodi STP, S.No.2A, 2B","existing, operational",18.0,18.0,
+Pune,Tanajiwadi S.No.24,"existing, operational",17.0,17.0,
+Pune,"Bhairoba STP, Final plot","existing, operational",130.0,130.0,
+Pune,"Mundhawa STP, S.No.2,3A,4 Mundhawa","existing, operational",45.0,45.0,
+Pune,Vithalwadi STP,"existing, operational",32.0,32.0,
+Pune,"Baner STP, S.No.221 To","existing, operational",30.0,30.0,
+Pune,"Kharadi STP, S.No.74, 75","existing, operational",40.0,40.0,
+Pune,"New Naidu STP, S.No.439","existing, operational",115.0,115.0,
+Baramati,"Gunawadi Road, Baramati","existing, operational",11.5,11.5,
+Saswad,Saswad Municipal council,"existing, not operational",2.0,2.0,
+Dehu,"Dehu, Pune","existing, operational",3.0,3.0,
+Lonavala,"Dongar Gaon, Lonavala","existing, operational",6.0,6.0,
+Shirur,"Sr. No. 269, Sonar Ali","existing, operational",6.0,5.2,
+Pune Cantonment,"900 Boottee Street, Pune","existing, operational",20.0,9.0,
+Khadki Cantonment,"Gaddi Adda, Ward No","existing, operational",8.0,6.0,
+Khadki Cantonment,"East Khadali, Near","existing, operational",1.2,1.0,
+Pimpri-Chinchwad,Chikhali Phase I,"existing, operational",16.0,11.5,
+Pimpri-Chinchwad,Chikhali Phase II,"existing, operational",16.0,11.5,
+Pimpri-Chinchwad,Chinchwad Phase I,"existing, operational",30.0,29.1,
+Pimpri-Chinchwad,Chinchwad Phase II,"existing, operational",30.0,29.1,
+Pimpri-Chinchwad,Sangvi Phase I,"existing, operational",10.0,8.0,
+Pimpri-Chinchwad,Kasarwadi I,"existing, operational",40.0,32.7,
+Pimpri-Chinchwad,Kasarwadi II,"existing, operational",40.0,32.7,
+Pimpri-Chinchwad,Kasarwadi III,"existing, operational",40.0,32.7,
+Pimpri-Chinchwad,Pimple Nilekh,"existing, operational",20.0,18.5,
+Pimpri-Chinchwad,Ravet,"existing, operational",20.0,12.4,
+Pimpri-Chinchwad,Akurdi,"existing, operational",30.0,17.8,
+Pimpri-Chinchwad,Sangvi Phase II (Dapodi),"existing, operational",20.0,16.7,
+Pimpri-Chinchwad,Chahroli Phase I,"existing, operational",21.0,17.9,
+Pimpri-Chinchwad,Chahroli Phase II,"existing, operational",20.0,17.9,
+Pimpri-Chinchwad,"S. NO. 217, Bhosari","existing, operational",7.0,7.0,
+Pimpri-Chinchwad,STP on Ramdara Nalla,"existing, operational",3.0,3.0,
+Pimpri-Chinchwad,"Gat no.91,92,93","existing, operational",12.0,12.0,
+Pimpri-Chinchwad,Ankushrao,"existing, operational",5.0,5.0,
+Pimpri-Chinchwad,Walhekarwadi Survey no,"existing, operational",4.0,4.0,
+Pimpri-Chinchwad,Pimple- Nilakh (Phase-II),"existing, operational",15.0,15.0,
+Solapur,Degaon STP,"existing, operational",75.0,68.0,
+Solapur,Kumathe STP,"existing, operational",12.5,12.5,
+Solapur,Pratap Nagar STP,"existing, operational",15.0,15.0,
+Barshi,Aatri krushi mandir,"existing, operational",18.5,8.5,
+Mahabaleshwar,Compartment no. 79(City,"existing, operational",4.0,22.0,source shows utilisation above installed capacity
+Mahabaleshwar,"at Survey No.626, near","existing, operational",1.0,0.5,
+Panchgani,Survey No. 83/2 near,"existing, operational",0.65,0.5,
+Panchgani,Plot no. 497/4 & 5 near,"existing, operational",0.35,0.28,
+Panchgani,"Hindu Crematorium,At","existing, operational",1.5,1.0,
+Karad,"Bara Dabari, Karad, Tal- Karad, Dist-Satara","existing, operational",12.5,9.5,
+Malkapur,A/p-Malkapur Tal Karad Dist-Satara,"existing, operational",5.0,4.0,
+Malkapur,A/p-Malkapur Tal Karad,"existing, operational",3.0,2.0,
+Pandharpur,"STP Gopalpur,Pandharpur","existing, operational",15.5,12.0,
+Pandharpur,"STP, 65 Acre,Pandharpur","existing, operational",2.5,0.5,
+Kolhapur,,"existing, operational",76.0,75.0,
+Kolhapur,,"existing, operational",17.0,16.0,
+Kolhapur,4 MLD -Kasba Bavada,"existing, operational",4.0,4.0,
+Sangli-Miraj-Kupwad,Dhulgaon STP 27 MLD,"existing, not operational",27.0,27.0,
+Sangli-Miraj-Kupwad,STP at Miraj-9 MLD,"existing, operational",9.0,9.0,
+Sangli-Miraj-Kupwad,Hamumannagar STP 100 Footy road( Commising date-23/7/2018),"existing, operational",23.5,16.0,
+Ichalkaranji,,"existing, operational",20.0,16.0,
+Chhatrapati Sambhajinagar,Kanchanwadi Chhatrapati,"existing, operational",161.0,70.0,
+Chhatrapati Sambhajinagar,Padegaon,"existing, operational",10.0,2.5,
+Chhatrapati Sambhajinagar,Salim Ali Lake,"existing, not operational",5.0,0.0,
+Chhatrapati Sambhajinagar,At Zalta,"existing, operational",35.0,7.5,
+Nanded-Waghala,Elichpur,"existing, operational",30.0,12.0,
+Nanded-Waghala,Bondar,"existing, operational",87.0,35.0,
+Nanded-Waghala,Sangvi,"existing, operational",15.0,10.0,
+Nagpur,Bhandewadi,"existing, operational",200.0,200.0,
+Nagpur,Bhandewadi,"existing, operational",130.0,130.0,
+Nagpur,Mankapur,"existing, operational",5.0,5.0,
+Nagpur,Mokshadham,"existing, operational",5.0,5.0,
+Nagpur,Kachimet (NIT),"existing, operational",1.0,1.0,
+Nagpur,Sonegaon (NIT),"existing, operational",0.3,0.3,
+Nagpur,Hazari Pahad (NIT),"existing, operational",4.0,4.0,
+Nagpur,Somalwada-1( work by,"existing, operational",20.0,20.0,
+Nagpur,Dabha(NIT),"existing, operational",5.0,5.0,
+Nagpur,Ambazari,"existing, operational",3.2,3.2,
+Nagpur,Itabhatti,"existing, operational",10.0,10.0,
+Nagpur,Somalwada-2 (NIT),"existing, operational",20.0,20.0,
+Hinganghat,Pili Mazid Bhimnagar,"existing, operational",10.0,6.25,
+Hinganghat,"3.5 MLD STP, Hinganghat, Dist. Wardha","existing, not operational",3.5,6.25,source shows utilisation above installed capacity
+Amravati,STP-1 –Lalkhadi,"existing, operational",44.0,44.0,
+Amravati,STP-2-Lalkhadi,"existing, operational",30.5,30.5,
+Shegaon,"S.No. 752/1, Charmori","existing, operational",7.0,3.5,
+Shegaon,"Alasana, Phase-2, Shegaon, Dist.-Buldana","existing, operational",2.0,2.0,
+Washim,Opposite to Chamunda,"existing, operational",8.0,4.0,
+Akola,Shiloda,"existing, operational",30.0,30.0,
+Akola,PDKV,"existing, operational",7.0,7.0,
+Chandrapur,Pathanpura,"existing, operational",45.0,24.0,
+Chandrapur,Rehmat Nagar,"existing, operational",25.0,22.0,
+Chandrapur,Azad Garden,"existing, operational",0.5,0.5,
+Pimpri-Chinchwad,"Chikhli Phase- III, Near Riverside Society.",under construction,12.0,,About 98 % work completed. | Oct-2025. | Pimpri Chinchwad
+Sangli-Miraj-Kupwad,SMKC Bedag road Miraj,under construction,22.5,,Civil & Electrical work completed at presently under trial | Aug or Sep-2025 | Sangli
+Pachora,Pachora Municipal Council STP,under construction,9.0,,"Civil work is completed, machinery yet not installed. | Drainage network work is under progress. | Dec 2025 | Jalgaon"
+Kolhapur,"Kolhapur Municipal Corporation STP (6 MLD) Dudhali, Kolhapur",under construction,6.0,,95% work completed | Drainage network work is under progress. | Sep 2025 | Kolhapur
+Ichalkaranji,Ichalkaranji Municipal Council (STP 18 MLD) Ichalkaranji STP Takawade,under construction,18.0,,95% work completed | Drainage network work is under progress. | Aug 2025 | Kolhapur
+Roha,"Survy No. 128/3A at Vill. Ashtami, about 120 mtrs.",under construction,1.0,,Drainage network work is under progress. | Mar 2027 | Raigad II
+Nanded-Waghala,Chunal Nalla (Dunkin STP),under construction,10.0,,"100 % | 100 % Work completed., Under Trial | Completed. Under Trial. | Nanded"
+Gadchiroli,"Bormala Road, Gadchiroli",under construction,11.5,,Work order for STP is awarded to contractor. Foundation work is started. | 40% work of main drainage line has been completed. The work of internal drainage is yet to start. | Dec 2025 | Chandrapur
+Khalapur,Khalapur Nagar Panchayat STP,under construction,3.0,,Work completed up to PCC level. | Dec 2025 | Raigad I
+Amalner,Amalner Municipal Council STP,under construction,12.6,,"15% work completed | Total Sewage network length is 80km, till date work completed is 21km. | Dec 2025 | Jalgaon"
+Dhule,Dhule Municipal Corporation STP,under construction,17.0,,"88% of Underground drainage work completed, 92% construction work of 40 MLD STP is completed and 90 % construction work of 17 MLD STP is completed Technology- SBR Funding details- Amrut Mission. | The Sewer network is completed upto 130 Km and 16 Km network is under progress.. | Apr 2026 | Dhule"
+Dhule,Dhule Municipal Corporation STP,under construction,40.0,,
+Ballarpur,"Near Solid Waste Management Plant, Survey No. 22",under construction,7.5,,Work Order for STP awarded and excavation work in under progress | Drainage pipeline of 54.09 kms is proposed in the zone-I of Ballarpur City. Zone- II of Ballarpur City is having old drainage network & same will be utilized. | Dec 2026 | Chandrapur
+Ballarpur,"Visapur Road, Survey No. 86/2",under construction,8.5,,
+Kulgaon-Badlapur,Kulgaon Badalapur Municipal Council Proposed STP,under construction,12.0,,"Preliminary works in progress - Cleaning, survey, design, trial bore etc. 80 % Civil work completed. | 1.Hendrepada nalla- 2.5km 2. Joveli nalla- 1km 3. Eramjad nalla- 550mtr. 4. Badlapur gaon nalla- 1.5km 5. Sonivali Nalla- 700mtr. 6. Near WTP barrage road nalla-2km | July. 2026 | Kalyan II"
+Kulgaon-Badlapur,Kulgaon Badalapur Municipal Council Proposed STP,under construction,10.0,,
+Solapur,Desai Nagar STP,under construction,20.0,,"work civil work is completed, Electrcial and mechanical work likely to be competed in december 2025 | December 2025 | Solapur"
+Pune,Ramtekadi,under construction,10.0,,10 % work civil work is completed. | Existing sewage network | March 2026 | Pune - I
+Saswad,Saswad phase-I,under construction,3.0,,90 % work is completed | Dec 2025 | Pune - I
+Saswad,Saswad phase-2,under construction,3.0,,10 % work is completed | 2027 | Pune - I
+Degloor,"Gat No- 70,71,72,73, Degloor, Tal-",under construction,8.0,,Electrical work remaining. | House connection to drainage | Dec 2025 | Nanded
+Pimpri-Chinchwad,Bhatnagar,under construction,15.0,,About 98 % work completed. | Oct-2025. | Pimpri Chinchwad Pimpri Chinchwad
+Pimpri-Chinchwad,Bopkhel,under construction,5.0,,About 98 % work completed. | Oct-2025. | Pimpri Chinchwad
+Pimpri-Chinchwad,Pimple- Nilakh (Phase-II),under construction,15.0,,About 98 % work completed. | Oct-2025. | Pimpri Chinchwad
+Pimpri-Chinchwad,Chikli,under construction,12.0,,About 98 % work completed. | Oct-2025. | Pimpri Chinchwad
+Ahilyanagar,Ahilyanagar Municipal Corporation,under construction,57.0,,About 50 % work completed (Amrut- I scheme) | About 50 % work completed (Amrut-I scheme) | March 2026 | Ahilyanagar
+Gondia,Gondia,under construction,12.0,,About 50 % work completed (Amrut- I scheme | About 50 % work completed (Amrut-I scheme) | 2027 | Bhandara
+Jalna,Jalna,under construction,50.0,,About 50 % work completed (Amrut- I scheme | About 50 % work completed (Amrut-I scheme | 2028 | Jalna
+Latur,Latur,under construction,32.0,,About 80% work completed (Amrut- I scheme | About 80 % work completed (Amrut-I scheme | Dec-2025 | Latur
+Malegaon,Malegaon,under construction,63.0,,About 50 % work completed (Amrut- I scheme | About 50 % work completed (Amrut-I scheme | 2027 | Nashik
+Satara,Satara,under construction,5.0,,About 95 % work completed (Amrut- I scheme | About 95% work completed (Amrut-I scheme | 2025 | Satara
+Wardha,Wardha,under construction,18.0,,About 90 % work completed (Amrut- I scheme | About 90 % work completed (Amrut-I scheme | 2026 | Nagpur II
+Yavatmal,Yavatmal,under construction,27.5,,About 50 % work completed (Amrut- I scheme | About 50 % work completed (Amrut-I scheme | 2027 | Chandrapur
+Chopda,District Jalgaon,under construction,15.0,,Ground Leveling work started. Work | Ground Leveling work started. Work order | 2026 | Jalgaon
+Panchgani,District Satara,under construction,0.6,,Ground Leveling work started. Work order issued to Bharat Kiran construction . | 2026 | Satara
+Rahimatpur,District Satara,under construction,3.0,,Ground Leveling work started. Work order issued to Miral Infra. | 2026 | Satara
+Wai,District Satara,under construction,6.0,,Ground Leveling work started. Work order issued to Miral Infra. | 2026 | Satara
+Vita,District Sangli,under construction,8.5,,Ground Leveling work started. Work order issued . | Ground Leveling work started. Work order issued .. | 2026 | Sangli
+Murgud,District Kolhapur,under construction,1.5,,Ground Leveling work started. Work order issued . | 2026 | Kolhapur
+Ajara,District Kolhapur,under construction,1.65,,Ground Leveling work started. Work order issued . | 2026 | Kolhapur
+Mumbai,"Worli STP, MCGM, Mumbai",proposed list,500.0,,Proposed | Mar-26 | Mumbai
+Mumbai,"Bandra STP, MCGM, Mumbai",proposed list,360.0,,Proposed | Mar-26 | Mumbai
+Mumbai,"Dharavi STP, MCGM, Mumbai",proposed list,418.0,,Proposed | Mar-26 | Mumbai
+Mumbai,"Ghatkopar STP, MCGM, Mumbai",proposed list,337.0,,Proposed | Mar-25 | Mumbai
+Mumbai,Versova,proposed list,180.0,,Proposed | Mar-25 | Mumbai
+Mumbai,Bhandup,proposed list,215.0,,Proposed | Mar-25 | Mumbai
+Mumbai,"Malad STP, MCGM, Mumbai",proposed list,454.0,,Proposed | Mar-27 | Mumbai
+Mira-Bhayandar,Bhayander West,proposed list,8.0,,Proposed | Sep-2026 | Thane - II
+Vasai-Virar,Chikhal dongri,proposed list,13.0,,Proposed
+Vasai-Virar,Nalla sopara (East),proposed list,30.5,,Proposed
+Vasai-Virar,Nalla sopara (West),proposed list,49.0,,Proposed
+Vasai-Virar,Navghar Manikpur,proposed list,7.1,,Proposed
+Vasai-Virar,Navghar Manikpur,proposed list,33.85,,Proposed
+Vasai-Virar,Vasai,proposed list,11.57,,Proposed
+Bhiwandi-Nizampur,Bhadwad,proposed list,9.0,,Proposed
+Bhiwandi-Nizampur,Stepping Garden,proposed list,31.0,,Proposed | Dec-2025 | Bhiwandi
+Panvel,CIDCO Pushpak Nagar,proposed list,45.0,,Proposed | Apr 2027 | Raigad I
+Roha,"Kundalika River Left Bank, at Survy No. 211/1/2/3/4/8/9/10/11(0.43A) at Roha.",proposed list,4.0,,Proposed | Dec 2026 | Raigad II
+Ahilyanagar,"Ahmednagar, Tal & Dist- Ahmednagar",proposed list,57.0,,Proposed | Mar 2027 | Ahilyanagar
+Pune,"Pune Municipal Corporation, Botanical Garden, Pune",proposed list,10.0,,Proposed - Work order issued | 2026 | SRO Pune-1
+Pune,"Pune Municipal Corporation, Baner,",proposed list,25.0,,Proposed - Work order issued | 2026 | SRO Pune-1
+Pune,"Pune Municipal Corporation, Warje, Pune",proposed list,28.0,,Proposed - Work order issued | 2026 | SRO Pune-1
+Pune,"Pune Municipal Corporation, Vadgaon, Pune",proposed list,26.0,,Proposed - Work order issued | 2026 | SRO Pune-1
+Pune,"Pune Municipal Corporation, Tanaji Wadi,",proposed list,15.0,,Proposed - Work order issued | 2026 | SRO Pune-1
+Pune,"Pune Municipal Corporation,Naidu,",proposed list,127.0,,Proposed - Work order issued | 2026 | SRO Pune-1
+Pune,"Pune Municipal Corporation, Dhanori, Pune",proposed list,33.0,,Proposed - Work order issued | 2026 | SRO Pune-1
+Pune,"Pune Municipal Corporation, Bhairoba, Pune",proposed list,75.0,,Proposed - Work order issued | 2026 | SRO Pune-1
+Pune,"Pune Municipal Corporation, Mundhva, Pune",proposed list,20.0,,Proposed - Work order issued | 2026 | SRO Pune-1
+Pune,"Pune Municipal Corporation, Kharadi, Pune",proposed list,30.0,,Proposed - Work order issued | 2026 | SRO Pune-1
+Pune,"Pune Municipal Corporation, Matsyabij Kendra, Pune",proposed list,7.0,,Proposed - Work order issued | 2026 | SRO Pune-1
+Alandi,Alandi Municipal Council STP,proposed list,4.0,,Proposed | Mar 2026 | Pune II
+Satara,STP,proposed list,17.5,,Proposed | Mar 2026 | Satara
+Wai,Wai Municipal Council STP,proposed list,6.0,,Proposed | Mar 2027 | Satara
+Ashta,Ashta Municipal Council STP,proposed list,6.7,,- | Sangli
+Islampur,Islampur Municipal Council STP,proposed list,17.5,,DPR Completed Under Technical | March 2026 | Sangli
+Malvan,Malvan Council,proposed list,4.0,,Proposed
+Chhatrapati Sambhajinagar,Banewadi,proposed list,10.0,,Proposed
+Paithan,Paithan Municipal Council STP,proposed list,8.8,,Proposed
+Beed,"Beed Municipal Council, STP",proposed list,35.0,,Proposed
+Latur,Latur Municipal Corporation Proposed STP,proposed list,40.0,,Proposed
+Kamptee,Kamptee Municipal Council STP,proposed list,12.5,,Proposed
+Bhandara,Bhandara Municipal Council STP,proposed list,15.0,,Proposed | March 2026. | Bhandara
+Pauni,Pauni Municipal Council STP,proposed list,7.0,,Proposed | March 2026. | Bhandara
+Amravati,Amravati Municipal C orporation Proposed STP,proposed list,16.0,,Proposed
+Amravati,Amravati Municipal Corporation Proposed STP,proposed list,12.0,,Proposed
+Bramhapuri,Bramhapuri Municipal Council STP,proposed list,7.0,,Proposed
+Rajura,Rajura Municipal Council STP,proposed list,5.5,,Proposed
+Solapur,Desai Nagar STP,proposed list,20.0,,"Civil work completed, Electricl & mechanical work likely to be completed in Dec 2025"
+Bhiwandi-Nizampur,Bakra Bazar- Bhiwandi,proposed list,29.0,,Proposed (90% work completed) | Dec 25 | Bhiwandi
+Khalapur,Khalapur Nagar Panchayat STP,proposed list,3.0,,Proposed | Dec 25 | Raigad I
+Kulgaon-Badlapur,Kulgaon Badalapur Municipal Council Proposed STP,proposed list,12.0,,Proposed | Sept. 2026 | Kalyan II
+Bhokar,Bhokar M.Council STP,proposed list,6.0,,Proposed (DPR Prepared & send to MJP | Mar 2027 | Nanded
+Mudkhed,Mudkhed M.Council STP,proposed list,4.5,,Proposed (DPR Prepared & send to MJP for Technical Sanction) | March 2027 | Nanded
+Ardhapur,Ardhapur M.Council STP,proposed list,5.5,,"Proposed ( DPR Approved. Technical sanction- 10.03.2022, Rs.42.88 Crs. Fund yet not release). | March 2027 | Nanded"
+Pune,Keshavagar,proposed list,12.0,,Proposed - Work order issued | Sep-26 | Pune I
+Pune,Manjari bk,proposed list,93.5,,Proposed - Work order issued | Sep-26 | Pune I
+Parbhani,Karegaon Road,proposed list,2.5,,Proposed | March 2027 | Parbhani
+Parbhani,Vangi Road,proposed list,18.0,,Proposed | March 2027 | Parbhani
+Parbhani,Agri. Univerisity,proposed list,32.0,,Proposed | March 2027 | Parbhani
+Parli Vaijnath,Parli Vaijnath STP,proposed list,17.0,,Proposed | March 2027 | Parbhani
+Pimpri-Chinchwad,Tathawade,proposed list,40.0,,Proposed | Mar -2028 | Pimpri Chinchwad
+Pimpri-Chinchwad,Kiwale,proposed list,20.0,,Proposed | Mar -2028 | Pimpri Chinchwad
+Pimpri-Chinchwad,Mamurdi,proposed list,20.0,,Proposed | Mar -2028 | Pimpri Chinchwad
+Pimpri-Chinchwad,CME,proposed list,45.0,,Proposed | Mar -2028 | Pimpri Chinchwad
+Pimpri-Chinchwad,Pimpri,proposed list,20.0,,Proposed | Mar -2028 | Pimpri Chinchwad
+Pimpri-Chinchwad,Punawale,proposed list,50.0,,Proposed | Mar -2028 | Pimpri Chinchwad
+Pimpri-Chinchwad,Wakad,proposed list,40.0,,Proposed | Mar -2028 | Pimpri Chinchwad
+Pimpri-Chinchwad,Chikhali,proposed list,40.0,,Proposed | Mar -2028 | Pimpri Chinchwad
+Pimpri-Chinchwad,Dudulgaon,proposed list,20.0,,Proposed | Mar -2028 | Pimpri Chinchwad
+Pimpri-Chinchwad,Charholi,proposed list,100.0,,Proposed | Mar -2028 | Pimpri Chinchwad
+Kolhapur,Jayanti Nalla,proposed list,9.0,,Work Order issued | Oct. 2026 | Kolhapur
+Kolhapur,Bapat Camp,proposed list,15.0,,Work Order issued | Oct. 2026 | Kolhapur
+Kolhapur,Dudhali Maskuti Talav,proposed list,19.5,,Work Order issued | Oct. 2026 | Kolhapur
+Ichalkaranji,"Near Boudh Vihar, Takawade Ves",proposed list,19.5,,Work Order issued | Dec. 2027 | Kolhapur
+Ichalkaranji,"Chandur, Ichalkaranji, Dist- Kolhapur",proposed list,13.0,,Work Order issued | Dec. 2027 | Kolhapur
+Kurundwad,"Kurundwad Municipal Council, Dist- kolhapur",proposed list,4.0,,DPR preparation is under progress | Dec. 2027 | Kolhapur
+Shirol,"Shirol Municipal Council, Dist- kolhapur",proposed list,6.0,,DPR preparation is under progress | Dec. 2027 | Kolhapur
+Hupari,"Hupari Municipal Council, Dist- kolhapur",proposed list,5.9,,DPR preparation is under progress | Dec. 2027 | Kolhapur
+Hatkanangale,"Hatkanangale Nagarpanchayat, Dist- kolhapur",proposed list,2.5,,DPR preparation is under progress | Dec. 2027 | Kolhapur
+Nagpur,"NMRDA – Sewerage Project for 2 Urban Sectors (South – B , East – A .",proposed list,68.0,,DPR preparation is under progress | 2028 | Nagpur I
+Nagpur,Pollution of abatement of Pohra river,proposed list,45.0,,Contract awarded | 2028 | Nagpur I
+Pune,STP for newly merged 23 villages in PMC Pune,proposed list,141.0,,DPR preparation is under progress | 2028 | Pune I
+Pune,STP by PPP/HAM model,proposed list,89.0,,DPR preparation is under progress | 2028 | Pune I
+Thane,Nalla Interception at various locations in TMC,proposed list,40.0,,DPR preparation is under progress | 2028 | Thane I
+Thane,STP for Diwa Shil Area ( Under Ground Sewage Scheme Phase V),proposed list,106.0,,DPR preparation is under progress | 2028 | Thane I
+Navi Mumbai,2 MLD CAPACITY AT YADAVNAGAR IN AIROLI WARD,proposed list,2.0,,Contract Awarded | 2028 | Navi Mumbai II
+Vasai-Virar,VASAI VIRAR SEWERAGE PROJECT ZONE 3,proposed list,103.0,,Contract Awarded | 2028 | Thane II
+Akola,UNDERGROUND SEWAGE SCHEME,proposed list,71.0,,Contract Awarded | 2028 | Akola
+Latur,LATUR CITY MUNICIPAL CORPORATION SEWAGE MANAGEMENT,proposed list,53.0,,Contract Awarded | 2028 | Latur
+Malegaon,SEWAGE SCHEME PHASE II UNDER AMRUT 2.0 INCLUDING 22.50 MLD STP AND COLLECTION AND CONVEYANCE NETWORK,proposed list,22.5,,Contract Awarded | 2028 | Nashik
+Mira-Bhayandar,UNDERGROUND SEWERAGE SCHEME PHASE-II ( PART - I),proposed list,48.0,,Contract Awarded | 2028 | Thane II
+Mira-Bhayandar,UNDERGROUND SEWERAGE SCHEME PHASE -II (PART -II),proposed list,6.5,,Contract Awarded | 2028 | Thane II
+Panvel,CONSTRUCTION OF STP-15.50 MLD-PANVEL CITY,proposed list,15.5,,Contract Awarded | 2028 | Raigad I
+Parbhani,UNDER GROUND DRAINAGE SYSTEM FOR PARBHANI CITY,proposed list,53.0,,Contract Awarded | 2028 | Parbhani
+Sangli-Miraj-Kupwad,"DRAINAGE INFORMATION, SANGLI",proposed list,27.0,,2028 | Sangli
+Ulhasnagar,ULHASNAGAR SEWERAGE SCHEME UNDER AMRUT MISSION-II,proposed list,19.5,,Contract Awarded | 2028 | Kalyan II
+Gondia,GONDIA CITY UNDERGROUND SEWERAGE SCHEME NORTH ZONE AND REMAINING COMPONENTS OF ZONE 2 (SOUTH),proposed list,9.5,,Contract Awarded | 2028 | Bhandara
+Hinganghat,HINGANGHAT UNDERGROUND SEWERAGE SCHEME PHASE II,proposed list,7.0,,Contract Awarded | 2028 | Nagpur II

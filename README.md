@@ -99,10 +99,55 @@ Releases use different dates and definitions, so do not add rows together. For e
 
 Taken from third-party tender listing sites, not the official portal, so it is incomplete and will go stale quickly. Funding sources are mostly unknown or inferred; see the `funding_evidence` column. Confirm everything on [mahatenders.gov.in](https://mahatenders.gov.in/nicgep/app).
 
+## Maharashtra: city-wise STP capacity
+
+### What PIB publishes
+
+PIB has city figures for only a few places, and no town-wise list.
+
+| City / group | MLD | Status | Release |
+|---|---|---|---|
+| Mumbai (7 STPs, combined) | about 2,460 | Foundation stone laid | [19 Jan 2023](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1892302) |
+| Pune, existing before the Mula-Mutha project | 477 | Existing | [13 Jan 2016](https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=134415) |
+| Pune, Mula-Mutha project (11 STPs) | 396 | Sanctioned | [30 Dec 2025](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2209732) |
+| Nagpur, Nag river project | 92 | Planned | [27 Oct 2021](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1766914) |
+| Karad, Sangli, Kolhapur, Nanded, Nashik, Trimbakeshwar, Prakasha (combined) | 260 | Created | [5 Apr 2022](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1813599) |
+
+### Plant-wise list (Maharashtra Pollution Control Board, not PIB)
+
+To fill the gap, the plant files come from the board's [STP list dated 31 August 2025](https://mpcb.gov.in/sites/default/files/inline-files/STP_information_on_website_publication_1_0_jul.pdf): 172 existing, 40 under construction and 98 proposed entries across 89 towns. The 12 largest cities by capacity, in MLD:
+
+| City | Operational capacity | Utilisation | Under construction | Proposed list |
+|---|---|---|---|---|
+| Mumbai | 2,735 | 1,460 | 0 | 2,464 |
+| Pune | 477 | 477 | 10 | 732 |
+| Navi Mumbai | 454 | 155 | 0 | 2 |
+| Nagpur | 404 | 404 | 0 | 113 |
+| Pimpri-Chinchwad | 399 | 334 | 59 | 395 |
+| Nashik | 394 | 394 | 0 | 0 |
+| Thane | 319 | 196 | 0 | 146 |
+| Panvel | 316 | 141 | 0 | 60 |
+| Chhatrapati Sambhajinagar | 206 | 80 | 0 | 10 |
+| Kalyan-Dombivli | 170 | 114 | 0 | 0 |
+| Nanded-Waghala | 132 | 57 | 10 | 0 |
+| Solapur | 102 | 96 | 20 | 20 |
+
+Read these with care:
+
+- The existing rows add up to 7,143.9 MLD, but the same document prints a total of 6,072.3 MLD. Its operational figure (4,846.4 MLD) also differs from the row sum (4,637.6 MLD). The rows are reproduced as extracted; do not treat the city sums as official totals.
+- The under-construction and proposed rows add up to 5,647 MLD; the document's summary says 4,400 MLD.
+- It states 171 existing STPs; its table has 172 entries, one without a serial number.
+- Some "proposed" rows carry remarks showing work already under way or awarded. Some plants may appear in both pipeline lists.
+- Mahabaleshwar has a plant whose utilisation (22 MLD) exceeds its capacity (4 MLD) in the source.
+- Tables were extracted from the PDF by script. Plant names are often cut short and a few are blank; check the PDF before relying on a single row.
+
 ## Data files
 
 | File | Contents |
 |---|---|
+| `data/maharashtra_city_stp_capacity_pib.csv` | Maharashtra city and group figures found in PIB releases |
+| `data/maharashtra_city_stp_capacity_mpcb_aug2025.csv` | City totals from the pollution board's list (not PIB) |
+| `data/maharashtra_stp_plants_mpcb_aug2025.csv` | Plant-wise rows from the same list (not PIB) |
 | `data/state_sewage_generation_vs_capacity_cpcb2021.csv` | All states and UTs: generated, installed, proposed, operational |
 | `data/state_amrut_stp_capacity_mar2025.csv` | AMRUT and AMRUT 2.0 treatment and reuse capacity by state |
 | `data/ganga_main_stem_states_dec2023.csv` | Five Ganga states: created, in progress, gap |
