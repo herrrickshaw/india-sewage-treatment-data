@@ -1,0 +1,13 @@
+state,report_month,rows_extracted,extracted_capacity_mld,report_stated_plants,report_stated_capacity_mld,difference_pct,extracted_utilisation_mld,cpcb2021_installed_mld,cpcb2021_operational_mld,source_url
+Andhra Pradesh,2026-06,126,715.5,129,723.65,-1.13,557.55,833.0,443.0,https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/51_Andhra%20Pradesh%20-%20MPR%20June%202026.pdf
+Bihar,2026-01,19,525.0,,525.0,0.0,270.61,10.0,0.0,https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/40_Bihar%20-%20MPR%20January%202026.pdf
+Goa,2026-07,14,113.85,14,113.85,0.0,73.67,66.0,44.0,https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/29_Goa%20-%20MPR%20July%202026.pdf
+Gujarat,2026-06,221,6270.01,221,6270.01,0.0,4564.02,3378.0,3358.0,https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/38_Gujarat%20-%20MPR%20June%202026.pdf
+Haryana,2025-12,99,2356.7,205,2359.7,-0.13,1737.64,1880.0,1880.0,https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/3_Haryana%20-%20MPR%20December%202025.pdf
+Himachal Pradesh,2026-01,82,149.67,82,153.826,-2.7,90.05,136.0,99.0,https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/45_Himachal%20Pradesh%20-%20MPR%20Jan-2026.pdf
+Madhya Pradesh,2026-06,93,1651.52,93,1651.52,0.0,1102.85,1839.0,684.0,https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/22_Madhya%20Pradesh%20-%20MPR%20June%202026.pdf
+Punjab,2026-06,194,2425.0,194,2425.45,-0.02,,1781.0,1601.0,https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/32_Punjab%20-%20MPR%20June%202026.pdf
+Rajasthan,2026-01,145,1543.29,145,1543.29,0.0,1150.24,1086.0,783.0,https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/28_Rajasthan%20-%20MPR%20January%202026.pdf
+Sikkim,2026-05,6,22.71,,,,,20.0,18.0,https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/42_Sikkim%20-%20MPR%20April-May%202026.pdf
+Tamil Nadu,2026-06,119,2360.8,121,2372.71,-0.5,1339.76,1492.0,1492.0,https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/43_Tamil%20Nadu%20-%20MPR%20June%202026.pdf
+Telangana,2026-02,61,2023.26,61,2023.26,0.0,1395.19,901.0,842.0,https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/47_Telangana%20-%20MPR%20Februay%202026.pdf
